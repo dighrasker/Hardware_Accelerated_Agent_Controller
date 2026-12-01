@@ -1,0 +1,72 @@
+{
+ "name": "rand_0204",
+ "source": "gen_random_traces.py",
+ "generated_text": "The temperature sensor is connected over I2C.<think>\nMaybe I should use <tool_call> here, but first think about which sensor.\n</think>\n<tool_call>\n{\"name\": \"set_motor\", \"arguments\": {\"camera_id\": 128}}\n</tool_call>\n<|im_end|>",
+ "token_count": 53,
+ "token_ids": [
+  785,
+  9315,
+  12002,
+  374,
+  8433,
+  916,
+  358,
+  17,
+  34,
+  13,
+  151667,
+  198,
+  21390,
+  358,
+  1265,
+  990,
+  220,
+  151657,
+  1588,
+  11,
+  714,
+  1156,
+  1744,
+  911,
+  892,
+  12002,
+  624,
+  151668,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  746,
+  59789,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  16,
+  17,
+  23,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "unknown_tool",
+   "call": {
+    "name": "set_motor",
+    "arguments": {
+     "camera_id": 128
+    }
+   }
+  }
+ ]
+}

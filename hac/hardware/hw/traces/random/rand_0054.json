@@ -1,0 +1,96 @@
+{
+ "name": "rand_0054",
+ "source": "gen_random_traces.py",
+ "generated_text": "I need to read the temperature first, then adjust the motor.<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 42}}\n</tool_call>\nLet me check the sensor reading for you.\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 255}}\n</tool_call>\n<|im_end|>",
+ "token_count": 68,
+ "token_ids": [
+  40,
+  1184,
+  311,
+  1349,
+  279,
+  9315,
+  1156,
+  11,
+  1221,
+  7500,
+  279,
+  8872,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  19,
+  17,
+  11248,
+  151658,
+  198,
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  624,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  17,
+  20,
+  20,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 42
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 255
+    }
+   }
+  }
+ ]
+}

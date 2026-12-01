@@ -1,0 +1,66 @@
+{
+ "name": "rand_0185",
+ "source": "gen_random_traces.py",
+ "generated_text": "Let me check the sensor reading for you.<think>\nThe user wants a reading. I should call read_temperature.\n</think>\n<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 0}}\n</tool_call>\n<|im_end|>",
+ "token_count": 47,
+ "token_ids": [
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  13,
+  151667,
+  198,
+  785,
+  1196,
+  6801,
+  264,
+  5290,
+  13,
+  358,
+  1265,
+  1618,
+  1349,
+  53525,
+  624,
+  151668,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  15,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 0
+    }
+   }
+  }
+ ]
+}

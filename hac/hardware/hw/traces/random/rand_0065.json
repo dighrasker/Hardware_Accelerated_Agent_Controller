@@ -1,0 +1,124 @@
+{
+ "name": "rand_0065",
+ "source": "gen_random_traces.py",
+ "generated_text": "Okay, running the requested action.<think>\nMaybe I should use <tool_call> here, but first think about which sensor.\n</think>\n<tool_call>\n{\"name\": \"read_humidity\", \"arguments\": {\"camera_id\": 99}}\n</tool_call>\n<tool_call>\n{\"name\":\"read_temperature\",\"arguments\":{\"motor_id\":1}}\n</tool_call>\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": null}}\n</tool_call>\n<|im_end|>",
+ "token_count": 87,
+ "token_ids": [
+  32313,
+  11,
+  4303,
+  279,
+  11223,
+  1917,
+  13,
+  151667,
+  198,
+  21390,
+  358,
+  1265,
+  990,
+  220,
+  151657,
+  1588,
+  11,
+  714,
+  1156,
+  1744,
+  911,
+  892,
+  12002,
+  624,
+  151668,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  1523,
+  73926,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  24,
+  24,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  878,
+  53525,
+  2198,
+  16370,
+  22317,
+  57988,
+  842,
+  788,
+  16,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  845,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "unknown_tool",
+   "call": {
+    "name": "read_humidity",
+    "arguments": {
+     "camera_id": 99
+    }
+   }
+  },
+  {
+   "kind": "wrong_arg",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "motor_id": 1
+    }
+   }
+  },
+  {
+   "kind": "not_integer",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": null
+    }
+   }
+  }
+ ]
+}

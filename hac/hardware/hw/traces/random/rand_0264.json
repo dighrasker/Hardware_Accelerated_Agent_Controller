@@ -1,0 +1,54 @@
+{
+ "name": "rand_0264",
+ "source": "gen_random_traces.py",
+ "generated_text": "I need to read the temperature first, then adjust the motor.<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 128}}\n<|im_end|>",
+ "token_count": 35,
+ "token_ids": [
+  40,
+  1184,
+  311,
+  1349,
+  279,
+  9315,
+  1156,
+  11,
+  1221,
+  7500,
+  279,
+  8872,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  16,
+  17,
+  23,
+  11248,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "missing_close",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 128
+    }
+   }
+  }
+ ]
+}

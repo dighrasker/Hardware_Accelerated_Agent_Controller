@@ -1,0 +1,64 @@
+{
+ "name": "rand_0135",
+ "source": "gen_random_traces.py",
+ "generated_text": "Here is what I found after looking at the robot's status.<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": \"3\"}}\n</tool_call>\nThe temperature sensor is connected over I2C.\n<|im_end|>",
+ "token_count": 45,
+ "token_ids": [
+  8420,
+  374,
+  1128,
+  358,
+  1730,
+  1283,
+  3330,
+  518,
+  279,
+  12305,
+  594,
+  2639,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  330,
+  18,
+  95642,
+  151658,
+  198,
+  785,
+  9315,
+  12002,
+  374,
+  8433,
+  916,
+  358,
+  17,
+  34,
+  624,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "not_integer",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": "3"
+    }
+   }
+  }
+ ]
+}

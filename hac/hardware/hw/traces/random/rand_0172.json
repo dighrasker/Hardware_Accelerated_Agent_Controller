@@ -1,0 +1,138 @@
+{
+ "name": "rand_0172",
+ "source": "gen_random_traces.py",
+ "generated_text": "Let me check the sensor reading for you.<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 99}}\n</tool_call>\n<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": -5}}\n</tool_call>\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 104}}\n<tool_call>\n{\"name\":\"read_temperature\",\"arguments\":{\"sensor_id\":42}}\n</tool_call>\n<|im_end|>",
+ "token_count": 92,
+ "token_ids": [
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  24,
+  24,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  481,
+  20,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  16,
+  15,
+  19,
+  11248,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  878,
+  53525,
+  2198,
+  16370,
+  22317,
+  29511,
+  842,
+  788,
+  19,
+  17,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 99
+    }
+   }
+  },
+  {
+   "kind": "out_of_range",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": -5
+    }
+   }
+  },
+  {
+   "kind": "missing_close",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 104
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 42
+    }
+   }
+  }
+ ]
+}

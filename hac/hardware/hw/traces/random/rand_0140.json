@@ -1,0 +1,67 @@
+{
+ "name": "rand_0140",
+ "source": "gen_random_traces.py",
+ "generated_text": "Let me check the sensor reading for you.<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 3, \"camera_id\": 0}}\n</tool_call>\nLet me check the sensor reading for you.\n<|im_end|>",
+ "token_count": 47,
+ "token_ids": [
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  18,
+  11,
+  330,
+  24910,
+  842,
+  788,
+  220,
+  15,
+  11248,
+  151658,
+  198,
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  624,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "extra_arg",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 3,
+     "camera_id": 0
+    }
+   }
+  }
+ ]
+}

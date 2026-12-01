@@ -1,0 +1,132 @@
+{
+ "name": "rand_0047",
+ "source": "gen_random_traces.py",
+ "generated_text": "Let me check the sensor reading for you.<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 1}}\n<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 254, \"speed\": 32767}}\n</tool_call>\nThe temperature sensor is connected over I2C.\n<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": \"3\"}}\n</tool_call>\n<|im_end|>",
+ "token_count": 94,
+ "token_ids": [
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  16,
+  11248,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  746,
+  59789,
+  16944,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  57988,
+  842,
+  788,
+  220,
+  17,
+  20,
+  19,
+  11,
+  330,
+  20374,
+  788,
+  220,
+  18,
+  17,
+  22,
+  21,
+  22,
+  11248,
+  151658,
+  198,
+  785,
+  9315,
+  12002,
+  374,
+  8433,
+  916,
+  358,
+  17,
+  34,
+  624,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  330,
+  18,
+  95642,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "missing_close",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 1
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "set_motor_speed",
+    "arguments": {
+     "motor_id": 254,
+     "speed": 32767
+    }
+   }
+  },
+  {
+   "kind": "not_integer",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": "3"
+    }
+   }
+  }
+ ]
+}

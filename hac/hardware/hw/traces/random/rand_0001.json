@@ -1,0 +1,158 @@
+{
+ "name": "rand_0001",
+ "source": "gen_random_traces.py",
+ "generated_text": "Let me check the sensor reading for you.<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"speed\": -75}}\n</tool_call>\nHere is what I found after looking at the robot's status.\n<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 255}}\n</tool_call>\n<tool_call>\n{\"name\":\"capture\",\"arguments\":{\"speed\":32767,\"motor_id\":42}}\n</tool_call>\n<tool_call>\n{\"name\":\"read_temperature\",\"arguments\":{\"sensor_id\":99}}\n</tool_call>\n<|im_end|>",
+ "token_count": 111,
+ "token_ids": [
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  746,
+  59789,
+  16944,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  20374,
+  788,
+  481,
+  22,
+  20,
+  11248,
+  151658,
+  198,
+  8420,
+  374,
+  1128,
+  358,
+  1730,
+  1283,
+  3330,
+  518,
+  279,
+  12305,
+  594,
+  2639,
+  624,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  17,
+  20,
+  20,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  45070,
+  2198,
+  16370,
+  22317,
+  20374,
+  788,
+  18,
+  17,
+  22,
+  21,
+  22,
+  1335,
+  57988,
+  842,
+  788,
+  19,
+  17,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  878,
+  53525,
+  2198,
+  16370,
+  22317,
+  29511,
+  842,
+  788,
+  24,
+  24,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "missing_arg",
+   "call": {
+    "name": "set_motor_speed",
+    "arguments": {
+     "speed": -75
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 255
+    }
+   }
+  },
+  {
+   "kind": "unknown_tool",
+   "call": {
+    "name": "capture",
+    "arguments": {
+     "speed": 32767,
+     "motor_id": 42
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 99
+    }
+   }
+  }
+ ]
+}

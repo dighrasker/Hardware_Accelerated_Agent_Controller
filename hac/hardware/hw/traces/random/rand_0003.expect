@@ -1,0 +1,5 @@
+X out_of_range
+D 2 1 0
+D 3 12 0
+X aborted
+D 3 42 -32768

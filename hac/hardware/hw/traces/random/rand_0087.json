@@ -1,0 +1,98 @@
+{
+ "name": "rand_0087",
+ "source": "gen_random_traces.py",
+ "generated_text": "I need to read the temperature first, then adjust the motor.<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"motor_id\": 1}}\n</tool_call>\n<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 12}\n</tool_call>\nHere is what I found after looking at the robot's status.\n<|im_end|>",
+ "token_count": 70,
+ "token_ids": [
+  40,
+  1184,
+  311,
+  1349,
+  279,
+  9315,
+  1156,
+  11,
+  1221,
+  7500,
+  279,
+  8872,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  57988,
+  842,
+  788,
+  220,
+  16,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  16,
+  17,
+  532,
+  151658,
+  198,
+  8420,
+  374,
+  1128,
+  358,
+  1730,
+  1283,
+  3330,
+  518,
+  279,
+  12305,
+  594,
+  2639,
+  624,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "wrong_arg",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "motor_id": 1
+    }
+   }
+  },
+  {
+   "kind": "bad_json",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 12
+    }
+   }
+  }
+ ]
+}

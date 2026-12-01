@@ -1,0 +1,99 @@
+{
+ "name": "rand_0083",
+ "source": "gen_random_traces.py",
+ "generated_text": "I need to read the temperature first, then adjust the motor.<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 99}}\n</tool_call>\n<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 182, \"speed\": 32767}}\n</tool_call>\n<|im_end|>",
+ "token_count": 70,
+ "token_ids": [
+  40,
+  1184,
+  311,
+  1349,
+  279,
+  9315,
+  1156,
+  11,
+  1221,
+  7500,
+  279,
+  8872,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  24,
+  24,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  746,
+  59789,
+  16944,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  57988,
+  842,
+  788,
+  220,
+  16,
+  23,
+  17,
+  11,
+  330,
+  20374,
+  788,
+  220,
+  18,
+  17,
+  22,
+  21,
+  22,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 99
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "set_motor_speed",
+    "arguments": {
+     "motor_id": 182,
+     "speed": 32767
+    }
+   }
+  }
+ ]
+}

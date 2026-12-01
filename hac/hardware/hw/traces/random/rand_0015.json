@@ -1,0 +1,57 @@
+{
+ "name": "rand_0015",
+ "source": "gen_random_traces.py",
+ "generated_text": "Setting the motor speed as requested.<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 3}}\n</tool_call>\nLet me check the sensor reading for you.\n<|im_end|>",
+ "token_count": 38,
+ "token_ids": [
+  15400,
+  279,
+  8872,
+  4628,
+  438,
+  11223,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  18,
+  11248,
+  151658,
+  198,
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  624,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 3
+    }
+   }
+  }
+ ]
+}

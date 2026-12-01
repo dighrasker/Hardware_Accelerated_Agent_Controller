@@ -4,11 +4,26 @@
 // Consumes validated hac_cmd_t packets from json_tool_parser, drops error
 // packets, routes valid commands to the target peripheral via req/ack
 // handshakes, propagates backpressure upstream, and measures cycle-accurate
-// control-path latency from token_detokenizer.call_start to peripheral req.
+// latency for EVERY call (calls can overlap in the pipeline).
+//
+// Latency instrumentation (all in clock cycles):
+//   ctrl     = <tool_call> accepted   -> first cycle periph req is high
+//   dispatch = </tool_call> accepted  -> first cycle periph req is high
+//   e2e      = <tool_call> accepted   -> peripheral ack
+//
+// How per-call timing works: a free-running cycle counter is sampled into two
+// small FIFOs -- one entry per call on call_start, one on call_close (the
+// token that closes the call: </tool_call>, EOS, or a new <tool_call>).
+// Every call produces exactly one command packet (valid or error), so both
+// FIFOs are popped on every cmd handshake and stay aligned with the commands.
+// (The original single timer was overwritten when the next <tool_call>
+// arrived before the previous command reached its peripheral.)
 // =============================================================================
 module cmd_dispatcher
   import hac_pkg::*;
-(
+#(
+  parameter int TS_DEPTH = 4   // max calls in flight between <tool_call> and cmd
+)(
   input  logic                       clk,
   input  logic                       rst_n,
 
@@ -17,8 +32,9 @@ module cmd_dispatcher
   output logic                       cmd_ready,
   input  hac_cmd_t                   cmd,
 
-  // ---- sideband timing trigger from token_detokenizer ----
-  input  logic                       call_start, // 1-cycle pulse on <tool_call>
+  // ---- sideband timing triggers (1-cycle pulses, from hac_top) ----
+  input  logic                       call_start, // <tool_call> accepted
+  input  logic                       call_close, // token that closed the call accepted
 
   // ---- peripheral 0: temperature sensor (read_temperature) ----
   output logic                       temp_req,
@@ -37,13 +53,16 @@ module cmd_dispatcher
   output logic signed [VALUE_W-1:0]  motor_speed,
 
   // ---- performance & instrumentation counters ----
-  output logic [31:0]                last_ctrl_latency,  // <tool_call> -> periph_req
-  output logic [31:0]                total_ctrl_latency, // sum of valid ctrl latencies
-  output logic [31:0]                last_e2e_latency,   // <tool_call> -> periph_ack
-  output logic [31:0]                cnt_dispatched,     // valid commands issued
-  output logic [31:0]                cnt_completed,      // peripheral acks received
-  output logic [31:0]                cnt_dropped,        // commands dropped due to err
-  output logic [31:0]                cnt_backpressure    // cycles cmd_valid && !cmd_ready
+  output logic [31:0]                last_ctrl_latency,      // <tool_call>  -> periph req
+  output logic [31:0]                total_ctrl_latency,     // sum over dispatched calls
+  output logic [31:0]                last_dispatch_latency,  // </tool_call> -> periph req
+  output logic [31:0]                total_dispatch_latency, // sum over dispatched calls
+  output logic [31:0]                last_e2e_latency,       // <tool_call>  -> periph ack
+  output logic [31:0]                cnt_dispatched,         // valid commands issued
+  output logic [31:0]                cnt_completed,          // peripheral acks received
+  output logic [31:0]                cnt_dropped,            // commands dropped due to err
+  output logic [31:0]                cnt_backpressure,       // cycles cmd_valid && !cmd_ready
+  output logic                       ts_overflow             // sticky: timing FIFO overflowed
 );
 
   // ---------------------------------------------------------------------------
@@ -56,11 +75,7 @@ module cmd_dispatcher
 
   state_e   state;
   hac_cmd_t active_cmd;
-
-  // Latency measurement state
-  logic        timer_active;
-  logic [31:0] timer_cnt;
-  logic        ctrl_lat_captured;
+  logic     first_req_cycle;   // 1 on the first cycle req is high for active_cmd
 
   // ---------------------------------------------------------------------------
   // Handshake & Peripheral Output Muxing
@@ -69,7 +84,6 @@ module cmd_dispatcher
 
   wire cmd_fire = cmd_valid && cmd_ready;
 
-  // Drive peripheral requests combinationally from active_cmd while in S_DISPATCH
   always_comb begin
     temp_req       = 1'b0;
     temp_sensor_id = active_cmd.device_id;
@@ -86,12 +100,11 @@ module cmd_dispatcher
         OP_READ_TEMP   : temp_req  = 1'b1;
         OP_CAPTURE_IMG : cam_req   = 1'b1;
         OP_SET_MOTOR   : motor_req = 1'b1;
-        default        : ; // No request driven
+        default        : ;
       endcase
     end
   end
 
-  // Select acknowledgment from the currently active peripheral
   logic active_ack;
   always_comb begin
     unique case (active_cmd.opcode)
@@ -102,86 +115,104 @@ module cmd_dispatcher
     endcase
   end
 
-  wire any_periph_req = temp_req || cam_req || motor_req;
+  // ---------------------------------------------------------------------------
+  // Per-call timestamp FIFOs
+  // ---------------------------------------------------------------------------
+  localparam int PTR_W = $clog2(TS_DEPTH);
+
+  logic [31:0]      cycle;                       // free-running cycle counter
+  logic [31:0]      start_ts [TS_DEPTH];
+  logic [31:0]      close_ts [TS_DEPTH];
+  logic [PTR_W-1:0] s_wr, s_rd, c_wr, c_rd;
+  logic [PTR_W:0]   s_cnt, c_cnt;
+
+  // timestamps of the command currently being dispatched
+  logic [31:0]      act_start, act_close;
+
+  wire s_pop = cmd_fire && (s_cnt != '0);
+  wire c_pop = cmd_fire && (c_cnt != '0);
 
   // ---------------------------------------------------------------------------
-  // Sequential Dispatch Control & Cycle Counters
+  // Sequential Dispatch Control & Counters
   // ---------------------------------------------------------------------------
   always_ff @(posedge clk or negedge rst_n) begin
     if (!rst_n) begin
-      state              <= S_IDLE;
-      active_cmd         <= '0;
-      timer_active       <= 1'b0;
-      timer_cnt          <= '0;
-      ctrl_lat_captured  <= 1'b0;
-      last_ctrl_latency  <= '0;
-      total_ctrl_latency <= '0;
-      last_e2e_latency   <= '0;
-      cnt_dispatched     <= '0;
-      cnt_completed      <= '0;
-      cnt_dropped        <= '0;
-      cnt_backpressure   <= '0;
+      state                  <= S_IDLE;
+      active_cmd             <= '0;
+      first_req_cycle        <= 1'b0;
+      cycle                  <= '0;
+      s_wr <= '0; s_rd <= '0; s_cnt <= '0;
+      c_wr <= '0; c_rd <= '0; c_cnt <= '0;
+      act_start              <= '0;
+      act_close              <= '0;
+      last_ctrl_latency      <= '0;
+      total_ctrl_latency     <= '0;
+      last_dispatch_latency  <= '0;
+      total_dispatch_latency <= '0;
+      last_e2e_latency       <= '0;
+      cnt_dispatched         <= '0;
+      cnt_completed          <= '0;
+      cnt_dropped            <= '0;
+      cnt_backpressure       <= '0;
+      ts_overflow            <= 1'b0;
     end else begin
-      // -----------------------------------------------------------------------
-      // 1. Latency Timer Control
-      // -----------------------------------------------------------------------
-      // Start timer on the cycle <tool_call> is accepted by token_detokenizer.
-      // Note: if call_start fires while S_DISPATCH is still finishing a prior
-      // call, timer restarts for the new call as soon as it enters the pipeline.
+      cycle <= cycle + 32'd1;
+
+      // ---- timestamp FIFOs: push on call boundaries, pop per command ----
       if (call_start) begin
-        timer_active      <= 1'b1;
-        timer_cnt         <= 32'd1; // Count the acceptance cycle itself
-        ctrl_lat_captured <= 1'b0;
-      end else if (timer_active) begin
-        timer_cnt <= timer_cnt + 32'd1;
+        start_ts[s_wr] <= cycle;
+        s_wr <= s_wr + PTR_W'(1);
       end
-
-      // Capture control-path latency on the FIRST cycle periph_req goes high
-      if (any_periph_req && timer_active && !ctrl_lat_captured) begin
-        last_ctrl_latency  <= timer_cnt;
-        total_ctrl_latency <= total_ctrl_latency + timer_cnt;
-        ctrl_lat_captured  <= 1'b1;
+      if (call_close) begin
+        close_ts[c_wr] <= cycle;
+        c_wr <= c_wr + PTR_W'(1);
       end
+      if (s_pop) s_rd <= s_rd + PTR_W'(1);
+      if (c_pop) c_rd <= c_rd + PTR_W'(1);
+      s_cnt <= s_cnt + (PTR_W+1)'(call_start) - (PTR_W+1)'(s_pop);
+      c_cnt <= c_cnt + (PTR_W+1)'(call_close) - (PTR_W+1)'(c_pop);
+      if ((call_start && s_cnt == (PTR_W+1)'(TS_DEPTH) && !s_pop) ||
+          (call_close && c_cnt == (PTR_W+1)'(TS_DEPTH) && !c_pop))
+        ts_overflow <= 1'b1;
 
-      // -----------------------------------------------------------------------
-      // 2. Dispatch State Machine
-      // -----------------------------------------------------------------------
+      // ---- latency capture on the first cycle req is high ----
+      if (first_req_cycle) begin
+        last_ctrl_latency      <= cycle - act_start;
+        total_ctrl_latency     <= total_ctrl_latency + (cycle - act_start);
+        last_dispatch_latency  <= cycle - act_close;
+        total_dispatch_latency <= total_dispatch_latency + (cycle - act_close);
+      end
+      first_req_cycle <= 1'b0;
+
+      // ---- dispatch state machine ----
       unique case (state)
         S_IDLE: begin
           if (cmd_fire) begin
             if (cmd.err != ERR_NONE || cmd.opcode == OP_NONE) begin
-              // Invalid / aborted / malformed tool call: drop silently
-              cnt_dropped  <= cnt_dropped + 32'd1;
-              timer_active <= 1'b0;
+              cnt_dropped <= cnt_dropped + 32'd1;   // invalid / aborted: drop
             end else begin
-              // Valid command: latch and begin peripheral handshake next cycle
-              active_cmd     <= cmd;
-              state          <= S_DISPATCH;
-              cnt_dispatched <= cnt_dispatched + 32'd1;
+              active_cmd      <= cmd;
+              act_start       <= start_ts[s_rd];
+              act_close       <= close_ts[c_rd];
+              state           <= S_DISPATCH;
+              first_req_cycle <= 1'b1;
+              cnt_dispatched  <= cnt_dispatched + 32'd1;
             end
           end
         end
 
         S_DISPATCH: begin
           if (active_ack) begin
-            state         <= S_IDLE;
-            cnt_completed <= cnt_completed + 32'd1;
-            if (timer_active) begin
-              last_e2e_latency <= timer_cnt;
-              timer_active     <= 1'b0;
-            end
+            state            <= S_IDLE;
+            cnt_completed    <= cnt_completed + 32'd1;
+            last_e2e_latency <= cycle - act_start;
           end
         end
 
         default: state <= S_IDLE;
       endcase
 
-      // -----------------------------------------------------------------------
-      // 3. Backpressure Counter
-      // -----------------------------------------------------------------------
-      if (cmd_valid && !cmd_ready) begin
-        cnt_backpressure <= cnt_backpressure + 32'd1;
-      end
+      if (cmd_valid && !cmd_ready) cnt_backpressure <= cnt_backpressure + 32'd1;
     end
   end
 

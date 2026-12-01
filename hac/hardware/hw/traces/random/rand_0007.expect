@@ -1,0 +1,4 @@
+D 1 42 0
+D 2 128 0
+X out_of_range
+X missing_arg

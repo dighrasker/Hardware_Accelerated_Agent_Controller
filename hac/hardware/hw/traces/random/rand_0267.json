@@ -1,0 +1,43 @@
+{
+ "name": "rand_0267",
+ "source": "gen_random_traces.py",
+ "generated_text": "Okay, running the requested action.<tool_call>\n{name:\"read_temperature\",\"arguments\":{\"sensor_id\":2}}\n</tool_call>\n<|im_end|>",
+ "token_count": 24,
+ "token_ids": [
+  32313,
+  11,
+  4303,
+  279,
+  11223,
+  1917,
+  13,
+  151657,
+  198,
+  47006,
+  2974,
+  878,
+  53525,
+  2198,
+  16370,
+  22317,
+  29511,
+  842,
+  788,
+  17,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "bad_json",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 2
+    }
+   }
+  }
+ ]
+}

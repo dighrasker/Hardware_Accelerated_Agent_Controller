@@ -1,0 +1,72 @@
+{
+ "name": "rand_0151",
+ "source": "gen_random_traces.py",
+ "generated_text": "Sure, I can help with that.<think>\nMaybe I should use <tool_call> here, but first think about which sensor.\n</think>\n<tool_call>\n{\"name\":\"set_motor_speed\",\"arguments\":{\"motor_id\":254,\"speed\":0}}\n</tool_call>\n<|im_end|>",
+ "token_count": 52,
+ "token_ids": [
+  39814,
+  11,
+  358,
+  646,
+  1492,
+  448,
+  429,
+  13,
+  151667,
+  198,
+  21390,
+  358,
+  1265,
+  990,
+  220,
+  151657,
+  1588,
+  11,
+  714,
+  1156,
+  1744,
+  911,
+  892,
+  12002,
+  624,
+  151668,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  746,
+  59789,
+  16944,
+  2198,
+  16370,
+  22317,
+  57988,
+  842,
+  788,
+  17,
+  20,
+  19,
+  1335,
+  20374,
+  788,
+  15,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "set_motor_speed",
+    "arguments": {
+     "motor_id": 254,
+     "speed": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+D 2 0 0
+X not_integer
+D 3 128 -32768
+X bad_json

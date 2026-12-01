@@ -1,0 +1,99 @@
+{
+ "name": "rand_0032",
+ "source": "gen_random_traces.py",
+ "generated_text": "Setting the motor speed as requested.<think>\nThe motor id is probably 2 and the speed should be lower.\n</think>\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 12}}\n</tool_call>\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 2.0}}\n</tool_call>\n<|im_end|>",
+ "token_count": 71,
+ "token_ids": [
+  15400,
+  279,
+  8872,
+  4628,
+  438,
+  11223,
+  13,
+  151667,
+  198,
+  785,
+  8872,
+  877,
+  374,
+  4658,
+  220,
+  17,
+  323,
+  279,
+  4628,
+  1265,
+  387,
+  4722,
+  624,
+  151668,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  16,
+  17,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  17,
+  13,
+  15,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 12
+    }
+   }
+  },
+  {
+   "kind": "not_integer",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 2.0
+    }
+   }
+  }
+ ]
+}

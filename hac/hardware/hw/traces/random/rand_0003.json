@@ -1,0 +1,182 @@
+{
+ "name": "rand_0003",
+ "source": "gen_random_traces.py",
+ "generated_text": "Setting the motor speed as requested.<tool_call>\n{\"name\":\"capture_image\",\"arguments\":{\"camera_id\":-5}}\n</tool_call>\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 1}}\n</tool_call>\n<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 12, \"speed\": 0}}\n</tool_call>\n<tool_call>\n{\"name\":\"set_motor_speed\",\"arguments\":{\"motor_id\":255,\"speed\":-1}}\n<tool_call>\n{\"name\":\"set_motor_speed\",\"arguments\":{\"motor_id\":42,\"speed\":-32768}}\n</tool_call>\n<|im_end|>",
+ "token_count": 124,
+ "token_ids": [
+  15400,
+  279,
+  8872,
+  4628,
+  438,
+  11223,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  45070,
+  4954,
+  2198,
+  16370,
+  22317,
+  24910,
+  842,
+  52052,
+  20,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  16,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  746,
+  59789,
+  16944,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  57988,
+  842,
+  788,
+  220,
+  16,
+  17,
+  11,
+  330,
+  20374,
+  788,
+  220,
+  15,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  746,
+  59789,
+  16944,
+  2198,
+  16370,
+  22317,
+  57988,
+  842,
+  788,
+  17,
+  20,
+  20,
+  1335,
+  20374,
+  52052,
+  16,
+  11248,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  746,
+  59789,
+  16944,
+  2198,
+  16370,
+  22317,
+  57988,
+  842,
+  788,
+  19,
+  17,
+  1335,
+  20374,
+  52052,
+  18,
+  17,
+  22,
+  21,
+  23,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "out_of_range",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": -5
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 1
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "set_motor_speed",
+    "arguments": {
+     "motor_id": 12,
+     "speed": 0
+    }
+   }
+  },
+  {
+   "kind": "missing_close",
+   "call": {
+    "name": "set_motor_speed",
+    "arguments": {
+     "motor_id": 255,
+     "speed": -1
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "set_motor_speed",
+    "arguments": {
+     "motor_id": 42,
+     "speed": -32768
+    }
+   }
+  }
+ ]
+}

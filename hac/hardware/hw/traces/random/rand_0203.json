@@ -1,0 +1,80 @@
+{
+ "name": "rand_0203",
+ "source": "gen_random_traces.py",
+ "generated_text": "Okay, running the requested action.<tool_call>\n{\"name\":\"capture_image\",\"arguments\":{\"camera_id\":99}}\n</tool_call>\n<tool_call>\n{\"name\":\"read_temperature\",\"arguments\":{\"sensor_id\":0}}\n</tool_call>\nLet me check the sensor reading for you.\n<|im_end|>",
+ "token_count": 52,
+ "token_ids": [
+  32313,
+  11,
+  4303,
+  279,
+  11223,
+  1917,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  45070,
+  4954,
+  2198,
+  16370,
+  22317,
+  24910,
+  842,
+  788,
+  24,
+  24,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  878,
+  53525,
+  2198,
+  16370,
+  22317,
+  29511,
+  842,
+  788,
+  15,
+  11248,
+  151658,
+  198,
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  624,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 99
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 0
+    }
+   }
+  }
+ ]
+}

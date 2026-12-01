@@ -1,0 +1,101 @@
+{
+ "name": "rand_0178",
+ "source": "gen_random_traces.py",
+ "generated_text": "Okay, running the requested action.<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 7, \"speed\": -75}}\n</tool_call>\n<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 128, \"speed\": -24749}}\n</tool_call>\n<|im_end|>",
+ "token_count": 71,
+ "token_ids": [
+  32313,
+  11,
+  4303,
+  279,
+  11223,
+  1917,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  746,
+  59789,
+  16944,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  57988,
+  842,
+  788,
+  220,
+  22,
+  11,
+  330,
+  20374,
+  788,
+  481,
+  22,
+  20,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  746,
+  59789,
+  16944,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  57988,
+  842,
+  788,
+  220,
+  16,
+  17,
+  23,
+  11,
+  330,
+  20374,
+  788,
+  481,
+  17,
+  19,
+  22,
+  19,
+  24,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "set_motor_speed",
+    "arguments": {
+     "motor_id": 7,
+     "speed": -75
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "set_motor_speed",
+    "arguments": {
+     "motor_id": 128,
+     "speed": -24749
+    }
+   }
+  }
+ ]
+}

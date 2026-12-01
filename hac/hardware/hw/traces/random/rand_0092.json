@@ -1,0 +1,58 @@
+{
+ "name": "rand_0092",
+ "source": "gen_random_traces.py",
+ "generated_text": "Okay, running the requested action.<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 2}}\n</tool_call>\nThe temperature sensor is connected over I2C.\n<|im_end|>",
+ "token_count": 39,
+ "token_ids": [
+  32313,
+  11,
+  4303,
+  279,
+  11223,
+  1917,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  17,
+  11248,
+  151658,
+  198,
+  785,
+  9315,
+  12002,
+  374,
+  8433,
+  916,
+  358,
+  17,
+  34,
+  624,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 2
+    }
+   }
+  }
+ ]
+}

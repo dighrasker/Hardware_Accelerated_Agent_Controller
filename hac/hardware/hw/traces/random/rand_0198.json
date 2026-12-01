@@ -1,0 +1,110 @@
+{
+ "name": "rand_0198",
+ "source": "gen_random_traces.py",
+ "generated_text": "Sure, I can help with that.<tool_call>\n{\"name\":\"capture_image\",\"arguments\":{}}\n</tool_call>\n<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 7, \"speed\": 100}}\n</tool_call>\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 2}}\n</tool_call>\n<|im_end|>",
+ "token_count": 74,
+ "token_ids": [
+  39814,
+  11,
+  358,
+  646,
+  1492,
+  448,
+  429,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  45070,
+  4954,
+  2198,
+  16370,
+  788,
+  6257,
+  532,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  746,
+  59789,
+  16944,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  57988,
+  842,
+  788,
+  220,
+  22,
+  11,
+  330,
+  20374,
+  788,
+  220,
+  16,
+  15,
+  15,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  17,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "missing_arg",
+   "call": {
+    "name": "capture_image",
+    "arguments": {}
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "set_motor_speed",
+    "arguments": {
+     "motor_id": 7,
+     "speed": 100
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 2
+    }
+   }
+  }
+ ]
+}

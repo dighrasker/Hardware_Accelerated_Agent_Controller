@@ -1,0 +1,94 @@
+{
+ "name": "rand_0233",
+ "source": "gen_random_traces.py",
+ "generated_text": "Setting the motor speed as requested.<think>\nMaybe I should use <tool_call> here, but first think about which sensor.\n</think>\n<tool_call>\n{\"name\":\"capture_image\",\"arguments\":{\"camera_id\":\"3\"}}\n</tool_call>\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 99}}\n</tool_call>\n<|im_end|>",
+ "token_count": 66,
+ "token_ids": [
+  15400,
+  279,
+  8872,
+  4628,
+  438,
+  11223,
+  13,
+  151667,
+  198,
+  21390,
+  358,
+  1265,
+  990,
+  220,
+  151657,
+  1588,
+  11,
+  714,
+  1156,
+  1744,
+  911,
+  892,
+  12002,
+  624,
+  151668,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  45070,
+  4954,
+  2198,
+  16370,
+  22317,
+  24910,
+  842,
+  3252,
+  18,
+  95642,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  24,
+  24,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "not_integer",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": "3"
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 99
+    }
+   }
+  }
+ ]
+}

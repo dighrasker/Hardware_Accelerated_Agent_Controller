@@ -1,0 +1,88 @@
+{
+ "name": "rand_0259",
+ "source": "gen_random_traces.py",
+ "generated_text": "The temperature sensor is connected over I2C.<tool_call>\n{\"name\":\"capture_image\",\"arguments\":{\"camera_id\":0}}\n</tool_call>\n<tool_call>\n{\"name\":\"read_temperature\",\"arguments\":{\"sensor_id\":128,\"motor_id\":5}}\n</tool_call>\nSetting the motor speed as requested.\n<|im_end|>",
+ "token_count": 59,
+ "token_ids": [
+  785,
+  9315,
+  12002,
+  374,
+  8433,
+  916,
+  358,
+  17,
+  34,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  45070,
+  4954,
+  2198,
+  16370,
+  22317,
+  24910,
+  842,
+  788,
+  15,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  878,
+  53525,
+  2198,
+  16370,
+  22317,
+  29511,
+  842,
+  788,
+  16,
+  17,
+  23,
+  1335,
+  57988,
+  842,
+  788,
+  20,
+  11248,
+  151658,
+  198,
+  15400,
+  279,
+  8872,
+  4628,
+  438,
+  11223,
+  624,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 0
+    }
+   }
+  },
+  {
+   "kind": "extra_arg",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 128,
+     "motor_id": 5
+    }
+   }
+  }
+ ]
+}

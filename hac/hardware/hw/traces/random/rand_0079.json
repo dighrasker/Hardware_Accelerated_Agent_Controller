@@ -1,0 +1,103 @@
+{
+ "name": "rand_0079",
+ "source": "gen_random_traces.py",
+ "generated_text": "Let me check the sensor reading for you.<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 1}}\n</tool_call>\nI'll capture an image from the camera now.\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 3}}\n</tool_call>\nHere is what I found after looking at the robot's status.\n<|im_end|>",
+ "token_count": 75,
+ "token_ids": [
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  16,
+  11248,
+  151658,
+  198,
+  40,
+  3278,
+  12322,
+  458,
+  2168,
+  504,
+  279,
+  6249,
+  1431,
+  624,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  18,
+  11248,
+  151658,
+  198,
+  8420,
+  374,
+  1128,
+  358,
+  1730,
+  1283,
+  3330,
+  518,
+  279,
+  12305,
+  594,
+  2639,
+  624,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 1
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 3
+    }
+   }
+  }
+ ]
+}

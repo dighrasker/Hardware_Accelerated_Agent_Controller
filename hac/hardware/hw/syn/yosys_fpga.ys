@@ -1,0 +1,5 @@
+# Xilinx 7-series LUT / flip-flop count (no vendor tools needed).
+# Run from hw/:  make syn-yosys   (it runs prep_yosys_src.py first)
+read_verilog -sv build/syn_src/hac_pkg.sv build/syn_src/token_rom.sv build/syn_src/token_detokenizer.sv build/syn_src/json_tool_parser.sv build/syn_src/cmd_dispatcher.sv build/syn_src/hac_top.sv build/syn_src/hac_core_wrap.sv
+synth_xilinx -top $TOP -family xc7 -flatten
+tee -o build/syn/fpga_$TOP.rpt stat

@@ -48,11 +48,18 @@ module hac_top
   // ---- backend dispatch & latency instrumentation ----
   output logic [31:0]                last_ctrl_latency,  // <tool_call> -> periph_req
   output logic [31:0]                total_ctrl_latency, // sum of valid ctrl latencies
+  output logic [31:0]                last_dispatch_latency,  // </tool_call> -> periph_req
+  output logic [31:0]                total_dispatch_latency, // sum over dispatched calls
   output logic [31:0]                last_e2e_latency,   // <tool_call> -> periph_ack
   output logic [31:0]                cnt_dispatched,     // valid commands issued
   output logic [31:0]                cnt_completed,      // peripheral acks received
   output logic [31:0]                cnt_dropped,        // commands dropped due to err
-  output logic [31:0]                cnt_be_backpressure // cycles cmd_valid && !cmd_ready
+  output logic [31:0]                cnt_be_backpressure, // cycles cmd_valid && !cmd_ready
+  output logic                       ts_overflow,         // timing FIFO overflowed (sticky)
+
+  // ---- timing pulses (exposed for testbench / MMIO) ----
+  output logic                       call_start,  // <tool_call> accepted
+  output logic                       call_close   // token closing the call accepted
 );
 
   // ---------------------------------------------------------------------------
@@ -62,7 +69,12 @@ module hac_top
   logic      beat_valid;
   logic      beat_ready;
   hac_beat_t beat;
-  logic      call_start;
+
+  // The token that ends a call: </tool_call>, end-of-sequence, or a new
+  // <tool_call> while one is open. One per call, same as call_start.
+  assign call_close = tok_valid && tok_ready && in_tool_call &&
+                      (tok_id == TOK_TOOL_END  || tok_id == TOK_IM_END ||
+                       tok_id == TOK_ENDOFTEXT || tok_id == TOK_TOOL_START);
 
   // Parser (json_tool_parser) -> Dispatcher (cmd_dispatcher)
   logic      cmd_valid;
@@ -117,6 +129,7 @@ module hac_top
     .cmd_ready          (cmd_ready),
     .cmd                (cmd),
     .call_start         (call_start),
+    .call_close         (call_close),
     .temp_req           (temp_req),
     .temp_ack           (temp_ack),
     .temp_sensor_id     (temp_sensor_id),
@@ -129,11 +142,14 @@ module hac_top
     .motor_speed        (motor_speed),
     .last_ctrl_latency  (last_ctrl_latency),
     .total_ctrl_latency (total_ctrl_latency),
+    .last_dispatch_latency  (last_dispatch_latency),
+    .total_dispatch_latency (total_dispatch_latency),
     .last_e2e_latency   (last_e2e_latency),
     .cnt_dispatched     (cnt_dispatched),
     .cnt_completed      (cnt_completed),
     .cnt_dropped        (cnt_dropped),
-    .cnt_backpressure   (cnt_be_backpressure)
+    .cnt_backpressure   (cnt_be_backpressure),
+    .ts_overflow        (ts_overflow)
   );
 
 endmodule

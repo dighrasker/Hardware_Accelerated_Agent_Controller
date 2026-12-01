@@ -1,0 +1,59 @@
+{
+ "name": "rand_0000",
+ "source": "gen_random_traces.py",
+ "generated_text": "I'll capture an image from the camera now.<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 99}}\n</tool_call>\nSetting the motor speed as requested.\n<|im_end|>",
+ "token_count": 40,
+ "token_ids": [
+  40,
+  3278,
+  12322,
+  458,
+  2168,
+  504,
+  279,
+  6249,
+  1431,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  24,
+  24,
+  11248,
+  151658,
+  198,
+  15400,
+  279,
+  8872,
+  4628,
+  438,
+  11223,
+  624,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 99
+    }
+   }
+  }
+ ]
+}

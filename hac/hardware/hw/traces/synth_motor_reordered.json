@@ -1,0 +1,220 @@
+{
+  "name": "synth_motor_reordered",
+  "source": "synthetic (make_trace.py)",
+  "generated_text": "<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"speed\": 100, \"motor_id\": 9}}\n</tool_call><|im_end|>",
+  "token_count": 30,
+  "token_ids": [
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    746,
+    59789,
+    16944,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    20374,
+    788,
+    220,
+    16,
+    15,
+    15,
+    11,
+    330,
+    57988,
+    842,
+    788,
+    220,
+    24,
+    11248,
+    151658,
+    151645
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "id": 151657,
+      "hex": "25069",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 1,
+      "id": 198,
+      "hex": "000C6",
+      "decoded": "\n"
+    },
+    {
+      "index": 2,
+      "id": 4913,
+      "hex": "01331",
+      "decoded": "{\""
+    },
+    {
+      "index": 3,
+      "id": 606,
+      "hex": "0025E",
+      "decoded": "name"
+    },
+    {
+      "index": 4,
+      "id": 788,
+      "hex": "00314",
+      "decoded": "\":"
+    },
+    {
+      "index": 5,
+      "id": 330,
+      "hex": "0014A",
+      "decoded": " \""
+    },
+    {
+      "index": 6,
+      "id": 746,
+      "hex": "002EA",
+      "decoded": "set"
+    },
+    {
+      "index": 7,
+      "id": 59789,
+      "hex": "0E98D",
+      "decoded": "_motor"
+    },
+    {
+      "index": 8,
+      "id": 16944,
+      "hex": "04230",
+      "decoded": "_speed"
+    },
+    {
+      "index": 9,
+      "id": 497,
+      "hex": "001F1",
+      "decoded": "\","
+    },
+    {
+      "index": 10,
+      "id": 330,
+      "hex": "0014A",
+      "decoded": " \""
+    },
+    {
+      "index": 11,
+      "id": 16370,
+      "hex": "03FF2",
+      "decoded": "arguments"
+    },
+    {
+      "index": 12,
+      "id": 788,
+      "hex": "00314",
+      "decoded": "\":"
+    },
+    {
+      "index": 13,
+      "id": 5212,
+      "hex": "0145C",
+      "decoded": " {\""
+    },
+    {
+      "index": 14,
+      "id": 20374,
+      "hex": "04F96",
+      "decoded": "speed"
+    },
+    {
+      "index": 15,
+      "id": 788,
+      "hex": "00314",
+      "decoded": "\":"
+    },
+    {
+      "index": 16,
+      "id": 220,
+      "hex": "000DC",
+      "decoded": " "
+    },
+    {
+      "index": 17,
+      "id": 16,
+      "hex": "00010",
+      "decoded": "1"
+    },
+    {
+      "index": 18,
+      "id": 15,
+      "hex": "0000F",
+      "decoded": "0"
+    },
+    {
+      "index": 19,
+      "id": 15,
+      "hex": "0000F",
+      "decoded": "0"
+    },
+    {
+      "index": 20,
+      "id": 11,
+      "hex": "0000B",
+      "decoded": ","
+    },
+    {
+      "index": 21,
+      "id": 330,
+      "hex": "0014A",
+      "decoded": " \""
+    },
+    {
+      "index": 22,
+      "id": 57988,
+      "hex": "0E284",
+      "decoded": "motor"
+    },
+    {
+      "index": 23,
+      "id": 842,
+      "hex": "0034A",
+      "decoded": "_id"
+    },
+    {
+      "index": 24,
+      "id": 788,
+      "hex": "00314",
+      "decoded": "\":"
+    },
+    {
+      "index": 25,
+      "id": 220,
+      "hex": "000DC",
+      "decoded": " "
+    },
+    {
+      "index": 26,
+      "id": 24,
+      "hex": "00018",
+      "decoded": "9"
+    },
+    {
+      "index": 27,
+      "id": 11248,
+      "hex": "02BF0",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 28,
+      "id": 151658,
+      "hex": "2506A",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 29,
+      "id": 151645,
+      "hex": "2505D",
+      "decoded": "<|im_end|>"
+    }
+  ]
+}

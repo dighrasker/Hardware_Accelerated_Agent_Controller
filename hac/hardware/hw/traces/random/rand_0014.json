@@ -1,0 +1,68 @@
+{
+ "name": "rand_0014",
+ "source": "gen_random_traces.py",
+ "generated_text": "Let me check the sensor reading for you.<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 3, \"motor_id\": 4}}\n</tool_call>\nThe temperature sensor is connected over I2C.\n<|im_end|>",
+ "token_count": 48,
+ "token_ids": [
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  18,
+  11,
+  330,
+  57988,
+  842,
+  788,
+  220,
+  19,
+  11248,
+  151658,
+  198,
+  785,
+  9315,
+  12002,
+  374,
+  8433,
+  916,
+  358,
+  17,
+  34,
+  624,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "extra_arg",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 3,
+     "motor_id": 4
+    }
+   }
+  }
+ ]
+}

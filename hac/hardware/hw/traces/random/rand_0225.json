@@ -1,0 +1,127 @@
+{
+ "name": "rand_0225",
+ "source": "gen_random_traces.py",
+ "generated_text": "Here is what I found after looking at the robot's status.<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 3}}\n</tool_call>\n<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 254}}\n</tool_call>\nLet me check the sensor reading for you.\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 128}}\n</tool_call>\n<|im_end|>",
+ "token_count": 90,
+ "token_ids": [
+  8420,
+  374,
+  1128,
+  358,
+  1730,
+  1283,
+  3330,
+  518,
+  279,
+  12305,
+  594,
+  2639,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  18,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  17,
+  20,
+  19,
+  11248,
+  151658,
+  198,
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  624,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  16,
+  17,
+  23,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 3
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 254
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 128
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "name": "rand_0177",
+ "source": "gen_random_traces.py",
+ "generated_text": "Setting the motor speed as requested.<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {}}\n</tool_call>\n<|im_end|>",
+ "token_count": 24,
+ "token_ids": [
+  15400,
+  279,
+  8872,
+  4628,
+  438,
+  11223,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  4687,
+  532,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "missing_arg",
+   "call": {
+    "name": "capture_image",
+    "arguments": {}
+   }
+  }
+ ]
+}

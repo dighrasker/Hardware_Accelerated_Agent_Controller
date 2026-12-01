@@ -1,0 +1,88 @@
+{
+ "name": "rand_0191",
+ "source": "gen_random_traces.py",
+ "generated_text": "Setting the motor speed as requested.<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 101}}\n</tool_call>\nSetting the motor speed as requested.\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 34}}\n</tool_call>\n<|im_end|>",
+ "token_count": 60,
+ "token_ids": [
+  15400,
+  279,
+  8872,
+  4628,
+  438,
+  11223,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  16,
+  15,
+  16,
+  11248,
+  151658,
+  198,
+  15400,
+  279,
+  8872,
+  4628,
+  438,
+  11223,
+  624,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  18,
+  19,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 101
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 34
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "name": "rand_0073",
+ "source": "gen_random_traces.py",
+ "generated_text": "Let me check the sensor reading for you.<tool_call>\n{\"name\" \"capture_image\", \"arguments\": {\"camera_id\": 1}}\n</tool_call>\n<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"motor_id\": 1}}\n</tool_call>\n<tool_call>\n{\"name\": \"read_temperature\",,  \"capture_image\", \"arguments\": {\"camera_id\": 7}}\n</tool_call>\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 3, \"units\": 7}}\n</tool_call>\n<|im_end|>",
+ "token_count": 106,
+ "token_ids": [
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  1,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  16,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  57988,
+  842,
+  788,
+  220,
+  16,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  11,
+  220,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  22,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  18,
+  11,
+  330,
+  25643,
+  788,
+  220,
+  22,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "bad_json",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 1
+    }
+   }
+  },
+  {
+   "kind": "wrong_arg",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "motor_id": 1
+    }
+   }
+  },
+  {
+   "kind": "bad_json",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 7
+    }
+   }
+  },
+  {
+   "kind": "extra_arg",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 3,
+     "units": 7
+    }
+   }
+  }
+ ]
+}

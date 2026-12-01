@@ -37,7 +37,9 @@ module temp_sensor_sim
       ack <= 1'b0; // 1-cycle pulse
 
       if (!busy) begin
-        if (req) begin
+        // !ack: the dispatcher still holds req for one cycle after our ack
+        // pulse; without this check that leftover req starts a 2nd operation
+        if (req && !ack) begin
           latched_id <= sensor_id;
           if (LATENCY <= 1) begin
             ack       <= 1'b1;
@@ -95,7 +97,9 @@ module camera_sim
       ack <= 1'b0;
 
       if (!busy) begin
-        if (req) begin
+        // !ack: the dispatcher still holds req for one cycle after our ack
+        // pulse; without this check that leftover req starts a 2nd operation
+        if (req && !ack) begin
           latched_id <= camera_id;
           if (LATENCY <= 1) begin
             ack       <= 1'b1;
@@ -156,7 +160,9 @@ module motor_ctrl_sim
       ack <= 1'b0;
 
       if (!busy) begin
-        if (req) begin
+        // !ack: the dispatcher still holds req for one cycle after our ack
+        // pulse; without this check that leftover req starts a 2nd operation
+        if (req && !ack) begin
           latched_id    <= motor_id;
           latched_speed <= speed;
           if (LATENCY <= 1) begin

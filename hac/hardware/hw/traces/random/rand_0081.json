@@ -1,0 +1,127 @@
+{
+ "name": "rand_0081",
+ "source": "gen_random_traces.py",
+ "generated_text": "I need to read the temperature first, then adjust the motor.<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 3, \"speed\": 1000}}\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 42}}\n</tool_call>\nOkay, running the requested action.\n<tool_call>\n{\"name\":\"read_temperature\",\"arguments\":{\"camera_id\":1}}\n</tool_call>\n<|im_end|>",
+ "token_count": 89,
+ "token_ids": [
+  40,
+  1184,
+  311,
+  1349,
+  279,
+  9315,
+  1156,
+  11,
+  1221,
+  7500,
+  279,
+  8872,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  746,
+  59789,
+  16944,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  57988,
+  842,
+  788,
+  220,
+  18,
+  11,
+  330,
+  20374,
+  788,
+  220,
+  16,
+  15,
+  15,
+  15,
+  11248,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  19,
+  17,
+  11248,
+  151658,
+  198,
+  32313,
+  11,
+  4303,
+  279,
+  11223,
+  1917,
+  624,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  878,
+  53525,
+  2198,
+  16370,
+  22317,
+  24910,
+  842,
+  788,
+  16,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "missing_close",
+   "call": {
+    "name": "set_motor_speed",
+    "arguments": {
+     "motor_id": 3,
+     "speed": 1000
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 42
+    }
+   }
+  },
+  {
+   "kind": "wrong_arg",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "camera_id": 1
+    }
+   }
+  }
+ ]
+}

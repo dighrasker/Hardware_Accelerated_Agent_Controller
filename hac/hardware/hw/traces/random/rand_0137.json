@@ -1,0 +1,63 @@
+{
+ "name": "rand_0137",
+ "source": "gen_random_traces.py",
+ "generated_text": "I'll capture an image from the camera now.<tool_call>\n{\"name\": \"read_humidity\", \"arguments\": {\"motor_id\": 7, \"speed\": 12452}}\n</tool_call>\n<|im_end|>",
+ "token_count": 43,
+ "token_ids": [
+  40,
+  3278,
+  12322,
+  458,
+  2168,
+  504,
+  279,
+  6249,
+  1431,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  1523,
+  73926,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  57988,
+  842,
+  788,
+  220,
+  22,
+  11,
+  330,
+  20374,
+  788,
+  220,
+  16,
+  17,
+  19,
+  20,
+  17,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "unknown_tool",
+   "call": {
+    "name": "read_humidity",
+    "arguments": {
+     "motor_id": 7,
+     "speed": 12452
+    }
+   }
+  }
+ ]
+}

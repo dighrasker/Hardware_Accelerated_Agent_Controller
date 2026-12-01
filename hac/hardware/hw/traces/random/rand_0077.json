@@ -1,0 +1,91 @@
+{
+ "name": "rand_0077",
+ "source": "gen_random_traces.py",
+ "generated_text": "The temperature sensor is connected over I2C.<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 2}}\n</tool_call>\nLet me check the sensor reading for you.\n<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 42}}\n</tool_call>\n<|im_end|>",
+ "token_count": 63,
+ "token_ids": [
+  785,
+  9315,
+  12002,
+  374,
+  8433,
+  916,
+  358,
+  17,
+  34,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  17,
+  11248,
+  151658,
+  198,
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  624,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  878,
+  53525,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  29511,
+  842,
+  788,
+  220,
+  19,
+  17,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 2
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "read_temperature",
+    "arguments": {
+     "sensor_id": 42
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "name": "rand_0071",
+ "source": "gen_random_traces.py",
+ "generated_text": "Here is what I found after looking at the robot's status.<think>\nThe motor id is probably 2 and the speed should be lower.\n</think>\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 2}}\n</tool_call>\n<|im_end|>",
+ "token_count": 53,
+ "token_ids": [
+  8420,
+  374,
+  1128,
+  358,
+  1730,
+  1283,
+  3330,
+  518,
+  279,
+  12305,
+  594,
+  2639,
+  13,
+  151667,
+  198,
+  785,
+  8872,
+  877,
+  374,
+  4658,
+  220,
+  17,
+  323,
+  279,
+  4628,
+  1265,
+  387,
+  4722,
+  624,
+  151668,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  17,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 2
+    }
+   }
+  }
+ ]
+}

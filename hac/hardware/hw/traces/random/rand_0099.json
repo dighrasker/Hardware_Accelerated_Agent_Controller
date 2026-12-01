@@ -1,0 +1,59 @@
+{
+ "name": "rand_0099",
+ "source": "gen_random_traces.py",
+ "generated_text": "I'll capture an image from the camera now.<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 254, \"speed\": 0}}\n<|im_end|>",
+ "token_count": 39,
+ "token_ids": [
+  40,
+  3278,
+  12322,
+  458,
+  2168,
+  504,
+  279,
+  6249,
+  1431,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  746,
+  59789,
+  16944,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  57988,
+  842,
+  788,
+  220,
+  17,
+  20,
+  19,
+  11,
+  330,
+  20374,
+  788,
+  220,
+  15,
+  11248,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "missing_close",
+   "call": {
+    "name": "set_motor_speed",
+    "arguments": {
+     "motor_id": 254,
+     "speed": 0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# Generic 2-input gate count, flip-flops, CMOS transistor estimate, logic depth.
+read_verilog -sv build/syn_src/hac_pkg.sv build/syn_src/token_rom.sv build/syn_src/token_detokenizer.sv build/syn_src/json_tool_parser.sv build/syn_src/cmd_dispatcher.sv build/syn_src/hac_top.sv build/syn_src/hac_core_wrap.sv
+synth -top $TOP -flatten
+abc -g AND,NAND,OR,NOR,XOR,XNOR,ANDNOT,ORNOT,MUX
+opt_clean
+tee -o build/syn/gates_$TOP.rpt stat
+tee -a build/syn/gates_$TOP.rpt stat -tech cmos
+tee -a build/syn/gates_$TOP.rpt ltp -noff

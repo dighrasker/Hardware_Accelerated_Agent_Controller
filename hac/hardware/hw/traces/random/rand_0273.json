@@ -1,0 +1,62 @@
+{
+ "name": "rand_0273",
+ "source": "gen_random_traces.py",
+ "generated_text": "Here is what I found after looking at the robot's status.<tool_call>\n{name: \"set_motor_speed\", \"arguments\": {\"speed\": 1, \"motor_id\": 99}}\n</tool_call>\n<|im_end|>",
+ "token_count": 42,
+ "token_ids": [
+  8420,
+  374,
+  1128,
+  358,
+  1730,
+  1283,
+  3330,
+  518,
+  279,
+  12305,
+  594,
+  2639,
+  13,
+  151657,
+  198,
+  47006,
+  25,
+  330,
+  746,
+  59789,
+  16944,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  20374,
+  788,
+  220,
+  16,
+  11,
+  330,
+  57988,
+  842,
+  788,
+  220,
+  24,
+  24,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "bad_json",
+   "call": {
+    "name": "set_motor_speed",
+    "arguments": {
+     "speed": 1,
+     "motor_id": 99
+    }
+   }
+  }
+ ]
+}

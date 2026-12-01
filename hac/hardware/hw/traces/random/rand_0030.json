@@ -1,0 +1,63 @@
+{
+ "name": "rand_0030",
+ "source": "gen_random_traces.py",
+ "generated_text": "Sure, I can help with that.<think>\nThe user wants a reading. I should call read_temperature.\n</think>\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\":}}\n</tool_call>\n<|im_end|>",
+ "token_count": 44,
+ "token_ids": [
+  39814,
+  11,
+  358,
+  646,
+  1492,
+  448,
+  429,
+  13,
+  151667,
+  198,
+  785,
+  1196,
+  6801,
+  264,
+  5290,
+  13,
+  358,
+  1265,
+  1618,
+  1349,
+  53525,
+  624,
+  151668,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  11248,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "bad_json",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 2
+    }
+   }
+  }
+ ]
+}

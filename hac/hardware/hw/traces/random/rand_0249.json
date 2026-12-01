@@ -1,0 +1,97 @@
+{
+ "name": "rand_0249",
+ "source": "gen_random_traces.py",
+ "generated_text": "Let me check the sensor reading for you.<tool_call>\n{\"name\": \"capture\", \"arguments\": {\"motor_id\": 48, \"speed\": -1000}}\n</tool_call>\n<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 0}}\n</tool_call>\nOkay, running the requested action.\n<|im_end|>",
+ "token_count": 68,
+ "token_ids": [
+  10061,
+  752,
+  1779,
+  279,
+  12002,
+  5290,
+  369,
+  498,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  57988,
+  842,
+  788,
+  220,
+  19,
+  23,
+  11,
+  330,
+  20374,
+  788,
+  481,
+  16,
+  15,
+  15,
+  15,
+  11248,
+  151658,
+  198,
+  151657,
+  198,
+  4913,
+  606,
+  788,
+  330,
+  45070,
+  4954,
+  497,
+  330,
+  16370,
+  788,
+  5212,
+  24910,
+  842,
+  788,
+  220,
+  15,
+  11248,
+  151658,
+  198,
+  32313,
+  11,
+  4303,
+  279,
+  11223,
+  1917,
+  624,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "unknown_tool",
+   "call": {
+    "name": "capture",
+    "arguments": {
+     "motor_id": 48,
+     "speed": -1000
+    }
+   }
+  },
+  {
+   "kind": "valid",
+   "call": {
+    "name": "capture_image",
+    "arguments": {
+     "camera_id": 0
+    }
+   }
+  }
+ ]
+}

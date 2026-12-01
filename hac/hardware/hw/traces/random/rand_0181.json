@@ -1,0 +1,42 @@
+{
+ "name": "rand_0181",
+ "source": "gen_random_traces.py",
+ "generated_text": "The temperature sensor is connected over I2C.<tool_call>\n{\"name\":\"capture_image\",\"arguments\":{}}\n</tool_call>\n<|im_end|>",
+ "token_count": 25,
+ "token_ids": [
+  785,
+  9315,
+  12002,
+  374,
+  8433,
+  916,
+  358,
+  17,
+  34,
+  13,
+  151657,
+  198,
+  4913,
+  606,
+  3252,
+  45070,
+  4954,
+  2198,
+  16370,
+  788,
+  6257,
+  532,
+  151658,
+  198,
+  151645
+ ],
+ "generated_calls": [
+  {
+   "kind": "missing_arg",
+   "call": {
+    "name": "capture_image",
+    "arguments": {}
+   }
+  }
+ ]
+}

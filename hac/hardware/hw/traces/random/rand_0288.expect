@@ -1,0 +1,4 @@
+D 1 128 0
+D 3 42 32767
+X bad_json
+X missing_arg

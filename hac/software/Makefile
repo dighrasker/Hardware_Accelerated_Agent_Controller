@@ -8,7 +8,8 @@ SOURCES = main.cpp \
           trace_loader.cpp \
           token_decoder.cpp \
           tool_call_detector.cpp \
-          tool_validator.cpp
+          tool_validator.cpp \
+          peripheral_dispatcher.cpp
 
 all:
 	$(CXX) $(CXXFLAGS) $(SOURCES) -o $(TARGET)

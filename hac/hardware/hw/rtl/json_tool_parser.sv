@@ -27,7 +27,7 @@ module json_tool_parser
   // ---------------------------------------------------------------------------
   // FSM States & Field Tracking
   // ---------------------------------------------------------------------------
-  typedef enum logic [3:0] {
+  typedef enum logic [4:0] {
     S_IDLE,           // Waiting for BEAT_START
     S_TOP_LBRACE,     // Expecting outer '{'
     S_TOP_KEY_START,  // Expecting '"' for top-level key (or '}' if empty)

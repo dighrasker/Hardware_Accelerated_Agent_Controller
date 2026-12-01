@@ -5,31 +5,48 @@
 #include "tool_validator.h"
 #include "peripheral_dispatcher.h"
 
+#include <cstdint>
 #include <exception>
 #include <iostream>
+#include <string>
+
+struct BenchmarkResults {
+    uint64_t tokens = 0;
+    uint64_t detected = 0;
+    uint64_t accepted = 0;
+    uint64_t rejected = 0;
+    uint64_t dispatched = 0;
+    uint64_t checksum = 0;
+};
 
 int main(int argc, char* argv[]) {
-
-    if (argc != 3) {
+    if (argc < 3 || argc > 4) {
         std::cerr << "Usage: " << argv[0]
-                  << " <trace.mem> <decoder_vocab.bin>\n";
+                  << " <trace.mem> <decoder_vocab.bin>"
+                  << " [--benchmark]\n";
+        return 1;
+    }
+
+    const bool benchmark = (argc == 4);
+
+    if (benchmark && std::string(argv[3]) != "--benchmark") {
+        std::cerr << "Unknown option: " << argv[3] << '\n';
         return 1;
     }
 
     try {
-        // Initialization (excluded from future timing).
+        // Initialization: outside the future measured region.
         const auto token_ids = load_trace(argv[1]);
         const TokenDecoder decoder(argv[2]);
 
         ToolCallDetector detector(decoder);
         PeripheralDispatcher dispatcher;
+        BenchmarkResults results;
 
-        size_t detected_calls = 0;
-        size_t accepted_calls = 0;
-        size_t rejected_calls = 0;
+        // ===== BEGIN CONTROLLER REGION =====
 
-        // Process the token stream sequentially.
         for (uint32_t token_id : token_ids) {
+            ++results.tokens;
 
             auto payload = detector.process_token(token_id);
 
@@ -37,56 +54,52 @@ int main(int argc, char* argv[]) {
                 continue;
             }
 
-            // A complete tool call has just arrived.
-            ++detected_calls;
+            ++results.detected;
 
-            ValidationResult result =
+            ValidationResult validation =
                 validate_tool_call(*payload);
 
-            std::cout << "\nCall " << detected_calls << ": ";
+            if (!validation.valid) {
+                ++results.rejected;
 
-            if (!result.valid) {
-                ++rejected_calls;
-
-                std::cout << "REJECTED\n";
-                std::cout << "Reason: "
-                          << result.error << '\n';
+                if (!benchmark) {
+                    std::cout << "REJECTED: "
+                              << validation.error << '\n';
+                }
 
                 continue;
             }
 
-            ++accepted_calls;
+            ++results.accepted;
 
-            std::cout << "ACCEPTED\n";
-            std::cout << "Tool: "
-                      << result.call.name << '\n';
+            DispatchResult dispatch_result =
+                dispatcher.dispatch(validation.call);
 
-            for (const auto& [key, value] :
-                 result.call.arguments) {
-                std::cout << "  "
-                          << key << " = "
-                          << value << '\n';
+            if (dispatch_result.success) {
+                ++results.dispatched;
             }
 
-            // Dispatch immediately after validation.
-            DispatchResult dispatch_result =
-                dispatcher.dispatch(result.call);
+            // Retain an observable result of dispatch.
+            results.checksum += dispatch_result.message.size();
 
-            std::cout << "Dispatch: "
-                      << (dispatch_result.success
-                          ? "SUCCESS" : "FAILED")
-                      << '\n';
-
-            std::cout << "Result: "
-                      << dispatch_result.message << '\n';
+            if (!benchmark) {
+                std::cout << "ACCEPTED: "
+                          << validation.call.name << '\n';
+                std::cout << "Dispatch: "
+                          << dispatch_result.message << '\n';
+            }
         }
 
         detector.finish();
 
-        std::cout << "\n===== Summary =====\n";
-        std::cout << "Detected: " << detected_calls << '\n';
-        std::cout << "Accepted: " << accepted_calls << '\n';
-        std::cout << "Rejected: " << rejected_calls << '\n';
+        // ===== END CONTROLLER REGION =====
+
+        std::cout << "Tokens: " << results.tokens << '\n';
+        std::cout << "Detected: " << results.detected << '\n';
+        std::cout << "Accepted: " << results.accepted << '\n';
+        std::cout << "Rejected: " << results.rejected << '\n';
+        std::cout << "Dispatched: " << results.dispatched << '\n';
+        std::cout << "Checksum: " << results.checksum << '\n';
     }
     catch (const std::exception& e) {
         std::cerr << "Error: " << e.what() << '\n';

@@ -1,0 +1,188 @@
+{
+  "name": "malformed_unknown_tool",
+  "source": "mutation",
+  "model": "Qwen/Qwen3-0.6B",
+  "prompt": "Mutation of single_temperature",
+  "generated_text": "<tool_call>\n{\"name\": \"unknown_tool\", \"arguments\": {\"sensor_id\": 0}}\n</tool_call><|im_end|>",
+  "token_count": 21,
+  "token_ids": [
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    16088,
+    22785,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    29511,
+    842,
+    788,
+    220,
+    15,
+    11248,
+    151658,
+    151645
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 1,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 2,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 3,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 4,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 5,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 6,
+      "id": 16088,
+      "hex": "03ED8",
+      "token": "unknown",
+      "decoded": "unknown"
+    },
+    {
+      "index": 7,
+      "id": 22785,
+      "hex": "05901",
+      "token": "_tool",
+      "decoded": "_tool"
+    },
+    {
+      "index": 8,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 9,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 10,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 11,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 12,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 13,
+      "id": 29511,
+      "hex": "07347",
+      "token": "sensor",
+      "decoded": "sensor"
+    },
+    {
+      "index": 14,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 15,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 16,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 17,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 18,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 19,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 20,
+      "id": 151645,
+      "hex": "2505D",
+      "token": "<|im_end|>",
+      "decoded": "<|im_end|>"
+    }
+  ],
+  "expected_tool_calls": [
+    {
+      "name": "unknown_tool",
+      "arguments": {
+        "sensor_id": 0
+      }
+    }
+  ]
+}

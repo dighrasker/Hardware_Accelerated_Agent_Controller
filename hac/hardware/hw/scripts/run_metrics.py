@@ -69,8 +69,9 @@ def main():
 
     hand = sorted(glob.glob(os.path.join(ROOT, "traces", "*.mem")))
     rand = sorted(glob.glob(os.path.join(ROOT, "traces", "random", "*.mem")))
+    ext  = sorted(glob.glob(os.path.join(ROOT, "..", "..", "traces_extended", "**", "*.mem"), recursive=True))
     perf = sorted(glob.glob(os.path.join(ROOT, "traces", "perf", "*.mem")))
-    jobs = [(m, 0) for m in hand + rand + perf] + [(m, 30) for m in hand + rand]
+    jobs = [(m, 0) for m in hand + rand + ext + perf] + [(m, 30) for m in hand + rand + ext]
 
     def job(i_m_g):
         i, (m, g) = i_m_g
@@ -159,9 +160,9 @@ def main():
         return f" = {cyc * 1000.0 / f:.1f} ns" if f else ""
 
     L = ["# HAC hardware metrics (RTL simulation)", ""]
-    L.append(f"Runs: {len(jobs)} simulations ({len(hand)} hand-written + {len(rand)} random traces, "
-             f"each back-to-back and with 30% random token gaps; {len(perf)} perf traces). "
-             f"Testbench errors: {len(tb_err)}.")
+    L.append(f"Runs: {len(jobs)} simulations ({len(hand)} hand-written + {len(rand)} random + "
+             f"{len(ext)} extended traces, each back-to-back and with 30% random token gaps; "
+             f"{len(perf)} perf traces). Testbench errors: {len(tb_err)}.")
     L.append(f"Pipelined overlapping calls verified (no timer reset): {ov_ack} calls started before previous ack "
              f"({ov_req} before previous peripheral request); RTL counters matched monitors on all runs.")
     L.append("Latency = clock cycles, back-to-back tokens." +

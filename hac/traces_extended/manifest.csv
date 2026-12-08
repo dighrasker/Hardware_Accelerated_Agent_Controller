@@ -1,0 +1,21 @@
+name,category,tokens,expected_dispatches,description
+a_back_to_back_2,A,40,2,2 adjacent calls
+a_back_to_back_10,A,232,10,10 adjacent calls
+a_back_to_back_50,A,1160,50,50 adjacent calls
+a_spaced_10,A,682,10,"10 calls, 50 ordinary tokens between"
+a_spaced_50,A,3610,50,"50 calls, 50 ordinary tokens between"
+a_density_5,A,5000,5,5 calls among exactly 5000 tokens
+a_density_25,A,5000,25,25 calls among exactly 5000 tokens
+a_density_50,A,5000,50,50 calls among exactly 5000 tokens
+b_think_short,B,122,1,"100-token synthetic thinking section, then real call"
+b_think_long,B,1022,1,"1000-token synthetic thinking section, then real call"
+b_fake_call_inside_think,B,47,0,Valid-looking call inside think block must be ignored
+b_think_then_real_call,B,42,1,Fake call in thinking followed by one real call
+b_multiple_think_blocks,B,572,3,"Three think blocks, two fake calls, three real calls"
+b_unclosed_think,B,71,0,Unclosed thinking section suppresses later call
+d_valid_invalid_valid,D,54,2,Valid / invalid JSON / valid
+d_missing_close_recovery,D,39,1,Unclosed call interrupted by new opening delimiter
+d_unknown_tool_recovery,D,35,1,Unknown tool followed by valid call
+d_missing_argument_recovery,D,44,1,Missing argument followed by valid call
+d_multiple_invalid,D,94,1,Five invalid calls followed by valid call
+d_mixed_stress,D,380,10,Ten valid calls alternating with ten invalid calls

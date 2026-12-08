@@ -1,0 +1,5537 @@
+{
+  "name": "a_spaced_10",
+  "source": "constructed_from_qwen3_0.6b_traces",
+  "model": "Qwen/Qwen3-0.6B",
+  "prompt": "10 calls, 50 ordinary tokens between",
+  "generated_text": "<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 0}}\n</tool_call>An I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a microcontroller and a peripheral device.\nAn I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 0}}\n</tool_call>An I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a microcontroller and a peripheral device.\nAn I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 0, \"speed\": 50}}\n</tool_call>An I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a microcontroller and a peripheral device.\nAn I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 3}}\n</tool_call>An I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a microcontroller and a peripheral device.\nAn I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 1, \"speed\": 90}}\n</tool_call>An I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a microcontroller and a peripheral device.\nAn I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 0}}\n</tool_call>An I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a microcontroller and a peripheral device.\nAn I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a<tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 0}}\n</tool_call>An I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a microcontroller and a peripheral device.\nAn I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 0, \"speed\": 50}}\n</tool_call>An I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a microcontroller and a peripheral device.\nAn I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 3}}\n</tool_call>An I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a microcontroller and a peripheral device.\nAn I2C bus is a serial communication protocol used to transfer data between integrated circuits, typically between a<tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 1, \"speed\": 90}}\n</tool_call>",
+  "token_count": 682,
+  "token_ids": [
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    878,
+    53525,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    29511,
+    842,
+    788,
+    220,
+    15,
+    11248,
+    151658,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    8003,
+    7152,
+    323,
+    264,
+    34588,
+    3671,
+    13,
+    198,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    45070,
+    4954,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    24910,
+    842,
+    788,
+    220,
+    15,
+    11248,
+    151658,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    8003,
+    7152,
+    323,
+    264,
+    34588,
+    3671,
+    13,
+    198,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    746,
+    59789,
+    16944,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    57988,
+    842,
+    788,
+    220,
+    15,
+    11,
+    330,
+    20374,
+    788,
+    220,
+    20,
+    15,
+    11248,
+    151658,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    8003,
+    7152,
+    323,
+    264,
+    34588,
+    3671,
+    13,
+    198,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    878,
+    53525,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    29511,
+    842,
+    788,
+    220,
+    18,
+    11248,
+    151658,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    8003,
+    7152,
+    323,
+    264,
+    34588,
+    3671,
+    13,
+    198,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    746,
+    59789,
+    16944,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    57988,
+    842,
+    788,
+    220,
+    16,
+    11,
+    330,
+    20374,
+    788,
+    220,
+    24,
+    15,
+    11248,
+    151658,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    8003,
+    7152,
+    323,
+    264,
+    34588,
+    3671,
+    13,
+    198,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    878,
+    53525,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    29511,
+    842,
+    788,
+    220,
+    15,
+    11248,
+    151658,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    8003,
+    7152,
+    323,
+    264,
+    34588,
+    3671,
+    13,
+    198,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    45070,
+    4954,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    24910,
+    842,
+    788,
+    220,
+    15,
+    11248,
+    151658,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    8003,
+    7152,
+    323,
+    264,
+    34588,
+    3671,
+    13,
+    198,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    746,
+    59789,
+    16944,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    57988,
+    842,
+    788,
+    220,
+    15,
+    11,
+    330,
+    20374,
+    788,
+    220,
+    20,
+    15,
+    11248,
+    151658,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    8003,
+    7152,
+    323,
+    264,
+    34588,
+    3671,
+    13,
+    198,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    878,
+    53525,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    29511,
+    842,
+    788,
+    220,
+    18,
+    11248,
+    151658,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    8003,
+    7152,
+    323,
+    264,
+    34588,
+    3671,
+    13,
+    198,
+    2082,
+    358,
+    17,
+    34,
+    5828,
+    374,
+    264,
+    6146,
+    10535,
+    11507,
+    1483,
+    311,
+    8317,
+    821,
+    1948,
+    18250,
+    45021,
+    11,
+    11136,
+    1948,
+    264,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    746,
+    59789,
+    16944,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    57988,
+    842,
+    788,
+    220,
+    16,
+    11,
+    330,
+    20374,
+    788,
+    220,
+    24,
+    15,
+    11248,
+    151658
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 1,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 2,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 3,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 4,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 5,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 6,
+      "id": 878,
+      "hex": "0036E",
+      "token": "read",
+      "decoded": "read"
+    },
+    {
+      "index": 7,
+      "id": 53525,
+      "hex": "0D115",
+      "token": "_temperature",
+      "decoded": "_temperature"
+    },
+    {
+      "index": 8,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 9,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 10,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 11,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 12,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 13,
+      "id": 29511,
+      "hex": "07347",
+      "token": "sensor",
+      "decoded": "sensor"
+    },
+    {
+      "index": 14,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 15,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 16,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 17,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 18,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 19,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 20,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 21,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 22,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 23,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 24,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 25,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 26,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 27,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 28,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 29,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 30,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 31,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 32,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 33,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 34,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 35,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 36,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 37,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 38,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 39,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 40,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 41,
+      "id": 8003,
+      "hex": "01F43",
+      "token": "\u0120micro",
+      "decoded": " micro"
+    },
+    {
+      "index": 42,
+      "id": 7152,
+      "hex": "01BF0",
+      "token": "controller",
+      "decoded": "controller"
+    },
+    {
+      "index": 43,
+      "id": 323,
+      "hex": "00143",
+      "token": "\u0120and",
+      "decoded": " and"
+    },
+    {
+      "index": 44,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 45,
+      "id": 34588,
+      "hex": "0871C",
+      "token": "\u0120peripheral",
+      "decoded": " peripheral"
+    },
+    {
+      "index": 46,
+      "id": 3671,
+      "hex": "00E57",
+      "token": "\u0120device",
+      "decoded": " device"
+    },
+    {
+      "index": 47,
+      "id": 13,
+      "hex": "0000D",
+      "token": ".",
+      "decoded": "."
+    },
+    {
+      "index": 48,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 49,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 50,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 51,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 52,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 53,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 54,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 55,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 56,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 57,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 58,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 59,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 60,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 61,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 62,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 63,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 64,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 65,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 66,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 67,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 68,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 69,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 70,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 71,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 72,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 73,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 74,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 75,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 76,
+      "id": 45070,
+      "hex": "0B00E",
+      "token": "capture",
+      "decoded": "capture"
+    },
+    {
+      "index": 77,
+      "id": 4954,
+      "hex": "0135A",
+      "token": "_image",
+      "decoded": "_image"
+    },
+    {
+      "index": 78,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 79,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 80,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 81,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 82,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 83,
+      "id": 24910,
+      "hex": "0614E",
+      "token": "camera",
+      "decoded": "camera"
+    },
+    {
+      "index": 84,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 85,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 86,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 87,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 88,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 89,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 90,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 91,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 92,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 93,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 94,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 95,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 96,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 97,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 98,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 99,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 100,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 101,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 102,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 103,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 104,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 105,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 106,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 107,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 108,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 109,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 110,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 111,
+      "id": 8003,
+      "hex": "01F43",
+      "token": "\u0120micro",
+      "decoded": " micro"
+    },
+    {
+      "index": 112,
+      "id": 7152,
+      "hex": "01BF0",
+      "token": "controller",
+      "decoded": "controller"
+    },
+    {
+      "index": 113,
+      "id": 323,
+      "hex": "00143",
+      "token": "\u0120and",
+      "decoded": " and"
+    },
+    {
+      "index": 114,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 115,
+      "id": 34588,
+      "hex": "0871C",
+      "token": "\u0120peripheral",
+      "decoded": " peripheral"
+    },
+    {
+      "index": 116,
+      "id": 3671,
+      "hex": "00E57",
+      "token": "\u0120device",
+      "decoded": " device"
+    },
+    {
+      "index": 117,
+      "id": 13,
+      "hex": "0000D",
+      "token": ".",
+      "decoded": "."
+    },
+    {
+      "index": 118,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 119,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 120,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 121,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 122,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 123,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 124,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 125,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 126,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 127,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 128,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 129,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 130,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 131,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 132,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 133,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 134,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 135,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 136,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 137,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 138,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 139,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 140,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 141,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 142,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 143,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 144,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 145,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 146,
+      "id": 746,
+      "hex": "002EA",
+      "token": "set",
+      "decoded": "set"
+    },
+    {
+      "index": 147,
+      "id": 59789,
+      "hex": "0E98D",
+      "token": "_motor",
+      "decoded": "_motor"
+    },
+    {
+      "index": 148,
+      "id": 16944,
+      "hex": "04230",
+      "token": "_speed",
+      "decoded": "_speed"
+    },
+    {
+      "index": 149,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 150,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 151,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 152,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 153,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 154,
+      "id": 57988,
+      "hex": "0E284",
+      "token": "motor",
+      "decoded": "motor"
+    },
+    {
+      "index": 155,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 156,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 157,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 158,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 159,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 160,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 161,
+      "id": 20374,
+      "hex": "04F96",
+      "token": "speed",
+      "decoded": "speed"
+    },
+    {
+      "index": 162,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 163,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 164,
+      "id": 20,
+      "hex": "00014",
+      "token": "5",
+      "decoded": "5"
+    },
+    {
+      "index": 165,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 166,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 167,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 168,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 169,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 170,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 171,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 172,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 173,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 174,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 175,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 176,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 177,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 178,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 179,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 180,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 181,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 182,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 183,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 184,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 185,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 186,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 187,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 188,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 189,
+      "id": 8003,
+      "hex": "01F43",
+      "token": "\u0120micro",
+      "decoded": " micro"
+    },
+    {
+      "index": 190,
+      "id": 7152,
+      "hex": "01BF0",
+      "token": "controller",
+      "decoded": "controller"
+    },
+    {
+      "index": 191,
+      "id": 323,
+      "hex": "00143",
+      "token": "\u0120and",
+      "decoded": " and"
+    },
+    {
+      "index": 192,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 193,
+      "id": 34588,
+      "hex": "0871C",
+      "token": "\u0120peripheral",
+      "decoded": " peripheral"
+    },
+    {
+      "index": 194,
+      "id": 3671,
+      "hex": "00E57",
+      "token": "\u0120device",
+      "decoded": " device"
+    },
+    {
+      "index": 195,
+      "id": 13,
+      "hex": "0000D",
+      "token": ".",
+      "decoded": "."
+    },
+    {
+      "index": 196,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 197,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 198,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 199,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 200,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 201,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 202,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 203,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 204,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 205,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 206,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 207,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 208,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 209,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 210,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 211,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 212,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 213,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 214,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 215,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 216,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 217,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 218,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 219,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 220,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 221,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 222,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 223,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 224,
+      "id": 878,
+      "hex": "0036E",
+      "token": "read",
+      "decoded": "read"
+    },
+    {
+      "index": 225,
+      "id": 53525,
+      "hex": "0D115",
+      "token": "_temperature",
+      "decoded": "_temperature"
+    },
+    {
+      "index": 226,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 227,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 228,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 229,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 230,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 231,
+      "id": 29511,
+      "hex": "07347",
+      "token": "sensor",
+      "decoded": "sensor"
+    },
+    {
+      "index": 232,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 233,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 234,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 235,
+      "id": 18,
+      "hex": "00012",
+      "token": "3",
+      "decoded": "3"
+    },
+    {
+      "index": 236,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 237,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 238,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 239,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 240,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 241,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 242,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 243,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 244,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 245,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 246,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 247,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 248,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 249,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 250,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 251,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 252,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 253,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 254,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 255,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 256,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 257,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 258,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 259,
+      "id": 8003,
+      "hex": "01F43",
+      "token": "\u0120micro",
+      "decoded": " micro"
+    },
+    {
+      "index": 260,
+      "id": 7152,
+      "hex": "01BF0",
+      "token": "controller",
+      "decoded": "controller"
+    },
+    {
+      "index": 261,
+      "id": 323,
+      "hex": "00143",
+      "token": "\u0120and",
+      "decoded": " and"
+    },
+    {
+      "index": 262,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 263,
+      "id": 34588,
+      "hex": "0871C",
+      "token": "\u0120peripheral",
+      "decoded": " peripheral"
+    },
+    {
+      "index": 264,
+      "id": 3671,
+      "hex": "00E57",
+      "token": "\u0120device",
+      "decoded": " device"
+    },
+    {
+      "index": 265,
+      "id": 13,
+      "hex": "0000D",
+      "token": ".",
+      "decoded": "."
+    },
+    {
+      "index": 266,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 267,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 268,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 269,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 270,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 271,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 272,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 273,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 274,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 275,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 276,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 277,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 278,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 279,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 280,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 281,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 282,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 283,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 284,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 285,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 286,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 287,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 288,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 289,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 290,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 291,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 292,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 293,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 294,
+      "id": 746,
+      "hex": "002EA",
+      "token": "set",
+      "decoded": "set"
+    },
+    {
+      "index": 295,
+      "id": 59789,
+      "hex": "0E98D",
+      "token": "_motor",
+      "decoded": "_motor"
+    },
+    {
+      "index": 296,
+      "id": 16944,
+      "hex": "04230",
+      "token": "_speed",
+      "decoded": "_speed"
+    },
+    {
+      "index": 297,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 298,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 299,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 300,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 301,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 302,
+      "id": 57988,
+      "hex": "0E284",
+      "token": "motor",
+      "decoded": "motor"
+    },
+    {
+      "index": 303,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 304,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 305,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 306,
+      "id": 16,
+      "hex": "00010",
+      "token": "1",
+      "decoded": "1"
+    },
+    {
+      "index": 307,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 308,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 309,
+      "id": 20374,
+      "hex": "04F96",
+      "token": "speed",
+      "decoded": "speed"
+    },
+    {
+      "index": 310,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 311,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 312,
+      "id": 24,
+      "hex": "00018",
+      "token": "9",
+      "decoded": "9"
+    },
+    {
+      "index": 313,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 314,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 315,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 316,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 317,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 318,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 319,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 320,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 321,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 322,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 323,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 324,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 325,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 326,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 327,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 328,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 329,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 330,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 331,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 332,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 333,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 334,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 335,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 336,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 337,
+      "id": 8003,
+      "hex": "01F43",
+      "token": "\u0120micro",
+      "decoded": " micro"
+    },
+    {
+      "index": 338,
+      "id": 7152,
+      "hex": "01BF0",
+      "token": "controller",
+      "decoded": "controller"
+    },
+    {
+      "index": 339,
+      "id": 323,
+      "hex": "00143",
+      "token": "\u0120and",
+      "decoded": " and"
+    },
+    {
+      "index": 340,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 341,
+      "id": 34588,
+      "hex": "0871C",
+      "token": "\u0120peripheral",
+      "decoded": " peripheral"
+    },
+    {
+      "index": 342,
+      "id": 3671,
+      "hex": "00E57",
+      "token": "\u0120device",
+      "decoded": " device"
+    },
+    {
+      "index": 343,
+      "id": 13,
+      "hex": "0000D",
+      "token": ".",
+      "decoded": "."
+    },
+    {
+      "index": 344,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 345,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 346,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 347,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 348,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 349,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 350,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 351,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 352,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 353,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 354,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 355,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 356,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 357,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 358,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 359,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 360,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 361,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 362,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 363,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 364,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 365,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 366,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 367,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 368,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 369,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 370,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 371,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 372,
+      "id": 878,
+      "hex": "0036E",
+      "token": "read",
+      "decoded": "read"
+    },
+    {
+      "index": 373,
+      "id": 53525,
+      "hex": "0D115",
+      "token": "_temperature",
+      "decoded": "_temperature"
+    },
+    {
+      "index": 374,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 375,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 376,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 377,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 378,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 379,
+      "id": 29511,
+      "hex": "07347",
+      "token": "sensor",
+      "decoded": "sensor"
+    },
+    {
+      "index": 380,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 381,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 382,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 383,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 384,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 385,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 386,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 387,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 388,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 389,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 390,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 391,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 392,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 393,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 394,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 395,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 396,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 397,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 398,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 399,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 400,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 401,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 402,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 403,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 404,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 405,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 406,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 407,
+      "id": 8003,
+      "hex": "01F43",
+      "token": "\u0120micro",
+      "decoded": " micro"
+    },
+    {
+      "index": 408,
+      "id": 7152,
+      "hex": "01BF0",
+      "token": "controller",
+      "decoded": "controller"
+    },
+    {
+      "index": 409,
+      "id": 323,
+      "hex": "00143",
+      "token": "\u0120and",
+      "decoded": " and"
+    },
+    {
+      "index": 410,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 411,
+      "id": 34588,
+      "hex": "0871C",
+      "token": "\u0120peripheral",
+      "decoded": " peripheral"
+    },
+    {
+      "index": 412,
+      "id": 3671,
+      "hex": "00E57",
+      "token": "\u0120device",
+      "decoded": " device"
+    },
+    {
+      "index": 413,
+      "id": 13,
+      "hex": "0000D",
+      "token": ".",
+      "decoded": "."
+    },
+    {
+      "index": 414,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 415,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 416,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 417,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 418,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 419,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 420,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 421,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 422,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 423,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 424,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 425,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 426,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 427,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 428,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 429,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 430,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 431,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 432,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 433,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 434,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 435,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 436,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 437,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 438,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 439,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 440,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 441,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 442,
+      "id": 45070,
+      "hex": "0B00E",
+      "token": "capture",
+      "decoded": "capture"
+    },
+    {
+      "index": 443,
+      "id": 4954,
+      "hex": "0135A",
+      "token": "_image",
+      "decoded": "_image"
+    },
+    {
+      "index": 444,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 445,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 446,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 447,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 448,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 449,
+      "id": 24910,
+      "hex": "0614E",
+      "token": "camera",
+      "decoded": "camera"
+    },
+    {
+      "index": 450,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 451,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 452,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 453,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 454,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 455,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 456,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 457,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 458,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 459,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 460,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 461,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 462,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 463,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 464,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 465,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 466,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 467,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 468,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 469,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 470,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 471,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 472,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 473,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 474,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 475,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 476,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 477,
+      "id": 8003,
+      "hex": "01F43",
+      "token": "\u0120micro",
+      "decoded": " micro"
+    },
+    {
+      "index": 478,
+      "id": 7152,
+      "hex": "01BF0",
+      "token": "controller",
+      "decoded": "controller"
+    },
+    {
+      "index": 479,
+      "id": 323,
+      "hex": "00143",
+      "token": "\u0120and",
+      "decoded": " and"
+    },
+    {
+      "index": 480,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 481,
+      "id": 34588,
+      "hex": "0871C",
+      "token": "\u0120peripheral",
+      "decoded": " peripheral"
+    },
+    {
+      "index": 482,
+      "id": 3671,
+      "hex": "00E57",
+      "token": "\u0120device",
+      "decoded": " device"
+    },
+    {
+      "index": 483,
+      "id": 13,
+      "hex": "0000D",
+      "token": ".",
+      "decoded": "."
+    },
+    {
+      "index": 484,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 485,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 486,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 487,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 488,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 489,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 490,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 491,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 492,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 493,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 494,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 495,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 496,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 497,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 498,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 499,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 500,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 501,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 502,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 503,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 504,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 505,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 506,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 507,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 508,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 509,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 510,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 511,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 512,
+      "id": 746,
+      "hex": "002EA",
+      "token": "set",
+      "decoded": "set"
+    },
+    {
+      "index": 513,
+      "id": 59789,
+      "hex": "0E98D",
+      "token": "_motor",
+      "decoded": "_motor"
+    },
+    {
+      "index": 514,
+      "id": 16944,
+      "hex": "04230",
+      "token": "_speed",
+      "decoded": "_speed"
+    },
+    {
+      "index": 515,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 516,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 517,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 518,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 519,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 520,
+      "id": 57988,
+      "hex": "0E284",
+      "token": "motor",
+      "decoded": "motor"
+    },
+    {
+      "index": 521,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 522,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 523,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 524,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 525,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 526,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 527,
+      "id": 20374,
+      "hex": "04F96",
+      "token": "speed",
+      "decoded": "speed"
+    },
+    {
+      "index": 528,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 529,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 530,
+      "id": 20,
+      "hex": "00014",
+      "token": "5",
+      "decoded": "5"
+    },
+    {
+      "index": 531,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 532,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 533,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 534,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 535,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 536,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 537,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 538,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 539,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 540,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 541,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 542,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 543,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 544,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 545,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 546,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 547,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 548,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 549,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 550,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 551,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 552,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 553,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 554,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 555,
+      "id": 8003,
+      "hex": "01F43",
+      "token": "\u0120micro",
+      "decoded": " micro"
+    },
+    {
+      "index": 556,
+      "id": 7152,
+      "hex": "01BF0",
+      "token": "controller",
+      "decoded": "controller"
+    },
+    {
+      "index": 557,
+      "id": 323,
+      "hex": "00143",
+      "token": "\u0120and",
+      "decoded": " and"
+    },
+    {
+      "index": 558,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 559,
+      "id": 34588,
+      "hex": "0871C",
+      "token": "\u0120peripheral",
+      "decoded": " peripheral"
+    },
+    {
+      "index": 560,
+      "id": 3671,
+      "hex": "00E57",
+      "token": "\u0120device",
+      "decoded": " device"
+    },
+    {
+      "index": 561,
+      "id": 13,
+      "hex": "0000D",
+      "token": ".",
+      "decoded": "."
+    },
+    {
+      "index": 562,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 563,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 564,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 565,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 566,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 567,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 568,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 569,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 570,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 571,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 572,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 573,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 574,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 575,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 576,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 577,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 578,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 579,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 580,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 581,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 582,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 583,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 584,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 585,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 586,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 587,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 588,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 589,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 590,
+      "id": 878,
+      "hex": "0036E",
+      "token": "read",
+      "decoded": "read"
+    },
+    {
+      "index": 591,
+      "id": 53525,
+      "hex": "0D115",
+      "token": "_temperature",
+      "decoded": "_temperature"
+    },
+    {
+      "index": 592,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 593,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 594,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 595,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 596,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 597,
+      "id": 29511,
+      "hex": "07347",
+      "token": "sensor",
+      "decoded": "sensor"
+    },
+    {
+      "index": 598,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 599,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 600,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 601,
+      "id": 18,
+      "hex": "00012",
+      "token": "3",
+      "decoded": "3"
+    },
+    {
+      "index": 602,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 603,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 604,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 605,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 606,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 607,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 608,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 609,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 610,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 611,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 612,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 613,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 614,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 615,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 616,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 617,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 618,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 619,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 620,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 621,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 622,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 623,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 624,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 625,
+      "id": 8003,
+      "hex": "01F43",
+      "token": "\u0120micro",
+      "decoded": " micro"
+    },
+    {
+      "index": 626,
+      "id": 7152,
+      "hex": "01BF0",
+      "token": "controller",
+      "decoded": "controller"
+    },
+    {
+      "index": 627,
+      "id": 323,
+      "hex": "00143",
+      "token": "\u0120and",
+      "decoded": " and"
+    },
+    {
+      "index": 628,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 629,
+      "id": 34588,
+      "hex": "0871C",
+      "token": "\u0120peripheral",
+      "decoded": " peripheral"
+    },
+    {
+      "index": 630,
+      "id": 3671,
+      "hex": "00E57",
+      "token": "\u0120device",
+      "decoded": " device"
+    },
+    {
+      "index": 631,
+      "id": 13,
+      "hex": "0000D",
+      "token": ".",
+      "decoded": "."
+    },
+    {
+      "index": 632,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 633,
+      "id": 2082,
+      "hex": "00822",
+      "token": "An",
+      "decoded": "An"
+    },
+    {
+      "index": 634,
+      "id": 358,
+      "hex": "00166",
+      "token": "\u0120I",
+      "decoded": " I"
+    },
+    {
+      "index": 635,
+      "id": 17,
+      "hex": "00011",
+      "token": "2",
+      "decoded": "2"
+    },
+    {
+      "index": 636,
+      "id": 34,
+      "hex": "00022",
+      "token": "C",
+      "decoded": "C"
+    },
+    {
+      "index": 637,
+      "id": 5828,
+      "hex": "016C4",
+      "token": "\u0120bus",
+      "decoded": " bus"
+    },
+    {
+      "index": 638,
+      "id": 374,
+      "hex": "00176",
+      "token": "\u0120is",
+      "decoded": " is"
+    },
+    {
+      "index": 639,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 640,
+      "id": 6146,
+      "hex": "01802",
+      "token": "\u0120serial",
+      "decoded": " serial"
+    },
+    {
+      "index": 641,
+      "id": 10535,
+      "hex": "02927",
+      "token": "\u0120communication",
+      "decoded": " communication"
+    },
+    {
+      "index": 642,
+      "id": 11507,
+      "hex": "02CF3",
+      "token": "\u0120protocol",
+      "decoded": " protocol"
+    },
+    {
+      "index": 643,
+      "id": 1483,
+      "hex": "005CB",
+      "token": "\u0120used",
+      "decoded": " used"
+    },
+    {
+      "index": 644,
+      "id": 311,
+      "hex": "00137",
+      "token": "\u0120to",
+      "decoded": " to"
+    },
+    {
+      "index": 645,
+      "id": 8317,
+      "hex": "0207D",
+      "token": "\u0120transfer",
+      "decoded": " transfer"
+    },
+    {
+      "index": 646,
+      "id": 821,
+      "hex": "00335",
+      "token": "\u0120data",
+      "decoded": " data"
+    },
+    {
+      "index": 647,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 648,
+      "id": 18250,
+      "hex": "0474A",
+      "token": "\u0120integrated",
+      "decoded": " integrated"
+    },
+    {
+      "index": 649,
+      "id": 45021,
+      "hex": "0AFDD",
+      "token": "\u0120circuits",
+      "decoded": " circuits"
+    },
+    {
+      "index": 650,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 651,
+      "id": 11136,
+      "hex": "02B80",
+      "token": "\u0120typically",
+      "decoded": " typically"
+    },
+    {
+      "index": 652,
+      "id": 1948,
+      "hex": "0079C",
+      "token": "\u0120between",
+      "decoded": " between"
+    },
+    {
+      "index": 653,
+      "id": 264,
+      "hex": "00108",
+      "token": "\u0120a",
+      "decoded": " a"
+    },
+    {
+      "index": 654,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 655,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 656,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 657,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 658,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 659,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 660,
+      "id": 746,
+      "hex": "002EA",
+      "token": "set",
+      "decoded": "set"
+    },
+    {
+      "index": 661,
+      "id": 59789,
+      "hex": "0E98D",
+      "token": "_motor",
+      "decoded": "_motor"
+    },
+    {
+      "index": 662,
+      "id": 16944,
+      "hex": "04230",
+      "token": "_speed",
+      "decoded": "_speed"
+    },
+    {
+      "index": 663,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 664,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 665,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 666,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 667,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 668,
+      "id": 57988,
+      "hex": "0E284",
+      "token": "motor",
+      "decoded": "motor"
+    },
+    {
+      "index": 669,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 670,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 671,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 672,
+      "id": 16,
+      "hex": "00010",
+      "token": "1",
+      "decoded": "1"
+    },
+    {
+      "index": 673,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 674,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 675,
+      "id": 20374,
+      "hex": "04F96",
+      "token": "speed",
+      "decoded": "speed"
+    },
+    {
+      "index": 676,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 677,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 678,
+      "id": 24,
+      "hex": "00018",
+      "token": "9",
+      "decoded": "9"
+    },
+    {
+      "index": 679,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 680,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 681,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    }
+  ],
+  "expected_dispatch_count": 10,
+  "expected_tool_calls": [
+    {
+      "name": "read_temperature",
+      "arguments": {
+        "sensor_id": 0
+      }
+    },
+    {
+      "name": "capture_image",
+      "arguments": {
+        "camera_id": 0
+      }
+    },
+    {
+      "name": "set_motor_speed",
+      "arguments": {
+        "motor_id": 0,
+        "speed": 50
+      }
+    },
+    {
+      "name": "read_temperature",
+      "arguments": {
+        "sensor_id": 3
+      }
+    },
+    {
+      "name": "set_motor_speed",
+      "arguments": {
+        "motor_id": 1,
+        "speed": 90
+      }
+    },
+    {
+      "name": "read_temperature",
+      "arguments": {
+        "sensor_id": 0
+      }
+    },
+    {
+      "name": "capture_image",
+      "arguments": {
+        "camera_id": 0
+      }
+    },
+    {
+      "name": "set_motor_speed",
+      "arguments": {
+        "motor_id": 0,
+        "speed": 50
+      }
+    },
+    {
+      "name": "read_temperature",
+      "arguments": {
+        "sensor_id": 3
+      }
+    },
+    {
+      "name": "set_motor_speed",
+      "arguments": {
+        "motor_id": 1,
+        "speed": 90
+      }
+    }
+  ],
+  "description": "10 calls, 50 ordinary tokens between",
+  "synthetic": true
+}

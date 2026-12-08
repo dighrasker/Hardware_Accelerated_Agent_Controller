@@ -1,4 +1,3 @@
-
 #pragma once
 
 #include "token_decoder.h"
@@ -11,10 +10,8 @@ class ToolCallDetector {
 public:
     explicit ToolCallDetector(const TokenDecoder& decoder);
 
-    // Returns a payload immediately when a tool call completes.
     std::optional<std::string> process_token(uint32_t token_id);
 
-    // Discard incomplete payload at end of stream.
     void finish();
 
 private:
@@ -30,4 +27,7 @@ private:
     State state_ = State::IDLE;
 
     std::string buffer_;
+
+    // Track whether we're inside a <think> block.
+    bool inside_think_ = false;
 };

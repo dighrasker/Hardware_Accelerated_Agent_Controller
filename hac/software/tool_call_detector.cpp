@@ -3,12 +3,39 @@
 
 #include <utility>
 
+// Verify these IDs against your tokenizer.json.
+static constexpr uint32_t THINK_START = 151667;
+static constexpr uint32_t THINK_END   = 151668;
+
 ToolCallDetector::ToolCallDetector(const TokenDecoder& decoder)
     : decoder_(decoder) {}
 
 std::optional<std::string>
 ToolCallDetector::process_token(uint32_t token_id) {
 
+    // Enter a thinking block.
+    if (token_id == THINK_START) {
+        inside_think_ = true;
+
+        // Discard any partially captured tool call.
+        buffer_.clear();
+        state_ = State::IDLE;
+
+        return std::nullopt;
+    }
+
+    // Exit a thinking block.
+    if (token_id == THINK_END) {
+        inside_think_ = false;
+        return std::nullopt;
+    }
+
+    // Ignore all tokens while inside a thinking block.
+    if (inside_think_) {
+        return std::nullopt;
+    }
+
+    // Existing tool-call detection.
     switch (state_) {
 
         case State::IDLE:
@@ -44,4 +71,5 @@ ToolCallDetector::process_token(uint32_t token_id) {
 void ToolCallDetector::finish() {
     buffer_.clear();
     state_ = State::IDLE;
+    inside_think_ = false;
 }

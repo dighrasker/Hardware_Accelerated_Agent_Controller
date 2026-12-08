@@ -1,0 +1,1937 @@
+{
+  "name": "a_back_to_back_10",
+  "source": "constructed_from_qwen3_0.6b_traces",
+  "model": "Qwen/Qwen3-0.6B",
+  "prompt": "10 adjacent calls",
+  "generated_text": "<tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 0}}\n</tool_call><tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 0}}\n</tool_call><tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 0, \"speed\": 50}}\n</tool_call><tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 3}}\n</tool_call><tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 1, \"speed\": 90}}\n</tool_call><tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 0}}\n</tool_call><tool_call>\n{\"name\": \"capture_image\", \"arguments\": {\"camera_id\": 0}}\n</tool_call><tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 0, \"speed\": 50}}\n</tool_call><tool_call>\n{\"name\": \"read_temperature\", \"arguments\": {\"sensor_id\": 3}}\n</tool_call><tool_call>\n{\"name\": \"set_motor_speed\", \"arguments\": {\"motor_id\": 1, \"speed\": 90}}\n</tool_call>",
+  "token_count": 232,
+  "token_ids": [
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    878,
+    53525,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    29511,
+    842,
+    788,
+    220,
+    15,
+    11248,
+    151658,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    45070,
+    4954,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    24910,
+    842,
+    788,
+    220,
+    15,
+    11248,
+    151658,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    746,
+    59789,
+    16944,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    57988,
+    842,
+    788,
+    220,
+    15,
+    11,
+    330,
+    20374,
+    788,
+    220,
+    20,
+    15,
+    11248,
+    151658,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    878,
+    53525,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    29511,
+    842,
+    788,
+    220,
+    18,
+    11248,
+    151658,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    746,
+    59789,
+    16944,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    57988,
+    842,
+    788,
+    220,
+    16,
+    11,
+    330,
+    20374,
+    788,
+    220,
+    24,
+    15,
+    11248,
+    151658,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    878,
+    53525,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    29511,
+    842,
+    788,
+    220,
+    15,
+    11248,
+    151658,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    45070,
+    4954,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    24910,
+    842,
+    788,
+    220,
+    15,
+    11248,
+    151658,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    746,
+    59789,
+    16944,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    57988,
+    842,
+    788,
+    220,
+    15,
+    11,
+    330,
+    20374,
+    788,
+    220,
+    20,
+    15,
+    11248,
+    151658,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    878,
+    53525,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    29511,
+    842,
+    788,
+    220,
+    18,
+    11248,
+    151658,
+    151657,
+    198,
+    4913,
+    606,
+    788,
+    330,
+    746,
+    59789,
+    16944,
+    497,
+    330,
+    16370,
+    788,
+    5212,
+    57988,
+    842,
+    788,
+    220,
+    16,
+    11,
+    330,
+    20374,
+    788,
+    220,
+    24,
+    15,
+    11248,
+    151658
+  ],
+  "tokens": [
+    {
+      "index": 0,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 1,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 2,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 3,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 4,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 5,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 6,
+      "id": 878,
+      "hex": "0036E",
+      "token": "read",
+      "decoded": "read"
+    },
+    {
+      "index": 7,
+      "id": 53525,
+      "hex": "0D115",
+      "token": "_temperature",
+      "decoded": "_temperature"
+    },
+    {
+      "index": 8,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 9,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 10,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 11,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 12,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 13,
+      "id": 29511,
+      "hex": "07347",
+      "token": "sensor",
+      "decoded": "sensor"
+    },
+    {
+      "index": 14,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 15,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 16,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 17,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 18,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 19,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 20,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 21,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 22,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 23,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 24,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 25,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 26,
+      "id": 45070,
+      "hex": "0B00E",
+      "token": "capture",
+      "decoded": "capture"
+    },
+    {
+      "index": 27,
+      "id": 4954,
+      "hex": "0135A",
+      "token": "_image",
+      "decoded": "_image"
+    },
+    {
+      "index": 28,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 29,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 30,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 31,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 32,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 33,
+      "id": 24910,
+      "hex": "0614E",
+      "token": "camera",
+      "decoded": "camera"
+    },
+    {
+      "index": 34,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 35,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 36,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 37,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 38,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 39,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 40,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 41,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 42,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 43,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 44,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 45,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 46,
+      "id": 746,
+      "hex": "002EA",
+      "token": "set",
+      "decoded": "set"
+    },
+    {
+      "index": 47,
+      "id": 59789,
+      "hex": "0E98D",
+      "token": "_motor",
+      "decoded": "_motor"
+    },
+    {
+      "index": 48,
+      "id": 16944,
+      "hex": "04230",
+      "token": "_speed",
+      "decoded": "_speed"
+    },
+    {
+      "index": 49,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 50,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 51,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 52,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 53,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 54,
+      "id": 57988,
+      "hex": "0E284",
+      "token": "motor",
+      "decoded": "motor"
+    },
+    {
+      "index": 55,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 56,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 57,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 58,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 59,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 60,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 61,
+      "id": 20374,
+      "hex": "04F96",
+      "token": "speed",
+      "decoded": "speed"
+    },
+    {
+      "index": 62,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 63,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 64,
+      "id": 20,
+      "hex": "00014",
+      "token": "5",
+      "decoded": "5"
+    },
+    {
+      "index": 65,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 66,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 67,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 68,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 69,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 70,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 71,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 72,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 73,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 74,
+      "id": 878,
+      "hex": "0036E",
+      "token": "read",
+      "decoded": "read"
+    },
+    {
+      "index": 75,
+      "id": 53525,
+      "hex": "0D115",
+      "token": "_temperature",
+      "decoded": "_temperature"
+    },
+    {
+      "index": 76,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 77,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 78,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 79,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 80,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 81,
+      "id": 29511,
+      "hex": "07347",
+      "token": "sensor",
+      "decoded": "sensor"
+    },
+    {
+      "index": 82,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 83,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 84,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 85,
+      "id": 18,
+      "hex": "00012",
+      "token": "3",
+      "decoded": "3"
+    },
+    {
+      "index": 86,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 87,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 88,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 89,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 90,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 91,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 92,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 93,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 94,
+      "id": 746,
+      "hex": "002EA",
+      "token": "set",
+      "decoded": "set"
+    },
+    {
+      "index": 95,
+      "id": 59789,
+      "hex": "0E98D",
+      "token": "_motor",
+      "decoded": "_motor"
+    },
+    {
+      "index": 96,
+      "id": 16944,
+      "hex": "04230",
+      "token": "_speed",
+      "decoded": "_speed"
+    },
+    {
+      "index": 97,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 98,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 99,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 100,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 101,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 102,
+      "id": 57988,
+      "hex": "0E284",
+      "token": "motor",
+      "decoded": "motor"
+    },
+    {
+      "index": 103,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 104,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 105,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 106,
+      "id": 16,
+      "hex": "00010",
+      "token": "1",
+      "decoded": "1"
+    },
+    {
+      "index": 107,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 108,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 109,
+      "id": 20374,
+      "hex": "04F96",
+      "token": "speed",
+      "decoded": "speed"
+    },
+    {
+      "index": 110,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 111,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 112,
+      "id": 24,
+      "hex": "00018",
+      "token": "9",
+      "decoded": "9"
+    },
+    {
+      "index": 113,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 114,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 115,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 116,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 117,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 118,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 119,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 120,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 121,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 122,
+      "id": 878,
+      "hex": "0036E",
+      "token": "read",
+      "decoded": "read"
+    },
+    {
+      "index": 123,
+      "id": 53525,
+      "hex": "0D115",
+      "token": "_temperature",
+      "decoded": "_temperature"
+    },
+    {
+      "index": 124,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 125,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 126,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 127,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 128,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 129,
+      "id": 29511,
+      "hex": "07347",
+      "token": "sensor",
+      "decoded": "sensor"
+    },
+    {
+      "index": 130,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 131,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 132,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 133,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 134,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 135,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 136,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 137,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 138,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 139,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 140,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 141,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 142,
+      "id": 45070,
+      "hex": "0B00E",
+      "token": "capture",
+      "decoded": "capture"
+    },
+    {
+      "index": 143,
+      "id": 4954,
+      "hex": "0135A",
+      "token": "_image",
+      "decoded": "_image"
+    },
+    {
+      "index": 144,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 145,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 146,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 147,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 148,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 149,
+      "id": 24910,
+      "hex": "0614E",
+      "token": "camera",
+      "decoded": "camera"
+    },
+    {
+      "index": 150,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 151,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 152,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 153,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 154,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 155,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 156,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 157,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 158,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 159,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 160,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 161,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 162,
+      "id": 746,
+      "hex": "002EA",
+      "token": "set",
+      "decoded": "set"
+    },
+    {
+      "index": 163,
+      "id": 59789,
+      "hex": "0E98D",
+      "token": "_motor",
+      "decoded": "_motor"
+    },
+    {
+      "index": 164,
+      "id": 16944,
+      "hex": "04230",
+      "token": "_speed",
+      "decoded": "_speed"
+    },
+    {
+      "index": 165,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 166,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 167,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 168,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 169,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 170,
+      "id": 57988,
+      "hex": "0E284",
+      "token": "motor",
+      "decoded": "motor"
+    },
+    {
+      "index": 171,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 172,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 173,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 174,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 175,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 176,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 177,
+      "id": 20374,
+      "hex": "04F96",
+      "token": "speed",
+      "decoded": "speed"
+    },
+    {
+      "index": 178,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 179,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 180,
+      "id": 20,
+      "hex": "00014",
+      "token": "5",
+      "decoded": "5"
+    },
+    {
+      "index": 181,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 182,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 183,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 184,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 185,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 186,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 187,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 188,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 189,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 190,
+      "id": 878,
+      "hex": "0036E",
+      "token": "read",
+      "decoded": "read"
+    },
+    {
+      "index": 191,
+      "id": 53525,
+      "hex": "0D115",
+      "token": "_temperature",
+      "decoded": "_temperature"
+    },
+    {
+      "index": 192,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 193,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 194,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 195,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 196,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 197,
+      "id": 29511,
+      "hex": "07347",
+      "token": "sensor",
+      "decoded": "sensor"
+    },
+    {
+      "index": 198,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 199,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 200,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 201,
+      "id": 18,
+      "hex": "00012",
+      "token": "3",
+      "decoded": "3"
+    },
+    {
+      "index": 202,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 203,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    },
+    {
+      "index": 204,
+      "id": 151657,
+      "hex": "25069",
+      "token": "<tool_call>",
+      "decoded": "<tool_call>"
+    },
+    {
+      "index": 205,
+      "id": 198,
+      "hex": "000C6",
+      "token": "\u010a",
+      "decoded": "\n"
+    },
+    {
+      "index": 206,
+      "id": 4913,
+      "hex": "01331",
+      "token": "{\"",
+      "decoded": "{\""
+    },
+    {
+      "index": 207,
+      "id": 606,
+      "hex": "0025E",
+      "token": "name",
+      "decoded": "name"
+    },
+    {
+      "index": 208,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 209,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 210,
+      "id": 746,
+      "hex": "002EA",
+      "token": "set",
+      "decoded": "set"
+    },
+    {
+      "index": 211,
+      "id": 59789,
+      "hex": "0E98D",
+      "token": "_motor",
+      "decoded": "_motor"
+    },
+    {
+      "index": 212,
+      "id": 16944,
+      "hex": "04230",
+      "token": "_speed",
+      "decoded": "_speed"
+    },
+    {
+      "index": 213,
+      "id": 497,
+      "hex": "001F1",
+      "token": "\",",
+      "decoded": "\","
+    },
+    {
+      "index": 214,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 215,
+      "id": 16370,
+      "hex": "03FF2",
+      "token": "arguments",
+      "decoded": "arguments"
+    },
+    {
+      "index": 216,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 217,
+      "id": 5212,
+      "hex": "0145C",
+      "token": "\u0120{\"",
+      "decoded": " {\""
+    },
+    {
+      "index": 218,
+      "id": 57988,
+      "hex": "0E284",
+      "token": "motor",
+      "decoded": "motor"
+    },
+    {
+      "index": 219,
+      "id": 842,
+      "hex": "0034A",
+      "token": "_id",
+      "decoded": "_id"
+    },
+    {
+      "index": 220,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 221,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 222,
+      "id": 16,
+      "hex": "00010",
+      "token": "1",
+      "decoded": "1"
+    },
+    {
+      "index": 223,
+      "id": 11,
+      "hex": "0000B",
+      "token": ",",
+      "decoded": ","
+    },
+    {
+      "index": 224,
+      "id": 330,
+      "hex": "0014A",
+      "token": "\u0120\"",
+      "decoded": " \""
+    },
+    {
+      "index": 225,
+      "id": 20374,
+      "hex": "04F96",
+      "token": "speed",
+      "decoded": "speed"
+    },
+    {
+      "index": 226,
+      "id": 788,
+      "hex": "00314",
+      "token": "\":",
+      "decoded": "\":"
+    },
+    {
+      "index": 227,
+      "id": 220,
+      "hex": "000DC",
+      "token": "\u0120",
+      "decoded": " "
+    },
+    {
+      "index": 228,
+      "id": 24,
+      "hex": "00018",
+      "token": "9",
+      "decoded": "9"
+    },
+    {
+      "index": 229,
+      "id": 15,
+      "hex": "0000F",
+      "token": "0",
+      "decoded": "0"
+    },
+    {
+      "index": 230,
+      "id": 11248,
+      "hex": "02BF0",
+      "token": "}}\u010a",
+      "decoded": "}}\n"
+    },
+    {
+      "index": 231,
+      "id": 151658,
+      "hex": "2506A",
+      "token": "</tool_call>",
+      "decoded": "</tool_call>"
+    }
+  ],
+  "expected_dispatch_count": 10,
+  "expected_tool_calls": [
+    {
+      "name": "read_temperature",
+      "arguments": {
+        "sensor_id": 0
+      }
+    },
+    {
+      "name": "capture_image",
+      "arguments": {
+        "camera_id": 0
+      }
+    },
+    {
+      "name": "set_motor_speed",
+      "arguments": {
+        "motor_id": 0,
+        "speed": 50
+      }
+    },
+    {
+      "name": "read_temperature",
+      "arguments": {
+        "sensor_id": 3
+      }
+    },
+    {
+      "name": "set_motor_speed",
+      "arguments": {
+        "motor_id": 1,
+        "speed": 90
+      }
+    },
+    {
+      "name": "read_temperature",
+      "arguments": {
+        "sensor_id": 0
+      }
+    },
+    {
+      "name": "capture_image",
+      "arguments": {
+        "camera_id": 0
+      }
+    },
+    {
+      "name": "set_motor_speed",
+      "arguments": {
+        "motor_id": 0,
+        "speed": 50
+      }
+    },
+    {
+      "name": "read_temperature",
+      "arguments": {
+        "sensor_id": 3
+      }
+    },
+    {
+      "name": "set_motor_speed",
+      "arguments": {
+        "motor_id": 1,
+        "speed": 90
+      }
+    }
+  ],
+  "description": "10 adjacent calls",
+  "synthetic": true
+}

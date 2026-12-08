@@ -1,0 +1,1821 @@
+trace,call,spec,rtl,correct,gap,pace,t_start,t_close,t_cmd,t_req,t_ack,toolcall_lat,dispatch_lat,e2e_lat,parse_lat
+traces/malformed_invalid_json.mem,0,X bad_json,X err3,1,0,0,4,64,66,-1,-1,-1,-1,-1,2
+traces/malformed_missing_close.mem,0,X aborted,X err2,1,0,0,4,66,68,-1,-1,-1,-1,-1,2
+traces/malformed_unknown_tool.mem,0,X unknown_tool,X err1,1,0,0,4,51,53,-1,-1,-1,-1,-1,2
+traces/motor_alt.mem,0,D 3 1 90,D 3 1 90,1,0,0,4,77,79,80,84,76,3,80,2
+traces/multiple_calls.mem,0,D 1 0 0,D 1 0 0,1,0,0,4,66,68,69,74,65,3,70,2
+traces/multiple_calls.mem,1,D 2 0 0,D 2 0 0,1,0,0,68,127,129,130,138,62,3,70,2
+traces/single_camera.mem,0,D 2 0 0,D 2 0 0,1,0,0,4,63,65,66,74,62,3,70,2
+traces/single_motor.mem,0,D 3 0 50,D 3 0 50,1,0,0,4,77,79,80,84,76,3,80,2
+traces/single_temperature.mem,0,D 1 0 0,D 1 0 0,1,0,0,4,66,68,69,74,65,3,70,2
+traces/synth_compact.mem,0,D 1 12 0,D 1 12 0,1,0,0,4,63,65,66,71,62,3,67,2
+traces/synth_compact.mem,1,D 3 4 -8,D 3 4 -8,1,0,0,65,130,132,133,137,68,3,72,2
+traces/synth_motor_negative.mem,0,D 3 2 -75,D 3 2 -75,1,0,0,4,78,80,81,85,77,3,81,2
+traces/synth_motor_reordered.mem,0,D 3 9 100,D 3 9 100,1,0,0,4,78,80,81,85,77,3,81,2
+traces/synth_think_abort.mem,0,X aborted,X err2,1,0,0,11,39,41,-1,-1,-1,-1,-1,2
+traces/synth_think_abort.mem,1,D 2 0 0,D 2 0 0,1,0,0,39,100,102,103,111,64,3,72,2
+traces/synth_think_abort.mem,2,X bad_json,X err1,1,0,0,103,165,167,-1,-1,-1,-1,-1,2
+traces/synth_think_abort.mem,3,D 2 0 0,D 2 0 0,1,0,0,168,227,229,230,238,62,3,70,2
+traces/temperature_alt.mem,0,D 1 3 0,D 1 3 0,1,0,0,4,66,68,69,74,65,3,70,2
+traces/random/rand_0000.mem,0,D 1 99 0,D 1 99 0,1,0,0,14,77,79,80,85,66,3,71,2
+traces/random/rand_0001.mem,0,X missing_arg,X err5,1,0,0,13,72,74,-1,-1,-1,-1,-1,2
+traces/random/rand_0001.mem,1,D 1 255 0,D 1 255 0,1,0,0,87,151,153,154,159,67,3,72,2
+traces/random/rand_0001.mem,2,X unknown_tool,X err4,1,0,0,153,216,218,-1,-1,-1,-1,-1,2
+traces/random/rand_0001.mem,3,D 1 99 0,D 1 99 0,1,0,0,218,277,279,280,285,62,3,67,2
+traces/random/rand_0002.mem,0,D 3 1 32767,D 3 1 32767,1,0,0,11,87,89,90,94,79,3,83,2
+traces/random/rand_0003.mem,0,X out_of_range,X err6,1,0,0,11,67,69,-1,-1,-1,-1,-1,2
+traces/random/rand_0003.mem,1,D 2 1 0,D 2 1 0,1,0,0,69,128,130,131,139,62,3,70,2
+traces/random/rand_0003.mem,2,D 3 12 0,D 3 12 0,1,0,0,130,203,205,206,210,76,3,80,2
+traces/random/rand_0003.mem,3,X aborted,X err2,1,0,0,205,274,276,-1,-1,-1,-1,-1,2
+traces/random/rand_0003.mem,4,D 3 42 -32768,D 3 42 -32768,1,0,0,274,348,350,351,355,77,3,81,2
+traces/random/rand_0004.mem,0,X out_of_range,X err6,1,0,0,12,89,91,-1,-1,-1,-1,-1,2
+traces/random/rand_0004.mem,1,X missing_arg,X err1,1,0,0,91,132,134,-1,-1,-1,-1,-1,2
+traces/random/rand_0005.mem,0,D 3 0 1,D 3 0 1,1,0,0,14,86,88,89,93,75,3,79,2
+traces/random/rand_0005.mem,1,D 1 1 0,D 1 1 0,1,0,0,88,146,148,149,154,61,3,66,2
+traces/random/rand_0006.mem,0,D 3 99 -1000,D 3 99 -1000,1,0,0,32,109,111,112,116,80,3,84,2
+traces/random/rand_0006.mem,1,D 2 7 0,D 2 7 0,1,0,0,118,173,175,176,184,58,3,66,2
+traces/random/rand_0007.mem,0,D 1 42 0,D 1 42 0,1,0,0,11,74,76,77,82,66,3,71,2
+traces/random/rand_0007.mem,1,D 2 128 0,D 2 128 0,1,0,0,76,133,135,136,144,60,3,68,2
+traces/random/rand_0007.mem,2,X out_of_range,X err6,1,0,0,135,197,199,-1,-1,-1,-1,-1,2
+traces/random/rand_0007.mem,3,X missing_arg,X err1,1,0,0,199,241,243,-1,-1,-1,-1,-1,2
+traces/random/rand_0008.mem,0,D 2 2 0,D 2 2 0,1,0,0,14,73,75,76,84,62,3,70,2
+traces/random/rand_0008.mem,1,D 3 254 -1,D 3 254 -1,1,0,0,75,144,146,147,151,72,3,76,2
+traces/random/rand_0008.mem,2,X aborted,X err2,1,0,0,146,221,223,-1,-1,-1,-1,-1,2
+traces/random/rand_0008.mem,3,D 3 99 -19081,D 3 99 -19081,1,0,0,221,301,303,304,308,83,3,87,2
+traces/random/rand_0009.mem,0,X bad_json,X err1,1,0,0,30,91,93,-1,-1,-1,-1,-1,2
+traces/random/rand_0009.mem,1,X not_integer,X err1,1,0,0,93,154,156,-1,-1,-1,-1,-1,2
+traces/random/rand_0009.mem,2,D 3 7 -32768,D 3 7 -32768,1,0,0,166,243,245,246,250,80,3,84,2
+traces/random/rand_0010.mem,0,D 3 12 1000,D 3 12 1000,1,0,0,32,102,104,105,109,73,3,77,2
+traces/random/rand_0010.mem,1,D 2 254 0,D 2 254 0,1,0,0,104,165,167,168,176,64,3,72,2
+traces/random/rand_0010.mem,2,D 3 254 -75,D 3 254 -75,1,0,0,167,243,245,246,250,79,3,83,2
+traces/random/rand_0010.mem,3,D 2 1 0,D 2 1 0,1,0,0,245,300,302,303,311,58,3,66,2
+traces/random/rand_0011.mem,0,D 2 0 0,D 2 0 0,1,0,0,12,71,73,74,82,62,3,70,2
+traces/random/rand_0012.mem,0,D 1 42 0,D 1 42 0,1,0,0,30,89,91,92,97,62,3,67,2
+traces/random/rand_0012.mem,1,X not_integer,X err1,1,0,0,101,159,161,-1,-1,-1,-1,-1,2
+traces/random/rand_0013.mem,0,X extra_arg,X err3,1,0,0,14,80,82,-1,-1,-1,-1,-1,2
+traces/random/rand_0013.mem,1,X extra_arg,X err1,1,0,0,82,145,147,-1,-1,-1,-1,-1,2
+traces/random/rand_0013.mem,2,D 2 128 0,D 2 128 0,1,0,0,147,208,210,211,219,64,3,72,2
+traces/random/rand_0014.mem,0,X extra_arg,X err3,1,0,0,13,90,92,-1,-1,-1,-1,-1,2
+traces/random/rand_0015.mem,0,D 1 3 0,D 1 3 0,1,0,0,11,73,75,76,81,65,3,70,2
+traces/random/rand_0016.mem,0,D 2 2 0,D 2 2 0,1,0,0,29,88,90,91,99,62,3,70,2
+traces/random/rand_0016.mem,1,D 1 2 0,D 1 2 0,1,0,0,90,148,150,151,156,61,3,66,2
+traces/random/rand_0016.mem,2,D 2 54 0,D 2 54 0,1,0,0,150,210,212,213,221,63,3,71,2
+traces/random/rand_0017.mem,0,X not_integer,X err1,1,0,0,30,105,107,-1,-1,-1,-1,-1,2
+traces/random/rand_0017.mem,1,D 1 42 0,D 1 42 0,1,0,0,107,170,172,173,178,66,3,71,2
+traces/random/rand_0018.mem,0,D 2 255 0,D 2 255 0,1,0,0,36,93,95,96,104,60,3,68,2
+traces/random/rand_0018.mem,1,D 1 254 0,D 1 254 0,1,0,0,95,159,161,162,167,67,3,72,2
+traces/random/rand_0019.mem,0,D 3 3 0,D 3 3 0,1,0,0,14,86,88,89,93,75,3,79,2
+traces/random/rand_0019.mem,1,X extra_arg,X err3,1,0,0,88,180,182,-1,-1,-1,-1,-1,2
+traces/random/rand_0019.mem,2,D 3 0 32767,D 3 0 32767,1,0,0,182,258,260,261,265,79,3,83,2
+traces/random/rand_0019.mem,3,D 2 152 0,D 2 152 0,1,0,0,260,321,323,324,332,64,3,72,2
+traces/random/rand_0020.mem,0,X aborted,X err2,1,0,0,14,74,76,-1,-1,-1,-1,-1,2
+traces/random/rand_0020.mem,1,D 1 7 0,D 1 7 0,1,0,0,74,138,140,141,146,67,3,72,2
+traces/random/rand_0020.mem,2,D 2 201 0,D 2 201 0,1,0,0,140,201,203,204,212,64,3,72,2
+traces/random/rand_0020.mem,3,X not_integer,X err1,1,0,0,213,283,285,-1,-1,-1,-1,-1,2
+traces/random/rand_0020.mem,4,X extra_arg,X err3,1,0,0,294,366,368,-1,-1,-1,-1,-1,2
+traces/random/rand_0021.mem,0,X missing_arg,X err5,1,0,0,17,73,75,-1,-1,-1,-1,-1,2
+traces/random/rand_0022.mem,0,D 1 7 0,D 1 7 0,1,0,0,30,92,94,95,100,65,3,70,2
+traces/random/rand_0022.mem,1,X bad_json,X err1,1,0,0,104,157,159,-1,-1,-1,-1,-1,2
+traces/random/rand_0023.mem,0,D 2 0 0,D 2 0 0,1,0,0,13,72,74,75,83,62,3,70,2
+traces/random/rand_0023.mem,1,X not_integer,X err1,1,0,0,74,131,133,-1,-1,-1,-1,-1,2
+traces/random/rand_0023.mem,2,D 3 0 -1000,D 3 0 -1000,1,0,0,133,209,211,212,216,79,3,83,2
+traces/random/rand_0023.mem,3,D 3 1 1000,D 3 1 1000,1,0,0,211,286,288,289,293,78,3,82,2
+traces/random/rand_0024.mem,0,D 3 99 100,D 3 99 100,1,0,0,17,92,94,95,99,78,3,82,2
+traces/random/rand_0024.mem,1,X unknown_tool,X err1,1,0,0,94,143,145,-1,-1,-1,-1,-1,2
+traces/random/rand_0024.mem,2,D 3 42 -12310,D 3 42 -12310,1,0,0,145,223,225,226,230,81,3,85,2
+traces/random/rand_0024.mem,3,D 3 12 1000,D 3 12 1000,1,0,0,235,311,313,314,318,79,3,83,2
+traces/random/rand_0025.mem,0,D 3 50 1,D 3 50 1,1,0,0,35,108,110,111,115,76,3,80,2
+traces/random/rand_0026.mem,0,X aborted,X err2,1,0,0,13,74,76,-1,-1,-1,-1,-1,2
+traces/random/rand_0026.mem,1,D 2 1 0,D 2 1 0,1,0,0,74,135,137,138,146,64,3,72,2
+traces/random/rand_0026.mem,2,D 2 2 0,D 2 2 0,1,0,0,137,196,198,199,207,62,3,70,2
+traces/random/rand_0026.mem,3,X not_integer,X err1,1,0,0,198,255,257,-1,-1,-1,-1,-1,2
+traces/random/rand_0027.mem,0,X aborted,X err2,1,0,0,17,90,92,-1,-1,-1,-1,-1,2
+traces/random/rand_0027.mem,1,D 1 3 0,D 1 3 0,1,0,0,90,154,156,157,162,67,3,72,2
+traces/random/rand_0027.mem,2,X bad_json,X err1,1,0,0,156,206,208,-1,-1,-1,-1,-1,2
+traces/random/rand_0027.mem,3,D 1 12 0,D 1 12 0,1,0,0,208,271,273,274,279,66,3,71,2
+traces/random/rand_0028.mem,0,D 1 42 0,D 1 42 0,1,0,0,13,76,78,79,84,66,3,71,2
+traces/random/rand_0028.mem,1,D 1 254 0,D 1 254 0,1,0,0,78,142,144,145,150,67,3,72,2
+traces/random/rand_0028.mem,2,D 2 12 0,D 2 12 0,1,0,0,144,204,206,207,215,63,3,71,2
+traces/random/rand_0029.mem,0,X extra_arg,X err1,1,0,0,29,95,97,-1,-1,-1,-1,-1,2
+traces/random/rand_0029.mem,1,D 2 12 0,D 2 12 0,1,0,0,97,157,159,160,168,63,3,71,2
+traces/random/rand_0029.mem,2,D 1 0 0,D 1 0 0,1,0,0,166,224,226,227,232,61,3,66,2
+traces/random/rand_0029.mem,3,X bad_json,X err1,1,0,0,233,291,293,-1,-1,-1,-1,-1,2
+traces/random/rand_0030.mem,0,X bad_json,X err3,1,0,0,28,85,87,-1,-1,-1,-1,-1,2
+traces/random/rand_0031.mem,0,D 2 42 0,D 2 42 0,1,0,0,12,72,74,75,83,63,3,71,2
+traces/random/rand_0031.mem,1,D 3 255 1000,D 3 255 1000,1,0,0,84,161,163,164,168,80,3,84,2
+traces/random/rand_0032.mem,0,D 2 12 0,D 2 12 0,1,0,0,29,89,91,92,100,63,3,71,2
+traces/random/rand_0032.mem,1,X not_integer,X err1,1,0,0,91,152,154,-1,-1,-1,-1,-1,2
+traces/random/rand_0033.mem,0,D 1 0 0,D 1 0 0,1,0,0,30,92,94,95,100,65,3,70,2
+traces/random/rand_0033.mem,1,X out_of_range,X err6,1,0,0,107,168,170,-1,-1,-1,-1,-1,2
+traces/random/rand_0034.mem,0,D 3 1 100,D 3 1 100,1,0,0,14,88,90,91,95,77,3,81,2
+traces/random/rand_0034.mem,1,D 3 7 1,D 3 7 1,1,0,0,100,172,174,175,179,75,3,79,2
+traces/random/rand_0034.mem,2,D 3 12 32767,D 3 12 32767,1,0,0,174,245,247,248,252,74,3,78,2
+traces/random/rand_0034.mem,3,D 1 128 0,D 1 128 0,1,0,0,247,307,309,310,315,63,3,68,2
+traces/random/rand_0035.mem,0,D 1 42 0,D 1 42 0,1,0,0,12,75,77,78,83,66,3,71,2
+traces/random/rand_0035.mem,1,D 3 0 6618,D 3 0 6618,1,0,0,90,165,167,168,172,78,3,82,2
+traces/random/rand_0035.mem,2,D 3 128 -1,D 3 128 -1,1,0,0,177,252,254,255,259,78,3,82,2
+traces/random/rand_0036.mem,0,X extra_arg,X err5,1,0,0,13,70,72,-1,-1,-1,-1,-1,2
+traces/random/rand_0036.mem,1,X bad_json,X err3,1,0,0,72,156,158,-1,-1,-1,-1,-1,2
+traces/random/rand_0036.mem,2,D 1 12 0,D 1 12 0,1,0,0,158,217,219,220,225,62,3,67,2
+traces/random/rand_0037.mem,0,X aborted,X err2,1,0,0,17,76,78,-1,-1,-1,-1,-1,2
+traces/random/rand_0037.mem,1,D 3 1 1000,D 3 1 1000,1,0,0,76,153,155,156,160,80,3,84,2
+traces/random/rand_0037.mem,2,X not_integer,X err1,1,0,0,155,225,227,-1,-1,-1,-1,-1,2
+traces/random/rand_0037.mem,3,X out_of_range,X err6,1,0,0,237,299,301,-1,-1,-1,-1,-1,2
+traces/random/rand_0037.mem,4,X aborted,X err2,1,0,0,308,368,370,-1,-1,-1,-1,-1,2
+traces/random/rand_0038.mem,0,D 2 0 0,D 2 0 0,1,0,0,11,70,72,73,81,62,3,70,2
+traces/random/rand_0039.mem,0,D 2 0 0,D 2 0 0,1,0,0,35,94,96,97,105,62,3,70,2
+traces/random/rand_0039.mem,1,X not_integer,X err1,1,0,0,104,168,170,-1,-1,-1,-1,-1,2
+traces/random/rand_0039.mem,2,D 3 128 -32768,D 3 128 -32768,1,0,0,170,249,251,252,256,82,3,86,2
+traces/random/rand_0039.mem,3,X bad_json,X err1,1,0,0,264,320,322,-1,-1,-1,-1,-1,2
+traces/random/rand_0040.mem,0,D 3 1 0,D 3 1 0,1,0,0,12,84,86,87,91,75,3,79,2
+traces/random/rand_0040.mem,1,D 3 12 -1000,D 3 12 -1000,1,0,0,86,163,165,166,170,80,3,84,2
+traces/random/rand_0040.mem,2,D 1 12 0,D 1 12 0,1,0,0,175,234,236,237,242,62,3,67,2
+traces/random/rand_0040.mem,3,D 2 128 0,D 2 128 0,1,0,0,236,297,299,300,308,64,3,72,2
+traces/random/rand_0041.mem,0,D 3 42 1,D 3 42 1,1,0,0,14,87,89,90,94,76,3,80,2
+traces/random/rand_0041.mem,1,D 2 99 0,D 2 99 0,1,0,0,97,153,155,156,164,59,3,67,2
+traces/random/rand_0041.mem,2,D 1 254 0,D 1 254 0,1,0,0,165,225,227,228,233,63,3,68,2
+traces/random/rand_0041.mem,3,X not_integer,X err1,1,0,0,234,295,297,-1,-1,-1,-1,-1,2
+traces/random/rand_0042.mem,0,D 2 3 0,D 2 3 0,1,0,0,13,72,74,75,83,62,3,70,2
+traces/random/rand_0042.mem,1,D 3 7 1000,D 3 7 1000,1,0,0,81,150,152,153,157,72,3,76,2
+traces/random/rand_0042.mem,2,X aborted,X err2,1,0,0,159,228,230,-1,-1,-1,-1,-1,2
+traces/random/rand_0042.mem,3,D 2 254 0,D 2 254 0,1,0,0,228,291,293,294,302,66,3,74,2
+traces/random/rand_0043.mem,0,D 1 7 0,D 1 7 0,1,0,0,12,70,72,73,78,61,3,66,2
+traces/random/rand_0043.mem,1,D 3 7 1000,D 3 7 1000,1,0,0,72,147,149,150,154,78,3,82,2
+traces/random/rand_0043.mem,2,X aborted,X err2,1,0,0,149,212,214,-1,-1,-1,-1,-1,2
+traces/random/rand_0044.mem,0,D 3 3 -1,D 3 3 -1,1,0,0,30,103,105,106,110,76,3,80,2
+traces/random/rand_0044.mem,1,X extra_arg,X err1,1,0,0,105,188,190,-1,-1,-1,-1,-1,2
+traces/random/rand_0044.mem,2,D 1 2 0,D 1 2 0,1,0,0,190,252,254,255,260,65,3,70,2
+traces/random/rand_0044.mem,3,X bad_json,X err3,1,0,0,262,346,348,-1,-1,-1,-1,-1,2
+traces/random/rand_0045.mem,0,D 2 1 0,D 2 1 0,1,0,0,14,73,75,76,84,62,3,70,2
+traces/random/rand_0046.mem,0,D 1 12 0,D 1 12 0,1,0,0,14,77,79,80,85,66,3,71,2
+traces/random/rand_0046.mem,1,X bad_json,X err1,1,0,0,89,149,151,-1,-1,-1,-1,-1,2
+traces/random/rand_0046.mem,2,D 3 12 1,D 3 12 1,1,0,0,158,231,233,234,238,76,3,80,2
+traces/random/rand_0046.mem,3,D 1 7 0,D 1 7 0,1,0,0,233,295,297,298,303,65,3,70,2
+traces/random/rand_0047.mem,0,X aborted,X err2,1,0,0,13,72,74,-1,-1,-1,-1,-1,2
+traces/random/rand_0047.mem,1,D 3 254 32767,D 3 254 32767,1,0,0,72,152,154,155,159,83,3,87,2
+traces/random/rand_0047.mem,2,X not_integer,X err1,1,0,0,164,225,227,-1,-1,-1,-1,-1,2
+traces/random/rand_0048.mem,0,X not_integer,X err1,1,0,0,14,71,73,-1,-1,-1,-1,-1,2
+traces/random/rand_0048.mem,1,D 3 128 -32768,D 3 128 -32768,1,0,0,73,152,154,155,159,82,3,86,2
+traces/random/rand_0048.mem,2,D 2 12 0,D 2 12 0,1,0,0,164,220,222,223,231,59,3,67,2
+traces/random/rand_0049.mem,0,D 2 128 0,D 2 128 0,1,0,0,17,74,76,77,85,60,3,68,2
+traces/random/rand_0049.mem,1,D 2 99 0,D 2 99 0,1,0,0,76,136,138,139,147,63,3,71,2
+traces/random/rand_0050.mem,0,X unknown_tool,X err1,1,0,0,30,93,95,-1,-1,-1,-1,-1,2
+traces/random/rand_0050.mem,1,D 3 128 32767,D 3 128 32767,1,0,0,103,175,177,178,182,75,3,79,2
+traces/random/rand_0050.mem,2,D 2 254 0,D 2 254 0,1,0,0,177,238,240,241,249,64,3,72,2
+traces/random/rand_0050.mem,3,D 1 0 0,D 1 0 0,1,0,0,240,298,300,301,306,61,3,66,2
+traces/random/rand_0051.mem,0,X aborted,X err2,1,0,0,14,74,76,-1,-1,-1,-1,-1,2
+traces/random/rand_0051.mem,1,D 2 225 0,D 2 225 0,1,0,0,74,137,139,140,148,66,3,74,2
+traces/random/rand_0052.mem,0,X out_of_range,X err6,1,0,0,32,95,97,-1,-1,-1,-1,-1,2
+traces/random/rand_0053.mem,0,X unknown_tool,X err4,1,0,0,11,79,81,-1,-1,-1,-1,-1,2
+traces/random/rand_0053.mem,1,X extra_arg,X err1,1,0,0,81,165,167,-1,-1,-1,-1,-1,2
+traces/random/rand_0054.mem,0,D 1 42 0,D 1 42 0,1,0,0,17,80,82,83,88,66,3,71,2
+traces/random/rand_0054.mem,1,D 2 255 0,D 2 255 0,1,0,0,91,152,154,155,163,64,3,72,2
+traces/random/rand_0055.mem,0,D 1 42 0,D 1 42 0,1,0,0,32,91,93,94,99,62,3,67,2
+traces/random/rand_0056.mem,0,D 3 42 -11941,D 3 42 -11941,1,0,0,11,89,91,92,96,81,3,85,2
+traces/random/rand_0056.mem,1,D 2 128 0,D 2 128 0,1,0,0,101,162,164,165,173,64,3,72,2
+traces/random/rand_0056.mem,2,X out_of_range,X err6,1,0,0,172,249,251,-1,-1,-1,-1,-1,2
+traces/random/rand_0056.mem,3,X not_integer,X err1,1,0,0,260,324,326,-1,-1,-1,-1,-1,2
+traces/random/rand_0057.mem,0,X aborted,X err2,1,0,0,36,100,102,-1,-1,-1,-1,-1,2
+traces/random/rand_0057.mem,1,D 2 85 0,D 2 85 0,1,0,0,100,162,164,165,173,65,3,73,2
+traces/random/rand_0057.mem,2,X extra_arg,X err5,1,0,0,171,232,234,-1,-1,-1,-1,-1,2
+traces/random/rand_0058.mem,0,D 2 7 0,D 2 7 0,1,0,0,13,72,74,75,83,62,3,70,2
+traces/random/rand_0058.mem,1,D 1 7 0,D 1 7 0,1,0,0,87,149,151,152,157,65,3,70,2
+traces/random/rand_0058.mem,2,X not_integer,X err1,1,0,0,158,219,221,-1,-1,-1,-1,-1,2
+traces/random/rand_0059.mem,0,D 3 0 1000,D 3 0 1000,1,0,0,13,88,90,91,95,78,3,82,2
+traces/random/rand_0060.mem,0,D 2 255 0,D 2 255 0,1,0,0,13,74,76,77,85,64,3,72,2
+traces/random/rand_0060.mem,1,D 2 12 0,D 2 12 0,1,0,0,86,146,148,149,157,63,3,71,2
+traces/random/rand_0060.mem,2,D 3 0 -32768,D 3 0 -32768,1,0,0,158,235,237,238,242,80,3,84,2
+traces/random/rand_0060.mem,3,D 3 0 -1,D 3 0 -1,1,0,0,237,304,306,307,311,70,3,74,2
+traces/random/rand_0061.mem,0,D 3 1 1000,D 3 1 1000,1,0,0,32,107,109,110,114,78,3,82,2
+traces/random/rand_0061.mem,1,X bad_json,X err1,1,0,0,109,166,168,-1,-1,-1,-1,-1,2
+traces/random/rand_0062.mem,0,D 1 255 0,D 1 255 0,1,0,0,11,75,77,78,83,67,3,72,2
+traces/random/rand_0062.mem,1,D 2 255 0,D 2 255 0,1,0,0,77,138,140,141,149,64,3,72,2
+traces/random/rand_0063.mem,0,D 2 42 0,D 2 42 0,1,0,0,30,86,88,89,97,59,3,67,2
+traces/random/rand_0063.mem,1,D 1 1 0,D 1 1 0,1,0,0,88,150,152,153,158,65,3,70,2
+traces/random/rand_0063.mem,2,X extra_arg,X err1,1,0,0,159,224,226,-1,-1,-1,-1,-1,2
+traces/random/rand_0063.mem,3,D 1 255 0,D 1 255 0,1,0,0,239,299,301,302,307,63,3,68,2
+traces/random/rand_0064.mem,0,X extra_arg,X err1,1,0,0,13,82,84,-1,-1,-1,-1,-1,2
+traces/random/rand_0065.mem,0,X unknown_tool,X err1,1,0,0,30,81,83,-1,-1,-1,-1,-1,2
+traces/random/rand_0065.mem,1,X extra_arg,X err5,1,0,0,83,140,142,-1,-1,-1,-1,-1,2
+traces/random/rand_0065.mem,2,X not_integer,X err1,1,0,0,142,199,201,-1,-1,-1,-1,-1,2
+traces/random/rand_0066.mem,0,D 3 1 100,D 3 1 100,1,0,0,12,80,82,83,87,71,3,75,2
+traces/random/rand_0067.mem,0,X not_integer,X err1,1,0,0,13,67,69,-1,-1,-1,-1,-1,2
+traces/random/rand_0068.mem,0,D 3 12 -75,D 3 12 -75,1,0,0,14,89,91,92,96,78,3,82,2
+traces/random/rand_0068.mem,1,D 2 254 0,D 2 254 0,1,0,0,98,155,157,158,166,60,3,68,2
+traces/random/rand_0068.mem,2,D 2 2 0,D 2 2 0,1,0,0,167,226,228,229,237,62,3,70,2
+traces/random/rand_0068.mem,3,D 1 1 0,D 1 1 0,1,0,0,228,290,292,293,298,65,3,70,2
+traces/random/rand_0069.mem,0,X not_integer,X err1,1,0,0,14,78,80,-1,-1,-1,-1,-1,2
+traces/random/rand_0069.mem,1,D 3 0 1000,D 3 0 1000,1,0,0,80,149,151,152,156,72,3,76,2
+traces/random/rand_0070.mem,0,D 1 254 0,D 1 254 0,1,0,0,14,78,80,81,86,67,3,72,2
+traces/random/rand_0070.mem,1,X extra_arg,X err3,1,0,0,80,152,154,-1,-1,-1,-1,-1,2
+traces/random/rand_0071.mem,0,D 2 2 0,D 2 2 0,1,0,0,35,94,96,97,105,62,3,70,2
+traces/random/rand_0072.mem,0,D 3 3 -75,D 3 3 -75,1,0,0,28,102,104,105,109,77,3,81,2
+traces/random/rand_0072.mem,1,D 3 3 -32768,D 3 3 -32768,1,0,0,113,190,192,193,197,80,3,84,2
+traces/random/rand_0073.mem,0,X bad_json,X err1,1,0,0,13,70,72,-1,-1,-1,-1,-1,2
+traces/random/rand_0073.mem,1,X extra_arg,X err5,1,0,0,72,133,135,-1,-1,-1,-1,-1,2
+traces/random/rand_0073.mem,2,X bad_json,X err3,1,0,0,135,216,218,-1,-1,-1,-1,-1,2
+traces/random/rand_0073.mem,3,X extra_arg,X err1,1,0,0,218,284,286,-1,-1,-1,-1,-1,2
+traces/random/rand_0074.mem,0,X unknown_tool,X err1,1,0,0,17,69,71,-1,-1,-1,-1,-1,2
+traces/random/rand_0074.mem,1,D 2 7 0,D 2 7 0,1,0,0,71,130,132,133,141,62,3,70,2
+traces/random/rand_0075.mem,0,D 3 2 1000,D 3 2 1000,1,0,0,28,103,105,106,110,78,3,82,2
+traces/random/rand_0075.mem,1,D 3 7 1000,D 3 7 1000,1,0,0,105,180,182,183,187,78,3,82,2
+traces/random/rand_0075.mem,2,D 1 3 0,D 1 3 0,1,0,0,182,244,246,247,252,65,3,70,2
+traces/random/rand_0076.mem,0,D 3 77 100,D 3 77 100,1,0,0,30,105,107,108,112,78,3,82,2
+traces/random/rand_0076.mem,1,D 3 0 1000,D 3 0 1000,1,0,0,120,189,191,192,196,72,3,76,2
+traces/random/rand_0076.mem,2,D 3 254 32767,D 3 254 32767,1,0,0,191,269,271,272,276,81,3,85,2
+traces/random/rand_0076.mem,3,D 3 1 -32768,D 3 1 -32768,1,0,0,271,348,350,351,355,80,3,84,2
+traces/random/rand_0077.mem,0,D 1 2 0,D 1 2 0,1,0,0,14,76,78,79,84,65,3,70,2
+traces/random/rand_0077.mem,1,D 1 42 0,D 1 42 0,1,0,0,87,150,152,153,158,66,3,71,2
+traces/random/rand_0078.mem,0,D 1 128 0,D 1 128 0,1,0,0,29,93,95,96,101,67,3,72,2
+traces/random/rand_0078.mem,1,X bad_json,X err3,1,0,0,105,200,202,-1,-1,-1,-1,-1,2
+traces/random/rand_0078.mem,2,D 2 42 0,D 2 42 0,1,0,0,202,262,264,265,273,63,3,71,2
+traces/random/rand_0079.mem,0,D 1 1 0,D 1 1 0,1,0,0,13,75,77,78,83,65,3,70,2
+traces/random/rand_0079.mem,1,D 2 3 0,D 2 3 0,1,0,0,87,146,148,149,157,62,3,70,2
+traces/random/rand_0080.mem,0,D 1 1 0,D 1 1 0,1,0,0,12,74,76,77,82,65,3,70,2
+traces/random/rand_0080.mem,1,D 3 7 32767,D 3 7 32767,1,0,0,85,161,163,164,168,79,3,83,2
+traces/random/rand_0080.mem,2,D 2 12 0,D 2 12 0,1,0,0,173,233,235,236,244,63,3,71,2
+traces/random/rand_0080.mem,3,X aborted,X err2,1,0,0,235,294,296,-1,-1,-1,-1,-1,2
+traces/random/rand_0081.mem,0,X aborted,X err2,1,0,0,17,92,94,-1,-1,-1,-1,-1,2
+traces/random/rand_0081.mem,1,D 2 42 0,D 2 42 0,1,0,0,92,154,156,157,165,65,3,73,2
+traces/random/rand_0081.mem,2,X extra_arg,X err5,1,0,0,163,221,223,-1,-1,-1,-1,-1,2
+traces/random/rand_0082.mem,0,D 1 254 0,D 1 254 0,1,0,0,32,96,98,99,104,67,3,72,2
+traces/random/rand_0082.mem,1,D 2 7 0,D 2 7 0,1,0,0,111,170,172,173,181,62,3,70,2
+traces/random/rand_0083.mem,0,D 1 99 0,D 1 99 0,1,0,0,17,80,82,83,88,66,3,71,2
+traces/random/rand_0083.mem,1,D 3 182 32767,D 3 182 32767,1,0,0,82,160,162,163,167,81,3,85,2
+traces/random/rand_0084.mem,0,D 2 7 0,D 2 7 0,1,0,0,17,72,74,75,83,58,3,66,2
+traces/random/rand_0085.mem,0,X bad_json,X err1,1,0,0,30,83,85,-1,-1,-1,-1,-1,2
+traces/random/rand_0085.mem,1,X bad_json,X err1,1,0,0,85,140,142,-1,-1,-1,-1,-1,2
+traces/random/rand_0085.mem,2,D 1 1 0,D 1 1 0,1,0,0,152,214,216,217,222,65,3,70,2
+traces/random/rand_0086.mem,0,X bad_json,X err1,1,0,0,11,82,84,-1,-1,-1,-1,-1,2
+traces/random/rand_0086.mem,1,D 1 2 0,D 1 2 0,1,0,0,94,156,158,159,164,65,3,70,2
+traces/random/rand_0086.mem,2,D 3 255 1,D 3 255 1,1,0,0,171,245,247,248,252,77,3,81,2
+traces/random/rand_0086.mem,3,D 3 3 -1000,D 3 3 -1000,1,0,0,247,317,319,320,324,73,3,77,2
+traces/random/rand_0087.mem,0,X extra_arg,X err5,1,0,0,17,78,80,-1,-1,-1,-1,-1,2
+traces/random/rand_0087.mem,1,X bad_json,X err1,1,0,0,80,141,143,-1,-1,-1,-1,-1,2
+traces/random/rand_0088.mem,0,D 2 7 0,D 2 7 0,1,0,0,12,67,69,70,78,58,3,66,2
+traces/random/rand_0088.mem,1,X missing_arg,X err1,1,0,0,69,113,115,-1,-1,-1,-1,-1,2
+traces/random/rand_0088.mem,2,X aborted,X err2,1,0,0,115,174,176,-1,-1,-1,-1,-1,2
+traces/random/rand_0088.mem,3,D 2 254 0,D 2 254 0,1,0,0,174,237,239,240,248,66,3,74,2
+traces/random/rand_0089.mem,0,X unknown_tool,X err1,1,0,0,36,85,87,-1,-1,-1,-1,-1,2
+traces/random/rand_0089.mem,1,D 1 0 0,D 1 0 0,1,0,0,87,149,151,152,157,65,3,70,2
+traces/random/rand_0090.mem,0,X bad_json,X err1,1,0,0,17,87,89,-1,-1,-1,-1,-1,2
+traces/random/rand_0090.mem,1,D 3 12 50,D 3 12 50,1,0,0,102,176,178,179,183,77,3,81,2
+traces/random/rand_0091.mem,0,D 1 99 0,D 1 99 0,1,0,0,17,76,78,79,84,62,3,67,2
+traces/random/rand_0091.mem,1,X bad_json,X err1,1,0,0,91,150,152,-1,-1,-1,-1,-1,2
+traces/random/rand_0091.mem,2,X aborted,X err2,1,0,0,152,216,218,-1,-1,-1,-1,-1,2
+traces/random/rand_0092.mem,0,D 2 2 0,D 2 2 0,1,0,0,11,70,72,73,81,62,3,70,2
+traces/random/rand_0093.mem,0,X extra_arg,X err1,1,0,0,11,77,79,-1,-1,-1,-1,-1,2
+traces/random/rand_0093.mem,1,D 3 255 100,D 3 255 100,1,0,0,86,162,164,165,169,79,3,83,2
+traces/random/rand_0093.mem,2,D 3 99 100,D 3 99 100,1,0,0,164,239,241,242,246,78,3,82,2
+traces/random/rand_0093.mem,3,D 3 2 1000,D 3 2 1000,1,0,0,241,316,318,319,323,78,3,82,2
+traces/random/rand_0094.mem,0,X extra_arg,X err5,1,0,0,12,70,72,-1,-1,-1,-1,-1,2
+traces/random/rand_0094.mem,1,X not_integer,X err1,1,0,0,80,137,139,-1,-1,-1,-1,-1,2
+traces/random/rand_0094.mem,2,D 2 27 0,D 2 27 0,1,0,0,139,199,201,202,210,63,3,71,2
+traces/random/rand_0094.mem,3,X extra_arg,X err3,1,0,0,201,269,271,-1,-1,-1,-1,-1,2
+traces/random/rand_0095.mem,0,D 2 254 0,D 2 254 0,1,0,0,17,78,80,81,89,64,3,72,2
+traces/random/rand_0095.mem,1,D 2 1 0,D 2 1 0,1,0,0,80,139,141,142,150,62,3,70,2
+traces/random/rand_0095.mem,2,X extra_arg,X err1,1,0,0,141,212,214,-1,-1,-1,-1,-1,2
+traces/random/rand_0096.mem,0,X bad_json,X err1,1,0,0,14,67,69,-1,-1,-1,-1,-1,2
+traces/random/rand_0096.mem,1,X extra_arg,X err1,1,0,0,79,144,146,-1,-1,-1,-1,-1,2
+traces/random/rand_0096.mem,2,X not_integer,X err1,1,0,0,146,218,220,-1,-1,-1,-1,-1,2
+traces/random/rand_0097.mem,0,D 2 12 0,D 2 12 0,1,0,0,30,90,92,93,101,63,3,71,2
+traces/random/rand_0097.mem,1,D 3 3 50,D 3 3 50,1,0,0,105,172,174,175,179,70,3,74,2
+traces/random/rand_0098.mem,0,X aborted,X err2,1,0,0,12,89,91,-1,-1,-1,-1,-1,2
+traces/random/rand_0098.mem,1,D 1 0 0,D 1 0 0,1,0,0,89,149,151,152,157,63,3,68,2
+traces/random/rand_0098.mem,2,D 1 12 0,D 1 12 0,1,0,0,158,221,223,224,229,66,3,71,2
+traces/random/rand_0098.mem,3,X not_integer,X err3,1,0,0,223,297,299,-1,-1,-1,-1,-1,2
+traces/random/rand_0099.mem,0,X aborted,X err2,1,0,0,14,88,90,-1,-1,-1,-1,-1,2
+traces/random/rand_0100.mem,0,D 1 254 0,D 1 254 0,1,0,0,17,77,79,80,85,63,3,68,2
+traces/random/rand_0101.mem,0,D 2 0 0,D 2 0 0,1,0,0,14,73,75,76,84,62,3,70,2
+traces/random/rand_0101.mem,1,D 1 2 0,D 1 2 0,1,0,0,75,137,139,140,145,65,3,70,2
+traces/random/rand_0101.mem,2,D 1 42 0,D 1 42 0,1,0,0,146,209,211,212,217,66,3,71,2
+traces/random/rand_0102.mem,0,X missing_arg,X err1,1,0,0,17,58,60,-1,-1,-1,-1,-1,2
+traces/random/rand_0102.mem,1,D 1 2 0,D 1 2 0,1,0,0,60,122,124,125,130,65,3,70,2
+traces/random/rand_0103.mem,0,X bad_json,X err3,1,0,0,17,97,99,-1,-1,-1,-1,-1,2
+traces/random/rand_0103.mem,1,D 2 3 0,D 2 3 0,1,0,0,106,165,167,168,176,62,3,70,2
+traces/random/rand_0103.mem,2,X missing_arg,X err1,1,0,0,167,208,210,-1,-1,-1,-1,-1,2
+traces/random/rand_0103.mem,3,D 3 12 50,D 3 12 50,1,0,0,210,284,286,287,291,77,3,81,2
+traces/random/rand_0104.mem,0,D 1 255 0,D 1 255 0,1,0,0,12,76,78,79,84,67,3,72,2
+traces/random/rand_0104.mem,1,D 2 2 0,D 2 2 0,1,0,0,85,144,146,147,155,62,3,70,2
+traces/random/rand_0105.mem,0,D 3 99 -1000,D 3 99 -1000,1,0,0,11,88,90,91,95,80,3,84,2
+traces/random/rand_0105.mem,1,D 1 12 0,D 1 12 0,1,0,0,90,153,155,156,161,66,3,71,2
+traces/random/rand_0105.mem,2,D 3 0 50,D 3 0 50,1,0,0,155,228,230,231,235,76,3,80,2
+traces/random/rand_0105.mem,3,X not_integer,X err1,1,0,0,237,298,300,-1,-1,-1,-1,-1,2
+traces/random/rand_0106.mem,0,D 2 128 0,D 2 128 0,1,0,0,17,78,80,81,89,64,3,72,2
+traces/random/rand_0106.mem,1,X extra_arg,X err1,1,0,0,80,148,150,-1,-1,-1,-1,-1,2
+traces/random/rand_0106.mem,2,X unknown_tool,X err1,1,0,0,150,214,216,-1,-1,-1,-1,-1,2
+traces/random/rand_0107.mem,0,D 2 128 0,D 2 128 0,1,0,0,17,74,76,77,85,60,3,68,2
+traces/random/rand_0108.mem,0,X extra_arg,X err5,1,0,0,17,79,81,-1,-1,-1,-1,-1,2
+traces/random/rand_0108.mem,1,X aborted,X err2,1,0,0,81,143,145,-1,-1,-1,-1,-1,2
+traces/random/rand_0109.mem,0,D 3 254 1,D 3 254 1,1,0,0,12,86,88,89,93,77,3,81,2
+traces/random/rand_0110.mem,0,D 1 3 0,D 1 3 0,1,0,0,28,90,92,93,98,65,3,70,2
+traces/random/rand_0111.mem,0,D 3 7 1,D 3 7 1,1,0,0,13,85,87,88,92,75,3,79,2
+traces/random/rand_0111.mem,1,D 2 99 0,D 2 99 0,1,0,0,87,147,149,150,158,63,3,71,2
+traces/random/rand_0111.mem,2,D 1 255 0,D 1 255 0,1,0,0,149,213,215,216,221,67,3,72,2
+traces/random/rand_0111.mem,3,X missing_arg,X err1,1,0,0,215,254,256,-1,-1,-1,-1,-1,2
+traces/random/rand_0112.mem,0,D 1 12 0,D 1 12 0,1,0,0,11,70,72,73,78,62,3,67,2
+traces/random/rand_0113.mem,0,X extra_arg,X err5,1,0,0,29,86,88,-1,-1,-1,-1,-1,2
+traces/random/rand_0114.mem,0,D 2 128 0,D 2 128 0,1,0,0,14,71,73,74,82,60,3,68,2
+traces/random/rand_0114.mem,1,D 2 3 0,D 2 3 0,1,0,0,86,145,147,148,156,62,3,70,2
+traces/random/rand_0114.mem,2,X extra_arg,X err5,1,0,0,154,215,217,-1,-1,-1,-1,-1,2
+traces/random/rand_0114.mem,3,D 3 2 -1,D 3 2 -1,1,0,0,217,290,292,293,297,76,3,80,2
+traces/random/rand_0115.mem,0,X aborted,X err2,1,0,0,32,89,91,-1,-1,-1,-1,-1,2
+traces/random/rand_0116.mem,0,D 3 12 -75,D 3 12 -75,1,0,0,14,89,91,92,96,78,3,82,2
+traces/random/rand_0116.mem,1,X missing_arg,X err5,1,0,0,91,151,153,-1,-1,-1,-1,-1,2
+traces/random/rand_0116.mem,2,D 3 42 1000,D 3 42 1000,1,0,0,153,229,231,232,236,79,3,83,2
+traces/random/rand_0117.mem,0,D 1 0 0,D 1 0 0,1,0,0,29,91,93,94,99,65,3,70,2
+traces/random/rand_0117.mem,1,X not_integer,X err1,1,0,0,102,156,158,-1,-1,-1,-1,-1,2
+traces/random/rand_0117.mem,2,D 3 7 32767,D 3 7 32767,1,0,0,165,241,243,244,248,79,3,83,2
+traces/random/rand_0118.mem,0,D 1 1 0,D 1 1 0,1,0,0,14,76,78,79,84,65,3,70,2
+traces/random/rand_0118.mem,1,X not_integer,X err1,1,0,0,88,160,162,-1,-1,-1,-1,-1,2
+traces/random/rand_0119.mem,0,X out_of_range,X err6,1,0,0,11,88,90,-1,-1,-1,-1,-1,2
+traces/random/rand_0119.mem,1,X not_integer,X err1,1,0,0,90,147,149,-1,-1,-1,-1,-1,2
+traces/random/rand_0119.mem,2,D 2 128 0,D 2 128 0,1,0,0,157,218,220,221,229,64,3,72,2
+traces/random/rand_0120.mem,0,D 1 0 0,D 1 0 0,1,0,0,14,76,78,79,84,65,3,70,2
+traces/random/rand_0120.mem,1,X extra_arg,X err1,1,0,0,78,147,149,-1,-1,-1,-1,-1,2
+traces/random/rand_0120.mem,2,D 1 255 0,D 1 255 0,1,0,0,158,218,220,221,226,63,3,68,2
+traces/random/rand_0121.mem,0,X not_integer,X err1,1,0,0,12,73,75,-1,-1,-1,-1,-1,2
+traces/random/rand_0122.mem,0,X out_of_range,X err6,1,0,0,17,87,89,-1,-1,-1,-1,-1,2
+traces/random/rand_0123.mem,0,X bad_json,X err1,1,0,0,33,92,94,-1,-1,-1,-1,-1,2
+traces/random/rand_0123.mem,1,D 1 12 0,D 1 12 0,1,0,0,94,157,159,160,165,66,3,71,2
+traces/random/rand_0123.mem,2,X bad_json,X err3,1,0,0,159,241,243,-1,-1,-1,-1,-1,2
+traces/random/rand_0123.mem,3,X unknown_tool,X err1,1,0,0,243,305,307,-1,-1,-1,-1,-1,2
+traces/random/rand_0124.mem,0,D 1 99 0,D 1 99 0,1,0,0,32,95,97,98,103,66,3,71,2
+traces/random/rand_0124.mem,1,X unknown_tool,X err1,1,0,0,97,144,146,-1,-1,-1,-1,-1,2
+traces/random/rand_0125.mem,0,D 3 255 -18639,D 3 255 -18639,1,0,0,11,90,92,93,97,82,3,86,2
+traces/random/rand_0125.mem,1,X extra_arg,X err5,1,0,0,105,166,168,-1,-1,-1,-1,-1,2
+traces/random/rand_0126.mem,0,D 3 1 1000,D 3 1 1000,1,0,0,11,86,88,89,93,78,3,82,2
+traces/random/rand_0127.mem,0,X extra_arg,X err1,1,0,0,17,84,86,-1,-1,-1,-1,-1,2
+traces/random/rand_0127.mem,1,X aborted,X err2,1,0,0,86,147,149,-1,-1,-1,-1,-1,2
+traces/random/rand_0127.mem,2,D 3 226 -1000,D 3 226 -1000,1,0,0,147,227,229,230,234,83,3,87,2
+traces/random/rand_0128.mem,0,D 3 3 1,D 3 3 1,1,0,0,29,101,103,104,108,75,3,79,2
+traces/random/rand_0129.mem,0,D 3 254 -21842,D 3 254 -21842,1,0,0,17,96,98,99,103,82,3,86,2
+traces/random/rand_0129.mem,1,D 3 254 0,D 3 254 0,1,0,0,108,182,184,185,189,77,3,81,2
+traces/random/rand_0129.mem,2,D 2 0 0,D 2 0 0,1,0,0,184,243,245,246,254,62,3,70,2
+traces/random/rand_0129.mem,3,D 1 42 0,D 1 42 0,1,0,0,255,318,320,321,326,66,3,71,2
+traces/random/rand_0130.mem,0,D 3 3 -32768,D 3 3 -32768,1,0,0,33,110,112,113,117,80,3,84,2
+traces/random/rand_0130.mem,1,D 2 254 0,D 2 254 0,1,0,0,119,176,178,179,187,60,3,68,2
+traces/random/rand_0131.mem,0,X not_integer,X err1,1,0,0,14,83,85,-1,-1,-1,-1,-1,2
+traces/random/rand_0131.mem,1,D 1 128 0,D 1 128 0,1,0,0,85,149,151,152,157,67,3,72,2
+traces/random/rand_0132.mem,0,D 3 2 -32768,D 3 2 -32768,1,0,0,29,106,108,109,113,80,3,84,2
+traces/random/rand_0133.mem,0,D 1 1 0,D 1 1 0,1,0,0,29,91,93,94,99,65,3,70,2
+traces/random/rand_0133.mem,1,X extra_arg,X err3,1,0,0,93,167,169,-1,-1,-1,-1,-1,2
+traces/random/rand_0133.mem,2,D 2 1 0,D 2 1 0,1,0,0,169,228,230,231,239,62,3,70,2
+traces/random/rand_0133.mem,3,X unknown_tool,X err1,1,0,0,237,284,286,-1,-1,-1,-1,-1,2
+traces/random/rand_0134.mem,0,X bad_json,X err3,1,0,0,11,65,67,-1,-1,-1,-1,-1,2
+traces/random/rand_0134.mem,1,X unknown_tool,X err1,1,0,0,67,116,118,-1,-1,-1,-1,-1,2
+traces/random/rand_0134.mem,2,D 3 99 100,D 3 99 100,1,0,0,118,187,189,190,194,72,3,76,2
+traces/random/rand_0134.mem,3,D 2 87 0,D 2 87 0,1,0,0,189,249,251,252,260,63,3,71,2
+traces/random/rand_0135.mem,0,X not_integer,X err1,1,0,0,17,78,80,-1,-1,-1,-1,-1,2
+traces/random/rand_0136.mem,0,X extra_arg,X err5,1,0,0,11,69,71,-1,-1,-1,-1,-1,2
+traces/random/rand_0136.mem,1,X not_integer,X err1,1,0,0,71,141,143,-1,-1,-1,-1,-1,2
+traces/random/rand_0136.mem,2,X not_integer,X err1,1,0,0,143,217,219,-1,-1,-1,-1,-1,2
+traces/random/rand_0137.mem,0,X unknown_tool,X err1,1,0,0,14,79,81,-1,-1,-1,-1,-1,2
+traces/random/rand_0138.mem,0,X unknown_tool,X err1,1,0,0,12,79,81,-1,-1,-1,-1,-1,2
+traces/random/rand_0138.mem,1,X bad_json,X err3,1,0,0,81,141,143,-1,-1,-1,-1,-1,2
+traces/random/rand_0138.mem,2,D 2 255 0,D 2 255 0,1,0,0,151,212,214,215,223,64,3,72,2
+traces/random/rand_0139.mem,0,D 2 2 0,D 2 2 0,1,0,0,14,73,75,76,84,62,3,70,2
+traces/random/rand_0139.mem,1,X bad_json,X err3,1,0,0,75,147,149,-1,-1,-1,-1,-1,2
+traces/random/rand_0139.mem,2,D 1 42 0,D 1 42 0,1,0,0,157,220,222,223,228,66,3,71,2
+traces/random/rand_0140.mem,0,X extra_arg,X err3,1,0,0,13,91,93,-1,-1,-1,-1,-1,2
+traces/random/rand_0141.mem,0,D 2 2 0,D 2 2 0,1,0,0,12,67,69,70,78,58,3,66,2
+traces/random/rand_0142.mem,0,D 2 128 0,D 2 128 0,1,0,0,29,86,88,89,97,60,3,68,2
+traces/random/rand_0142.mem,1,D 2 255 0,D 2 255 0,1,0,0,88,145,147,148,156,60,3,68,2
+traces/random/rand_0142.mem,2,X bad_json,X err1,1,0,0,155,213,215,-1,-1,-1,-1,-1,2
+traces/random/rand_0142.mem,3,X not_integer,X err1,1,0,0,215,272,274,-1,-1,-1,-1,-1,2
+traces/random/rand_0143.mem,0,X out_of_range,X err6,1,0,0,14,88,90,-1,-1,-1,-1,-1,2
+traces/random/rand_0143.mem,1,D 3 128 -32768,D 3 128 -32768,1,0,0,97,176,178,179,183,82,3,86,2
+traces/random/rand_0144.mem,0,X missing_arg,X err5,1,0,0,14,74,76,-1,-1,-1,-1,-1,2
+traces/random/rand_0144.mem,1,X unknown_tool,X err4,1,0,0,83,132,134,-1,-1,-1,-1,-1,2
+traces/random/rand_0144.mem,2,D 3 1 1,D 3 1 1,1,0,0,147,219,221,222,226,75,3,79,2
+traces/random/rand_0145.mem,0,D 2 254 0,D 2 254 0,1,0,0,30,87,89,90,98,60,3,68,2
+traces/random/rand_0145.mem,1,X extra_arg,X err5,1,0,0,99,160,162,-1,-1,-1,-1,-1,2
+traces/random/rand_0145.mem,2,D 3 3 0,D 3 3 0,1,0,0,169,241,243,244,248,75,3,79,2
+traces/random/rand_0146.mem,0,X unknown_tool,X err4,1,0,0,17,79,81,-1,-1,-1,-1,-1,2
+traces/random/rand_0146.mem,1,D 1 2 0,D 1 2 0,1,0,0,81,143,145,146,151,65,3,70,2
+traces/random/rand_0146.mem,2,D 2 254 0,D 2 254 0,1,0,0,158,219,221,222,230,64,3,72,2
+traces/random/rand_0147.mem,0,X extra_arg,X err5,1,0,0,17,75,77,-1,-1,-1,-1,-1,2
+traces/random/rand_0147.mem,1,D 3 128 -75,D 3 128 -75,1,0,0,77,153,155,156,160,79,3,83,2
+traces/random/rand_0147.mem,2,X out_of_range,X err6,1,0,0,155,216,218,-1,-1,-1,-1,-1,2
+traces/random/rand_0147.mem,3,D 3 99 -75,D 3 99 -75,1,0,0,226,301,303,304,308,78,3,82,2
+traces/random/rand_0148.mem,0,X extra_arg,X err5,1,0,0,32,93,95,-1,-1,-1,-1,-1,2
+traces/random/rand_0148.mem,1,D 2 254 0,D 2 254 0,1,0,0,95,156,158,159,167,64,3,72,2
+traces/random/rand_0148.mem,2,D 1 128 0,D 1 128 0,1,0,0,166,230,232,233,238,67,3,72,2
+traces/random/rand_0148.mem,3,X out_of_range,X err6,1,0,0,232,295,297,-1,-1,-1,-1,-1,2
+traces/random/rand_0149.mem,0,D 3 0 -1000,D 3 0 -1000,1,0,0,11,81,83,84,88,73,3,77,2
+traces/random/rand_0149.mem,1,D 2 42 0,D 2 42 0,1,0,0,83,139,141,142,150,59,3,67,2
+traces/random/rand_0149.mem,2,D 2 254 0,D 2 254 0,1,0,0,148,209,211,212,220,64,3,72,2
+traces/random/rand_0149.mem,3,D 2 255 0,D 2 255 0,1,0,0,211,272,274,275,283,64,3,72,2
+traces/random/rand_0150.mem,0,X unknown_tool,X err4,1,0,0,17,72,74,-1,-1,-1,-1,-1,2
+traces/random/rand_0150.mem,1,D 3 99 -75,D 3 99 -75,1,0,0,74,143,145,146,150,72,3,76,2
+traces/random/rand_0150.mem,2,D 3 2 -27244,D 3 2 -27244,1,0,0,145,222,224,225,229,80,3,84,2
+traces/random/rand_0150.mem,3,D 3 12 -75,D 3 12 -75,1,0,0,224,299,301,302,306,78,3,82,2
+traces/random/rand_0151.mem,0,D 3 254 0,D 3 254 0,1,0,0,31,99,101,102,106,71,3,75,2
+traces/random/rand_0152.mem,0,X not_integer,X err1,1,0,0,27,99,101,-1,-1,-1,-1,-1,2
+traces/random/rand_0152.mem,1,D 3 12 32767,D 3 12 32767,1,0,0,111,182,184,185,189,74,3,78,2
+traces/random/rand_0152.mem,2,D 1 2 0,D 1 2 0,1,0,0,192,254,256,257,262,65,3,70,2
+traces/random/rand_0152.mem,3,X aborted,X err2,1,0,0,264,326,328,-1,-1,-1,-1,-1,2
+traces/random/rand_0152.mem,4,D 2 0 0,D 2 0 0,1,0,0,326,383,385,386,394,60,3,68,2
+traces/random/rand_0153.mem,0,X unknown_tool,X err4,1,0,0,11,62,64,-1,-1,-1,-1,-1,2
+traces/random/rand_0153.mem,1,X bad_json,X err3,1,0,0,74,131,133,-1,-1,-1,-1,-1,2
+traces/random/rand_0153.mem,2,D 2 0 0,D 2 0 0,1,0,0,146,205,207,208,216,62,3,70,2
+traces/random/rand_0154.mem,0,X missing_arg,X err1,1,0,0,17,56,58,-1,-1,-1,-1,-1,2
+traces/random/rand_0154.mem,1,D 3 82 100,D 3 82 100,1,0,0,67,142,144,145,149,78,3,82,2
+traces/random/rand_0154.mem,2,D 2 1 0,D 2 1 0,1,0,0,151,206,208,209,217,58,3,66,2
+traces/random/rand_0154.mem,3,X extra_arg,X err5,1,0,0,208,270,272,-1,-1,-1,-1,-1,2
+traces/random/rand_0155.mem,0,X unknown_tool,X err1,1,0,0,17,78,80,-1,-1,-1,-1,-1,2
+traces/random/rand_0155.mem,1,X not_integer,X err1,1,0,0,90,151,153,-1,-1,-1,-1,-1,2
+traces/random/rand_0156.mem,0,D 1 3 0,D 1 3 0,1,0,0,30,88,90,91,96,61,3,66,2
+traces/random/rand_0156.mem,1,D 2 2 0,D 2 2 0,1,0,0,97,156,158,159,167,62,3,70,2
+traces/random/rand_0156.mem,2,D 1 255 0,D 1 255 0,1,0,0,158,222,224,225,230,67,3,72,2
+traces/random/rand_0156.mem,3,X aborted,X err2,1,0,0,224,292,294,-1,-1,-1,-1,-1,2
+traces/random/rand_0156.mem,4,D 2 12 0,D 2 12 0,1,0,0,292,354,356,357,365,65,3,73,2
+traces/random/rand_0157.mem,0,D 3 42 100,D 3 42 100,1,0,0,11,86,88,89,93,78,3,82,2
+traces/random/rand_0157.mem,1,D 3 0 100,D 3 0 100,1,0,0,88,162,164,165,169,77,3,81,2
+traces/random/rand_0158.mem,0,D 2 128 0,D 2 128 0,1,0,0,17,78,80,81,89,64,3,72,2
+traces/random/rand_0158.mem,1,D 3 7 -18900,D 3 7 -18900,1,0,0,87,164,166,167,171,80,3,84,2
+traces/random/rand_0158.mem,2,D 3 99 1000,D 3 99 1000,1,0,0,166,242,244,245,249,79,3,83,2
+traces/random/rand_0159.mem,0,D 2 255 0,D 2 255 0,1,0,0,11,72,74,75,83,64,3,72,2
+traces/random/rand_0159.mem,1,X unknown_tool,X err4,1,0,0,74,125,127,-1,-1,-1,-1,-1,2
+traces/random/rand_0159.mem,2,D 3 42 32767,D 3 42 32767,1,0,0,134,211,213,214,218,80,3,84,2
+traces/random/rand_0159.mem,3,D 1 99 0,D 1 99 0,1,0,0,220,279,281,282,287,62,3,67,2
+traces/random/rand_0160.mem,0,D 3 1 -1000,D 3 1 -1000,1,0,0,32,108,110,111,115,79,3,83,2
+traces/random/rand_0160.mem,1,X extra_arg,X err5,1,0,0,110,172,174,-1,-1,-1,-1,-1,2
+traces/random/rand_0160.mem,2,D 2 3 0,D 2 3 0,1,0,0,174,233,235,236,244,62,3,70,2
+traces/random/rand_0160.mem,3,X bad_json,X err3,1,0,0,235,321,323,-1,-1,-1,-1,-1,2
+traces/random/rand_0161.mem,0,D 3 22 100,D 3 22 100,1,0,0,17,86,88,89,93,72,3,76,2
+traces/random/rand_0161.mem,1,X unknown_tool,X err4,1,0,0,95,151,153,-1,-1,-1,-1,-1,2
+traces/random/rand_0161.mem,2,D 3 1 1000,D 3 1 1000,1,0,0,166,241,243,244,248,78,3,82,2
+traces/random/rand_0161.mem,3,D 3 12 0,D 3 12 0,1,0,0,243,316,318,319,323,76,3,80,2
+traces/random/rand_0162.mem,0,D 3 1 0,D 3 1 0,1,0,0,17,83,85,86,90,69,3,73,2
+traces/random/rand_0163.mem,0,X missing_arg,X err1,1,0,0,12,56,58,-1,-1,-1,-1,-1,2
+traces/random/rand_0163.mem,1,X extra_arg,X err5,1,0,0,68,130,132,-1,-1,-1,-1,-1,2
+traces/random/rand_0163.mem,2,D 1 2 0,D 1 2 0,1,0,0,132,194,196,197,202,65,3,70,2
+traces/random/rand_0164.mem,0,D 1 7 0,D 1 7 0,1,0,0,33,95,97,98,103,65,3,70,2
+traces/random/rand_0165.mem,0,X unknown_tool,X err4,1,0,0,31,81,83,-1,-1,-1,-1,-1,2
+traces/random/rand_0165.mem,1,D 2 2 0,D 2 2 0,1,0,0,83,138,140,141,149,58,3,66,2
+traces/random/rand_0165.mem,2,D 2 0 0,D 2 0 0,1,0,0,147,206,208,209,217,62,3,70,2
+traces/random/rand_0165.mem,3,D 3 2 -32768,D 3 2 -32768,1,0,0,208,285,287,288,292,80,3,84,2
+traces/random/rand_0166.mem,0,D 2 1 0,D 2 1 0,1,0,0,30,89,91,92,100,62,3,70,2
+traces/random/rand_0166.mem,1,X not_integer,X err1,1,0,0,91,155,157,-1,-1,-1,-1,-1,2
+traces/random/rand_0167.mem,0,D 3 254 -1000,D 3 254 -1000,1,0,0,14,92,94,95,99,81,3,85,2
+traces/random/rand_0167.mem,1,D 2 12 0,D 2 12 0,1,0,0,94,154,156,157,165,63,3,71,2
+traces/random/rand_0167.mem,2,X aborted,X err2,1,0,0,156,230,232,-1,-1,-1,-1,-1,2
+traces/random/rand_0167.mem,3,D 2 0 0,D 2 0 0,1,0,0,230,291,293,294,302,64,3,72,2
+traces/random/rand_0168.mem,0,D 3 0 -75,D 3 0 -75,1,0,0,29,103,105,106,110,77,3,81,2
+traces/random/rand_0169.mem,0,D 1 12 0,D 1 12 0,1,0,0,11,74,76,77,82,66,3,71,2
+traces/random/rand_0169.mem,1,D 3 2 1000,D 3 2 1000,1,0,0,76,151,153,154,158,78,3,82,2
+traces/random/rand_0169.mem,2,D 3 0 50,D 3 0 50,1,0,0,153,226,228,229,233,76,3,80,2
+traces/random/rand_0169.mem,3,X out_of_range,X err6,1,0,0,228,297,299,-1,-1,-1,-1,-1,2
+traces/random/rand_0170.mem,0,D 1 3 0,D 1 3 0,1,0,0,12,74,76,77,82,65,3,70,2
+traces/random/rand_0171.mem,0,X aborted,X err2,1,0,0,33,97,99,-1,-1,-1,-1,-1,2
+traces/random/rand_0171.mem,1,D 2 7 0,D 2 7 0,1,0,0,97,158,160,161,169,64,3,72,2
+traces/random/rand_0171.mem,2,X unknown_tool,X err4,1,0,0,160,216,218,-1,-1,-1,-1,-1,2
+traces/random/rand_0171.mem,3,D 3 42 50,D 3 42 50,1,0,0,218,292,294,295,299,77,3,81,2
+traces/random/rand_0172.mem,0,D 2 99 0,D 2 99 0,1,0,0,13,73,75,76,84,63,3,71,2
+traces/random/rand_0172.mem,1,X out_of_range,X err6,1,0,0,75,138,140,-1,-1,-1,-1,-1,2
+traces/random/rand_0172.mem,2,X aborted,X err2,1,0,0,140,201,203,-1,-1,-1,-1,-1,2
+traces/random/rand_0172.mem,3,D 1 42 0,D 1 42 0,1,0,0,201,262,264,265,270,64,3,69,2
+traces/random/rand_0173.mem,0,D 2 99 0,D 2 99 0,1,0,0,30,86,88,89,97,59,3,67,2
+traces/random/rand_0174.mem,0,D 3 42 1000,D 3 42 1000,1,0,0,13,89,91,92,96,79,3,83,2
+traces/random/rand_0175.mem,0,D 3 0 32767,D 3 0 32767,1,0,0,11,87,89,90,94,79,3,83,2
+traces/random/rand_0175.mem,1,D 2 2 0,D 2 2 0,1,0,0,89,148,150,151,159,62,3,70,2
+traces/random/rand_0176.mem,0,D 2 255 0,D 2 255 0,1,0,0,17,78,80,81,89,64,3,72,2
+traces/random/rand_0176.mem,1,D 3 7 -1000,D 3 7 -1000,1,0,0,80,150,152,153,157,73,3,77,2
+traces/random/rand_0176.mem,2,D 3 128 50,D 3 128 50,1,0,0,152,227,229,230,234,78,3,82,2
+traces/random/rand_0177.mem,0,X missing_arg,X err1,1,0,0,11,52,54,-1,-1,-1,-1,-1,2
+traces/random/rand_0178.mem,0,D 3 7 -75,D 3 7 -75,1,0,0,11,85,87,88,92,77,3,81,2
+traces/random/rand_0178.mem,1,D 3 128 -24749,D 3 128 -24749,1,0,0,87,166,168,169,173,82,3,86,2
+traces/random/rand_0179.mem,0,D 1 255 0,D 1 255 0,1,0,0,14,78,80,81,86,67,3,72,2
+traces/random/rand_0179.mem,1,X extra_arg,X err1,1,0,0,90,159,161,-1,-1,-1,-1,-1,2
+traces/random/rand_0179.mem,2,D 2 128 0,D 2 128 0,1,0,0,161,218,220,221,229,60,3,68,2
+traces/random/rand_0179.mem,3,D 1 42 0,D 1 42 0,1,0,0,220,283,285,286,291,66,3,71,2
+traces/random/rand_0180.mem,0,D 3 42 0,D 3 42 0,1,0,0,33,106,108,109,113,76,3,80,2
+traces/random/rand_0180.mem,1,D 1 42 0,D 1 42 0,1,0,0,108,171,173,174,179,66,3,71,2
+traces/random/rand_0180.mem,2,D 3 42 32767,D 3 42 32767,1,0,0,173,244,246,247,251,74,3,78,2
+traces/random/rand_0181.mem,0,X missing_arg,X err1,1,0,0,14,53,55,-1,-1,-1,-1,-1,2
+traces/random/rand_0182.mem,0,D 2 1 0,D 2 1 0,1,0,0,17,76,78,79,87,62,3,70,2
+traces/random/rand_0182.mem,1,D 3 2 100,D 3 2 100,1,0,0,87,161,163,164,168,77,3,81,2
+traces/random/rand_0183.mem,0,X out_of_range,X err6,1,0,0,13,70,72,-1,-1,-1,-1,-1,2
+traces/random/rand_0183.mem,1,D 1 7 0,D 1 7 0,1,0,0,72,134,136,137,142,65,3,70,2
+traces/random/rand_0183.mem,2,D 1 99 0,D 1 99 0,1,0,0,136,195,197,198,203,62,3,67,2
+traces/random/rand_0183.mem,3,X out_of_range,X err6,1,0,0,210,288,290,-1,-1,-1,-1,-1,2
+traces/random/rand_0184.mem,0,X extra_arg,X err3,1,0,0,30,108,110,-1,-1,-1,-1,-1,2
+traces/random/rand_0184.mem,1,D 3 12 -32768,D 3 12 -32768,1,0,0,120,198,200,201,205,81,3,85,2
+traces/random/rand_0185.mem,0,D 1 0 0,D 1 0 0,1,0,0,29,91,93,94,99,65,3,70,2
+traces/random/rand_0186.mem,0,D 3 42 100,D 3 42 100,1,0,0,17,92,94,95,99,78,3,82,2
+traces/random/rand_0186.mem,1,D 3 2 -32768,D 3 2 -32768,1,0,0,103,180,182,183,187,80,3,84,2
+traces/random/rand_0186.mem,2,D 2 12 0,D 2 12 0,1,0,0,182,242,244,245,253,63,3,71,2
+traces/random/rand_0187.mem,0,X extra_arg,X err3,1,0,0,14,92,94,-1,-1,-1,-1,-1,2
+traces/random/rand_0187.mem,1,D 1 7 0,D 1 7 0,1,0,0,104,162,164,165,170,61,3,66,2
+traces/random/rand_0188.mem,0,D 2 255 0,D 2 255 0,1,0,0,17,74,76,77,85,60,3,68,2
+traces/random/rand_0189.mem,0,D 1 254 0,D 1 254 0,1,0,0,11,75,77,78,83,67,3,72,2
+traces/random/rand_0189.mem,1,D 1 7 0,D 1 7 0,1,0,0,77,139,141,142,147,65,3,70,2
+traces/random/rand_0189.mem,2,D 3 7 -75,D 3 7 -75,1,0,0,141,209,211,212,216,71,3,75,2
+traces/random/rand_0189.mem,3,D 3 3 1000,D 3 3 1000,1,0,0,211,286,288,289,293,78,3,82,2
+traces/random/rand_0190.mem,0,D 3 99 -1,D 3 99 -1,1,0,0,11,79,81,82,86,71,3,75,2
+traces/random/rand_0191.mem,0,D 2 101 0,D 2 101 0,1,0,0,11,72,74,75,83,64,3,72,2
+traces/random/rand_0191.mem,1,D 2 34 0,D 2 34 0,1,0,0,81,141,143,144,152,63,3,71,2
+traces/random/rand_0192.mem,0,X aborted,X err2,1,0,0,11,85,87,-1,-1,-1,-1,-1,2
+traces/random/rand_0193.mem,0,D 2 0 0,D 2 0 0,1,0,0,13,68,70,71,79,58,3,66,2
+traces/random/rand_0193.mem,1,D 3 3 -75,D 3 3 -75,1,0,0,70,144,146,147,151,77,3,81,2
+traces/random/rand_0193.mem,2,D 3 254 -75,D 3 254 -75,1,0,0,146,222,224,225,229,79,3,83,2
+traces/random/rand_0193.mem,3,D 3 79 -1000,D 3 79 -1000,1,0,0,232,303,305,306,310,74,3,78,2
+traces/random/rand_0194.mem,0,D 1 3 0,D 1 3 0,1,0,0,11,73,75,76,81,65,3,70,2
+traces/random/rand_0195.mem,0,D 3 254 -75,D 3 254 -75,1,0,0,11,87,89,90,94,79,3,83,2
+traces/random/rand_0196.mem,0,X unknown_tool,X err1,1,0,0,12,55,57,-1,-1,-1,-1,-1,2
+traces/random/rand_0197.mem,0,X extra_arg,X err3,1,0,0,33,124,126,-1,-1,-1,-1,-1,2
+traces/random/rand_0197.mem,1,X missing_arg,X err1,1,0,0,126,167,169,-1,-1,-1,-1,-1,2
+traces/random/rand_0197.mem,2,X bad_json,X err3,1,0,0,179,239,241,-1,-1,-1,-1,-1,2
+traces/random/rand_0197.mem,3,D 2 99 0,D 2 99 0,1,0,0,241,301,303,304,312,63,3,71,2
+traces/random/rand_0198.mem,0,X missing_arg,X err1,1,0,0,12,51,53,-1,-1,-1,-1,-1,2
+traces/random/rand_0198.mem,1,D 3 7 100,D 3 7 100,1,0,0,53,127,129,130,134,77,3,81,2
+traces/random/rand_0198.mem,2,D 2 2 0,D 2 2 0,1,0,0,129,188,190,191,199,62,3,70,2
+traces/random/rand_0199.mem,0,X out_of_range,X err6,1,0,0,32,97,99,-1,-1,-1,-1,-1,2
+traces/random/rand_0199.mem,1,X extra_arg,X err5,1,0,0,109,171,173,-1,-1,-1,-1,-1,2
+traces/random/rand_0199.mem,2,D 2 2 0,D 2 2 0,1,0,0,173,228,230,231,239,58,3,66,2
+traces/random/rand_0199.mem,3,D 2 255 0,D 2 255 0,1,0,0,238,299,301,302,310,64,3,72,2
+traces/random/rand_0200.mem,0,D 2 2 0,D 2 2 0,1,0,0,11,66,68,69,77,58,3,66,2
+traces/random/rand_0200.mem,1,D 3 42 -32768,D 3 42 -32768,1,0,0,68,146,148,149,153,81,3,85,2
+traces/random/rand_0200.mem,2,X extra_arg,X err5,1,0,0,148,205,207,-1,-1,-1,-1,-1,2
+traces/random/rand_0200.mem,3,D 1 2 0,D 1 2 0,1,0,0,214,272,274,275,280,61,3,66,2
+traces/random/rand_0201.mem,0,X extra_arg,X err5,1,0,0,32,93,95,-1,-1,-1,-1,-1,2
+traces/random/rand_0202.mem,0,X out_of_range,X err6,1,0,0,12,75,77,-1,-1,-1,-1,-1,2
+traces/random/rand_0202.mem,1,D 2 128 0,D 2 128 0,1,0,0,90,151,153,154,162,64,3,72,2
+traces/random/rand_0202.mem,2,D 1 96 0,D 1 96 0,1,0,0,153,216,218,219,224,66,3,71,2
+traces/random/rand_0202.mem,3,D 2 0 0,D 2 0 0,1,0,0,218,277,279,280,288,62,3,70,2
+traces/random/rand_0203.mem,0,D 2 99 0,D 2 99 0,1,0,0,11,67,69,70,78,59,3,67,2
+traces/random/rand_0203.mem,1,D 1 0 0,D 1 0 0,1,0,0,69,127,129,130,135,61,3,66,2
+traces/random/rand_0204.mem,0,X unknown_tool,X err4,1,0,0,33,90,92,-1,-1,-1,-1,-1,2
+traces/random/rand_0205.mem,0,D 1 255 0,D 1 255 0,1,0,0,13,77,79,80,85,67,3,72,2
+traces/random/rand_0205.mem,1,X extra_arg,X err5,1,0,0,86,148,150,-1,-1,-1,-1,-1,2
+traces/random/rand_0205.mem,2,D 3 254 -75,D 3 254 -75,1,0,0,150,226,228,229,233,79,3,83,2
+traces/random/rand_0205.mem,3,X missing_arg,X err1,1,0,0,228,267,269,-1,-1,-1,-1,-1,2
+traces/random/rand_0206.mem,0,D 1 99 0,D 1 99 0,1,0,0,17,76,78,79,84,62,3,67,2
+traces/random/rand_0206.mem,1,X extra_arg,X err1,1,0,0,78,154,156,-1,-1,-1,-1,-1,2
+traces/random/rand_0207.mem,0,D 2 2 0,D 2 2 0,1,0,0,13,72,74,75,83,62,3,70,2
+traces/random/rand_0207.mem,1,D 1 255 0,D 1 255 0,1,0,0,74,138,140,141,146,67,3,72,2
+traces/random/rand_0207.mem,2,X not_integer,X err1,1,0,0,140,211,213,-1,-1,-1,-1,-1,2
+traces/random/rand_0207.mem,3,X extra_arg,X err1,1,0,0,213,280,282,-1,-1,-1,-1,-1,2
+traces/random/rand_0208.mem,0,D 1 0 0,D 1 0 0,1,0,0,32,90,92,93,98,61,3,66,2
+traces/random/rand_0209.mem,0,X missing_arg,X err5,1,0,0,11,67,69,-1,-1,-1,-1,-1,2
+traces/random/rand_0210.mem,0,D 3 254 32767,D 3 254 32767,1,0,0,11,89,91,92,96,81,3,85,2
+traces/random/rand_0210.mem,1,D 1 128 0,D 1 128 0,1,0,0,98,158,160,161,166,63,3,68,2
+traces/random/rand_0211.mem,0,X missing_arg,X err1,1,0,0,17,59,61,-1,-1,-1,-1,-1,2
+traces/random/rand_0212.mem,0,X missing_arg,X err1,1,0,0,13,54,56,-1,-1,-1,-1,-1,2
+traces/random/rand_0212.mem,1,D 2 62 0,D 2 62 0,1,0,0,56,116,118,119,127,63,3,71,2
+traces/random/rand_0213.mem,0,X extra_arg,X err1,1,0,0,13,81,83,-1,-1,-1,-1,-1,2
+traces/random/rand_0213.mem,1,D 2 3 0,D 2 3 0,1,0,0,83,142,144,145,153,62,3,70,2
+traces/random/rand_0213.mem,2,X extra_arg,X err5,1,0,0,154,211,213,-1,-1,-1,-1,-1,2
+traces/random/rand_0213.mem,3,D 3 99 -1,D 3 99 -1,1,0,0,213,287,289,290,294,77,3,81,2
+traces/random/rand_0214.mem,0,D 2 2 0,D 2 2 0,1,0,0,17,76,78,79,87,62,3,70,2
+traces/random/rand_0214.mem,1,D 1 255 0,D 1 255 0,1,0,0,87,147,149,150,155,63,3,68,2
+traces/random/rand_0215.mem,0,X extra_arg,X err1,1,0,0,14,81,83,-1,-1,-1,-1,-1,2
+traces/random/rand_0215.mem,1,X not_integer,X err1,1,0,0,83,155,157,-1,-1,-1,-1,-1,2
+traces/random/rand_0216.mem,0,D 3 99 50,D 3 99 50,1,0,0,30,98,100,101,105,71,3,75,2
+traces/random/rand_0217.mem,0,D 2 2 0,D 2 2 0,1,0,0,14,73,75,76,84,62,3,70,2
+traces/random/rand_0217.mem,1,X aborted,X err2,1,0,0,88,167,169,-1,-1,-1,-1,-1,2
+traces/random/rand_0217.mem,2,D 3 3 -1000,D 3 3 -1000,1,0,0,167,245,247,248,252,81,3,85,2
+traces/random/rand_0218.mem,0,D 3 7 0,D 3 7 0,1,0,0,14,80,82,83,87,69,3,73,2
+traces/random/rand_0218.mem,1,D 2 0 0,D 2 0 0,1,0,0,82,141,143,144,152,62,3,70,2
+traces/random/rand_0219.mem,0,D 3 3 100,D 3 3 100,1,0,0,14,88,90,91,95,77,3,81,2
+traces/random/rand_0219.mem,1,D 2 99 0,D 2 99 0,1,0,0,103,163,165,166,174,63,3,71,2
+traces/random/rand_0219.mem,2,D 1 1 0,D 1 1 0,1,0,0,165,227,229,230,235,65,3,70,2
+traces/random/rand_0219.mem,3,X out_of_range,X err6,1,0,0,229,290,292,-1,-1,-1,-1,-1,2
+traces/random/rand_0220.mem,0,D 3 3 -1,D 3 3 -1,1,0,0,14,81,83,84,88,70,3,74,2
+traces/random/rand_0221.mem,0,D 3 42 1,D 3 42 1,1,0,0,27,100,102,103,107,76,3,80,2
+traces/random/rand_0221.mem,1,X unknown_tool,X err1,1,0,0,102,150,152,-1,-1,-1,-1,-1,2
+traces/random/rand_0221.mem,2,D 3 255 -75,D 3 255 -75,1,0,0,152,228,230,231,235,79,3,83,2
+traces/random/rand_0222.mem,0,D 3 2 -1000,D 3 2 -1000,1,0,0,17,93,95,96,100,79,3,83,2
+traces/random/rand_0223.mem,0,D 2 12 0,D 2 12 0,1,0,0,30,90,92,93,101,63,3,71,2
+traces/random/rand_0223.mem,1,X missing_arg,X err1,1,0,0,92,134,136,-1,-1,-1,-1,-1,2
+traces/random/rand_0223.mem,2,X unknown_tool,X err1,1,0,0,146,195,197,-1,-1,-1,-1,-1,2
+traces/random/rand_0224.mem,0,D 2 128 0,D 2 128 0,1,0,0,11,68,70,71,79,60,3,68,2
+traces/random/rand_0224.mem,1,D 1 195 0,D 1 195 0,1,0,0,70,134,136,137,142,67,3,72,2
+traces/random/rand_0224.mem,2,D 2 58 0,D 2 58 0,1,0,0,146,206,208,209,217,63,3,71,2
+traces/random/rand_0224.mem,3,X extra_arg,X err5,1,0,0,208,265,267,-1,-1,-1,-1,-1,2
+traces/random/rand_0225.mem,0,D 2 3 0,D 2 3 0,1,0,0,17,76,78,79,87,62,3,70,2
+traces/random/rand_0225.mem,1,D 1 254 0,D 1 254 0,1,0,0,78,142,144,145,150,67,3,72,2
+traces/random/rand_0225.mem,2,D 2 128 0,D 2 128 0,1,0,0,153,214,216,217,225,64,3,72,2
+traces/random/rand_0226.mem,0,D 2 1 0,D 2 1 0,1,0,0,17,76,78,79,87,62,3,70,2
+traces/random/rand_0226.mem,1,D 2 1 0,D 2 1 0,1,0,0,78,137,139,140,148,62,3,70,2
+traces/random/rand_0226.mem,2,X missing_arg,X err1,1,0,0,139,180,182,-1,-1,-1,-1,-1,2
+traces/random/rand_0226.mem,3,X out_of_range,X err6,1,0,0,190,250,252,-1,-1,-1,-1,-1,2
+traces/random/rand_0227.mem,0,D 1 12 0,D 1 12 0,1,0,0,14,77,79,80,85,66,3,71,2
+traces/random/rand_0227.mem,1,X extra_arg,X err3,1,0,0,79,152,154,-1,-1,-1,-1,-1,2
+traces/random/rand_0228.mem,0,D 1 128 0,D 1 128 0,1,0,0,14,78,80,81,86,67,3,72,2
+traces/random/rand_0228.mem,1,X missing_arg,X err5,1,0,0,87,147,149,-1,-1,-1,-1,-1,2
+traces/random/rand_0228.mem,2,D 2 114 0,D 2 114 0,1,0,0,149,210,212,213,221,64,3,72,2
+traces/random/rand_0228.mem,3,X bad_json,X err1,1,0,0,225,297,299,-1,-1,-1,-1,-1,2
+traces/random/rand_0229.mem,0,D 1 99 0,D 1 99 0,1,0,0,35,98,100,101,106,66,3,71,2
+traces/random/rand_0229.mem,1,X extra_arg,X err5,1,0,0,100,161,163,-1,-1,-1,-1,-1,2
+traces/random/rand_0229.mem,2,X not_integer,X err1,1,0,0,172,244,246,-1,-1,-1,-1,-1,2
+traces/random/rand_0229.mem,3,D 1 255 0,D 1 255 0,1,0,0,246,310,312,313,318,67,3,72,2
+traces/random/rand_0230.mem,0,D 2 42 0,D 2 42 0,1,0,0,13,69,71,72,80,59,3,67,2
+traces/random/rand_0230.mem,1,D 3 7 -32768,D 3 7 -32768,1,0,0,81,158,160,161,165,80,3,84,2
+traces/random/rand_0230.mem,2,D 1 128 0,D 1 128 0,1,0,0,169,233,235,236,241,67,3,72,2
+traces/random/rand_0230.mem,3,X out_of_range,X err6,1,0,0,235,298,300,-1,-1,-1,-1,-1,2
+traces/random/rand_0231.mem,0,X bad_json,X err1,1,0,0,27,80,82,-1,-1,-1,-1,-1,2
+traces/random/rand_0231.mem,1,X bad_json,X err1,1,0,0,95,154,156,-1,-1,-1,-1,-1,2
+traces/random/rand_0231.mem,2,D 3 42 1,D 3 42 1,1,0,0,163,236,238,239,243,76,3,80,2
+traces/random/rand_0231.mem,3,D 3 128 32767,D 3 128 32767,1,0,0,238,316,318,319,323,81,3,85,2
+traces/random/rand_0232.mem,0,X missing_arg,X err1,1,0,0,17,56,58,-1,-1,-1,-1,-1,2
+traces/random/rand_0232.mem,1,D 1 12 0,D 1 12 0,1,0,0,66,125,127,128,133,62,3,67,2
+traces/random/rand_0232.mem,2,X missing_arg,X err5,1,0,0,127,187,189,-1,-1,-1,-1,-1,2
+traces/random/rand_0233.mem,0,X not_integer,X err1,1,0,0,30,84,86,-1,-1,-1,-1,-1,2
+traces/random/rand_0233.mem,1,D 2 99 0,D 2 99 0,1,0,0,86,146,148,149,157,63,3,71,2
+traces/random/rand_0234.mem,0,X bad_json,X err3,1,0,0,33,102,104,-1,-1,-1,-1,-1,2
+traces/random/rand_0234.mem,1,D 3 12 1000,D 3 12 1000,1,0,0,111,187,189,190,194,79,3,83,2
+traces/random/rand_0235.mem,0,X missing_arg,X err1,1,0,0,33,77,79,-1,-1,-1,-1,-1,2
+traces/random/rand_0235.mem,1,D 1 42 0,D 1 42 0,1,0,0,79,142,144,145,150,66,3,71,2
+traces/random/rand_0236.mem,0,D 3 42 32767,D 3 42 32767,1,0,0,11,88,90,91,95,80,3,84,2
+traces/random/rand_0236.mem,1,X missing_arg,X err5,1,0,0,90,148,150,-1,-1,-1,-1,-1,2
+traces/random/rand_0236.mem,2,D 1 12 0,D 1 12 0,1,0,0,150,213,215,216,221,66,3,71,2
+traces/random/rand_0236.mem,3,D 1 3 0,D 1 3 0,1,0,0,215,277,279,280,285,65,3,70,2
+traces/random/rand_0237.mem,0,X missing_arg,X err5,1,0,0,14,69,71,-1,-1,-1,-1,-1,2
+traces/random/rand_0237.mem,1,D 3 3 -1,D 3 3 -1,1,0,0,78,145,147,148,152,70,3,74,2
+traces/random/rand_0237.mem,2,D 1 12 0,D 1 12 0,1,0,0,147,206,208,209,214,62,3,67,2
+traces/random/rand_0237.mem,3,X unknown_tool,X err1,1,0,0,215,267,269,-1,-1,-1,-1,-1,2
+traces/random/rand_0238.mem,0,D 2 42 0,D 2 42 0,1,0,0,17,73,75,76,84,59,3,67,2
+traces/random/rand_0239.mem,0,X not_integer,X err1,1,0,0,11,71,73,-1,-1,-1,-1,-1,2
+traces/random/rand_0239.mem,1,X extra_arg,X err5,1,0,0,73,135,137,-1,-1,-1,-1,-1,2
+traces/random/rand_0239.mem,2,D 3 128 32767,D 3 128 32767,1,0,0,150,228,230,231,235,81,3,85,2
+traces/random/rand_0239.mem,3,D 1 7 0,D 1 7 0,1,0,0,230,292,294,295,300,65,3,70,2
+traces/random/rand_0240.mem,0,D 1 128 0,D 1 128 0,1,0,0,27,91,93,94,99,67,3,72,2
+traces/random/rand_0240.mem,1,D 2 128 0,D 2 128 0,1,0,0,93,154,156,157,165,64,3,72,2
+traces/random/rand_0240.mem,2,D 2 0 0,D 2 0 0,1,0,0,163,222,224,225,233,62,3,70,2
+traces/random/rand_0241.mem,0,D 1 99 0,D 1 99 0,1,0,0,14,77,79,80,85,66,3,71,2
+traces/random/rand_0241.mem,1,X not_integer,X err1,1,0,0,86,147,149,-1,-1,-1,-1,-1,2
+traces/random/rand_0241.mem,2,D 3 0 -1000,D 3 0 -1000,1,0,0,162,238,240,241,245,79,3,83,2
+traces/random/rand_0242.mem,0,D 1 12 0,D 1 12 0,1,0,0,29,92,94,95,100,66,3,71,2
+traces/random/rand_0242.mem,1,X out_of_range,X err6,1,0,0,102,163,165,-1,-1,-1,-1,-1,2
+traces/random/rand_0242.mem,2,X aborted,X err2,1,0,0,165,235,237,-1,-1,-1,-1,-1,2
+traces/random/rand_0242.mem,3,D 1 2 0,D 1 2 0,1,0,0,235,299,301,302,307,67,3,72,2
+traces/random/rand_0242.mem,4,D 1 42 0,D 1 42 0,1,0,0,308,367,369,370,375,62,3,67,2
+traces/random/rand_0243.mem,0,D 3 2 100,D 3 2 100,1,0,0,14,82,84,85,89,71,3,75,2
+traces/random/rand_0243.mem,1,D 1 3 0,D 1 3 0,1,0,0,84,146,148,149,154,65,3,70,2
+traces/random/rand_0243.mem,2,X out_of_range,X err6,1,0,0,148,212,214,-1,-1,-1,-1,-1,2
+traces/random/rand_0244.mem,0,D 2 2 0,D 2 2 0,1,0,0,14,69,71,72,80,58,3,66,2
+traces/random/rand_0244.mem,1,D 3 99 -32768,D 3 99 -32768,1,0,0,84,162,164,165,169,81,3,85,2
+traces/random/rand_0244.mem,2,X aborted,X err2,1,0,0,173,230,232,-1,-1,-1,-1,-1,2
+traces/random/rand_0245.mem,0,X not_integer,X err1,1,0,0,14,80,82,-1,-1,-1,-1,-1,2
+traces/random/rand_0246.mem,0,X out_of_range,X err6,1,0,0,36,97,99,-1,-1,-1,-1,-1,2
+traces/random/rand_0246.mem,1,D 3 129 1,D 3 129 1,1,0,0,99,167,169,170,174,71,3,75,2
+traces/random/rand_0246.mem,2,D 2 99 0,D 2 99 0,1,0,0,169,229,231,232,240,63,3,71,2
+traces/random/rand_0247.mem,0,D 3 7 32767,D 3 7 32767,1,0,0,13,89,91,92,96,79,3,83,2
+traces/random/rand_0247.mem,1,X aborted,X err2,1,0,0,98,155,157,-1,-1,-1,-1,-1,2
+traces/random/rand_0248.mem,0,D 1 42 0,D 1 42 0,1,0,0,14,73,75,76,81,62,3,67,2
+traces/random/rand_0248.mem,1,D 1 42 0,D 1 42 0,1,0,0,75,138,140,141,146,66,3,71,2
+traces/random/rand_0249.mem,0,X unknown_tool,X err4,1,0,0,13,82,84,-1,-1,-1,-1,-1,2
+traces/random/rand_0249.mem,1,D 2 0 0,D 2 0 0,1,0,0,84,143,145,146,154,62,3,70,2
+traces/random/rand_0250.mem,0,D 1 254 0,D 1 254 0,1,0,0,17,81,83,84,89,67,3,72,2
+traces/random/rand_0250.mem,1,D 2 2 0,D 2 2 0,1,0,0,83,142,144,145,153,62,3,70,2
+traces/random/rand_0250.mem,2,D 2 12 0,D 2 12 0,1,0,0,144,204,206,207,215,63,3,71,2
+traces/random/rand_0251.mem,0,D 1 7 0,D 1 7 0,1,0,0,29,91,93,94,99,65,3,70,2
+traces/random/rand_0252.mem,0,D 2 42 0,D 2 42 0,1,0,0,11,71,73,74,82,63,3,71,2
+traces/random/rand_0252.mem,1,X extra_arg,X err1,1,0,0,83,153,155,-1,-1,-1,-1,-1,2
+traces/random/rand_0253.mem,0,D 3 128 -1000,D 3 128 -1000,1,0,0,27,105,107,108,112,81,3,85,2
+traces/random/rand_0253.mem,1,D 2 0 0,D 2 0 0,1,0,0,120,179,181,182,190,62,3,70,2
+traces/random/rand_0253.mem,2,X unknown_tool,X err1,1,0,0,191,240,242,-1,-1,-1,-1,-1,2
+traces/random/rand_0253.mem,3,D 2 12 0,D 2 12 0,1,0,0,252,312,314,315,323,63,3,71,2
+traces/random/rand_0254.mem,0,D 3 2 1,D 3 2 1,1,0,0,17,89,91,92,96,75,3,79,2
+traces/random/rand_0255.mem,0,D 3 12 -1,D 3 12 -1,1,0,0,14,82,84,85,89,71,3,75,2
+traces/random/rand_0255.mem,1,X aborted,X err2,1,0,0,92,168,170,-1,-1,-1,-1,-1,2
+traces/random/rand_0255.mem,2,D 3 99 -32768,D 3 99 -32768,1,0,0,168,248,250,251,255,83,3,87,2
+traces/random/rand_0255.mem,3,D 2 2 0,D 2 2 0,1,0,0,263,322,324,325,333,62,3,70,2
+traces/random/rand_0256.mem,0,D 2 12 0,D 2 12 0,1,0,0,29,89,91,92,100,63,3,71,2
+traces/random/rand_0256.mem,1,X extra_arg,X err5,1,0,0,91,149,151,-1,-1,-1,-1,-1,2
+traces/random/rand_0257.mem,0,X extra_arg,X err3,1,0,0,17,93,95,-1,-1,-1,-1,-1,2
+traces/random/rand_0257.mem,1,D 3 0 -1,D 3 0 -1,1,0,0,95,162,164,165,169,70,3,74,2
+traces/random/rand_0257.mem,2,D 3 1 1000,D 3 1 1000,1,0,0,164,239,241,242,246,78,3,82,2
+traces/random/rand_0258.mem,0,D 3 3 1,D 3 3 1,1,0,0,11,83,85,86,90,75,3,79,2
+traces/random/rand_0258.mem,1,D 2 1 0,D 2 1 0,1,0,0,98,157,159,160,168,62,3,70,2
+traces/random/rand_0258.mem,2,D 2 42 0,D 2 42 0,1,0,0,159,219,221,222,230,63,3,71,2
+traces/random/rand_0259.mem,0,D 2 0 0,D 2 0 0,1,0,0,14,69,71,72,80,58,3,66,2
+traces/random/rand_0259.mem,1,X extra_arg,X err3,1,0,0,71,144,146,-1,-1,-1,-1,-1,2
+traces/random/rand_0260.mem,0,D 2 169 0,D 2 169 0,1,0,0,17,78,80,81,89,64,3,72,2
+traces/random/rand_0260.mem,1,D 3 128 -32768,D 3 128 -32768,1,0,0,90,163,165,166,170,76,3,80,2
+traces/random/rand_0261.mem,0,D 3 128 -32768,D 3 128 -32768,1,0,0,17,96,98,99,103,82,3,86,2
+traces/random/rand_0261.mem,1,D 1 7 0,D 1 7 0,1,0,0,98,160,162,163,168,65,3,70,2
+traces/random/rand_0262.mem,0,D 2 128 0,D 2 128 0,1,0,0,12,73,75,76,84,64,3,72,2
+traces/random/rand_0262.mem,1,X missing_arg,X err5,1,0,0,85,146,148,-1,-1,-1,-1,-1,2
+traces/random/rand_0262.mem,2,D 2 99 0,D 2 99 0,1,0,0,161,221,223,224,232,63,3,71,2
+traces/random/rand_0262.mem,3,D 2 7 0,D 2 7 0,1,0,0,223,282,284,285,293,62,3,70,2
+traces/random/rand_0263.mem,0,X not_integer,X err1,1,0,0,12,73,75,-1,-1,-1,-1,-1,2
+traces/random/rand_0263.mem,1,X extra_arg,X err3,1,0,0,75,154,156,-1,-1,-1,-1,-1,2
+traces/random/rand_0264.mem,0,X aborted,X err2,1,0,0,17,81,83,-1,-1,-1,-1,-1,2
+traces/random/rand_0265.mem,0,D 2 7 0,D 2 7 0,1,0,0,13,72,74,75,83,62,3,70,2
+traces/random/rand_0265.mem,1,D 3 7 -1000,D 3 7 -1000,1,0,0,84,160,162,163,167,79,3,83,2
+traces/random/rand_0265.mem,2,X aborted,X err2,1,0,0,162,217,219,-1,-1,-1,-1,-1,2
+traces/random/rand_0265.mem,3,D 2 7 0,D 2 7 0,1,0,0,217,274,276,277,285,60,3,68,2
+traces/random/rand_0265.mem,4,D 1 2 0,D 1 2 0,1,0,0,283,341,343,344,349,61,3,66,2
+traces/random/rand_0266.mem,0,D 2 0 0,D 2 0 0,1,0,0,13,72,74,75,83,62,3,70,2
+traces/random/rand_0266.mem,1,D 3 128 1000,D 3 128 1000,1,0,0,74,151,153,154,158,80,3,84,2
+traces/random/rand_0266.mem,2,X aborted,X err2,1,0,0,153,230,232,-1,-1,-1,-1,-1,2
+traces/random/rand_0267.mem,0,X bad_json,X err1,1,0,0,11,62,64,-1,-1,-1,-1,-1,2
+traces/random/rand_0268.mem,0,D 2 36 0,D 2 36 0,1,0,0,14,70,72,73,81,59,3,67,2
+traces/random/rand_0268.mem,1,D 1 0 0,D 1 0 0,1,0,0,79,141,143,144,149,65,3,70,2
+traces/random/rand_0268.mem,2,D 3 42 -1000,D 3 42 -1000,1,0,0,150,227,229,230,234,80,3,84,2
+traces/random/rand_0269.mem,0,D 2 12 0,D 2 12 0,1,0,0,17,77,79,80,88,63,3,71,2
+traces/random/rand_0269.mem,1,D 1 3 0,D 1 3 0,1,0,0,79,137,139,140,145,61,3,66,2
+traces/random/rand_0269.mem,2,D 2 124 0,D 2 124 0,1,0,0,139,200,202,203,211,64,3,72,2
+traces/random/rand_0270.mem,0,X out_of_range,X err6,1,0,0,32,92,94,-1,-1,-1,-1,-1,2
+traces/random/rand_0270.mem,1,X extra_arg,X err3,1,0,0,94,169,171,-1,-1,-1,-1,-1,2
+traces/random/rand_0270.mem,2,X out_of_range,X err6,1,0,0,180,240,242,-1,-1,-1,-1,-1,2
+traces/random/rand_0271.mem,0,D 1 7 0,D 1 7 0,1,0,0,13,71,73,74,79,61,3,66,2
+traces/random/rand_0271.mem,1,D 1 0 0,D 1 0 0,1,0,0,73,135,137,138,143,65,3,70,2
+traces/random/rand_0271.mem,2,D 3 7 100,D 3 7 100,1,0,0,150,224,226,227,231,77,3,81,2
+traces/random/rand_0271.mem,3,X aborted,X err2,1,0,0,226,302,304,-1,-1,-1,-1,-1,2
+traces/random/rand_0272.mem,0,D 1 3 0,D 1 3 0,1,0,0,14,72,74,75,80,61,3,66,2
+traces/random/rand_0273.mem,0,X bad_json,X err1,1,0,0,17,84,86,-1,-1,-1,-1,-1,2
+traces/random/rand_0274.mem,0,X not_integer,X err1,1,0,0,30,102,104,-1,-1,-1,-1,-1,2
+traces/random/rand_0274.mem,1,D 2 91 0,D 2 91 0,1,0,0,112,172,174,175,183,63,3,71,2
+traces/random/rand_0275.mem,0,D 2 0 0,D 2 0 0,1,0,0,12,71,73,74,82,62,3,70,2
+traces/random/rand_0275.mem,1,X unknown_tool,X err1,1,0,0,86,137,139,-1,-1,-1,-1,-1,2
+traces/random/rand_0276.mem,0,D 1 0 0,D 1 0 0,1,0,0,14,72,74,75,80,61,3,66,2
+traces/random/rand_0276.mem,1,D 3 99 -1000,D 3 99 -1000,1,0,0,74,151,153,154,158,80,3,84,2
+traces/random/rand_0276.mem,2,D 2 3 0,D 2 3 0,1,0,0,153,212,214,215,223,62,3,70,2
+traces/random/rand_0277.mem,0,D 2 42 0,D 2 42 0,1,0,0,17,77,79,80,88,63,3,71,2
+traces/random/rand_0277.mem,1,D 3 255 1,D 3 255 1,1,0,0,89,163,165,166,170,77,3,81,2
+traces/random/rand_0278.mem,0,D 1 254 0,D 1 254 0,1,0,0,17,77,79,80,85,63,3,68,2
+traces/random/rand_0278.mem,1,X unknown_tool,X err1,1,0,0,88,136,138,-1,-1,-1,-1,-1,2
+traces/random/rand_0279.mem,0,X not_integer,X err1,1,0,0,17,87,89,-1,-1,-1,-1,-1,2
+traces/random/rand_0279.mem,1,D 1 12 0,D 1 12 0,1,0,0,96,155,157,158,163,62,3,67,2
+traces/random/rand_0279.mem,2,X bad_json,X err1,1,0,0,167,220,222,-1,-1,-1,-1,-1,2
+traces/random/rand_0279.mem,3,X bad_json,X err3,1,0,0,232,292,294,-1,-1,-1,-1,-1,2
+traces/random/rand_0280.mem,0,X aborted,X err2,1,0,0,11,74,76,-1,-1,-1,-1,-1,2
+traces/random/rand_0281.mem,0,D 1 42 0,D 1 42 0,1,0,0,29,92,94,95,100,66,3,71,2
+traces/random/rand_0281.mem,1,D 2 7 0,D 2 7 0,1,0,0,94,149,151,152,160,58,3,66,2
+traces/random/rand_0281.mem,2,D 2 42 0,D 2 42 0,1,0,0,151,211,213,214,222,63,3,71,2
+traces/random/rand_0282.mem,0,D 2 150 0,D 2 150 0,1,0,0,13,70,72,73,81,60,3,68,2
+traces/random/rand_0282.mem,1,X aborted,X err2,1,0,0,82,145,147,-1,-1,-1,-1,-1,2
+traces/random/rand_0282.mem,2,D 3 2 100,D 3 2 100,1,0,0,145,215,217,218,222,73,3,77,2
+traces/random/rand_0282.mem,3,D 3 254 0,D 3 254 0,1,0,0,217,285,287,288,292,71,3,75,2
+traces/random/rand_0283.mem,0,X out_of_range,X err6,1,0,0,29,100,102,-1,-1,-1,-1,-1,2
+traces/random/rand_0284.mem,0,X missing_arg,X err1,1,0,0,11,55,57,-1,-1,-1,-1,-1,2
+traces/random/rand_0284.mem,1,D 2 99 0,D 2 99 0,1,0,0,70,130,132,133,141,63,3,71,2
+traces/random/rand_0284.mem,2,D 2 255 0,D 2 255 0,1,0,0,132,193,195,196,204,64,3,72,2
+traces/random/rand_0285.mem,0,D 2 2 0,D 2 2 0,1,0,0,12,71,73,74,82,62,3,70,2
+traces/random/rand_0285.mem,1,X missing_arg,X err1,1,0,0,83,124,126,-1,-1,-1,-1,-1,2
+traces/random/rand_0285.mem,2,D 1 115 0,D 1 115 0,1,0,0,133,193,195,196,201,63,3,68,2
+traces/random/rand_0285.mem,3,D 3 12 -32768,D 3 12 -32768,1,0,0,202,280,282,283,287,81,3,85,2
+traces/random/rand_0286.mem,0,X bad_json,X err1,1,0,0,17,74,76,-1,-1,-1,-1,-1,2
+traces/random/rand_0286.mem,1,X out_of_range,X err6,1,0,0,76,149,151,-1,-1,-1,-1,-1,2
+traces/random/rand_0286.mem,2,D 3 128 27798,D 3 128 27798,1,0,0,158,236,238,239,243,81,3,85,2
+traces/random/rand_0286.mem,3,D 1 128 0,D 1 128 0,1,0,0,248,312,314,315,320,67,3,72,2
+traces/random/rand_0287.mem,0,D 2 0 0,D 2 0 0,1,0,0,17,76,78,79,87,62,3,70,2
+traces/random/rand_0288.mem,0,D 1 128 0,D 1 128 0,1,0,0,14,74,76,77,82,63,3,68,2
+traces/random/rand_0288.mem,1,D 3 42 32767,D 3 42 32767,1,0,0,76,153,155,156,160,80,3,84,2
+traces/random/rand_0288.mem,2,X bad_json,X err3,1,0,0,155,240,242,-1,-1,-1,-1,-1,2
+traces/random/rand_0288.mem,3,X missing_arg,X err1,1,0,0,242,283,285,-1,-1,-1,-1,-1,2
+traces/random/rand_0289.mem,0,X extra_arg,X err3,1,0,0,30,105,107,-1,-1,-1,-1,-1,2
+traces/random/rand_0290.mem,0,X missing_arg,X err1,1,0,0,13,57,59,-1,-1,-1,-1,-1,2
+traces/random/rand_0290.mem,1,X not_integer,X err1,1,0,0,59,120,122,-1,-1,-1,-1,-1,2
+traces/random/rand_0291.mem,0,X missing_arg,X err5,1,0,0,11,65,67,-1,-1,-1,-1,-1,2
+traces/random/rand_0292.mem,0,D 2 255 0,D 2 255 0,1,0,0,11,72,74,75,83,64,3,72,2
+traces/random/rand_0292.mem,1,X not_integer,X err1,1,0,0,74,144,146,-1,-1,-1,-1,-1,2
+traces/random/rand_0293.mem,0,D 3 12 50,D 3 12 50,1,0,0,35,103,105,106,110,71,3,75,2
+traces/random/rand_0294.mem,0,D 3 99 50,D 3 99 50,1,0,0,32,106,108,109,113,77,3,81,2
+traces/random/rand_0294.mem,1,X unknown_tool,X err1,1,0,0,115,164,166,-1,-1,-1,-1,-1,2
+traces/random/rand_0294.mem,2,D 3 7 100,D 3 7 100,1,0,0,179,253,255,256,260,77,3,81,2
+traces/random/rand_0294.mem,3,X missing_arg,X err1,1,0,0,255,294,296,-1,-1,-1,-1,-1,2
+traces/random/rand_0295.mem,0,D 3 254 0,D 3 254 0,1,0,0,31,105,107,108,112,77,3,81,2
+traces/random/rand_0295.mem,1,D 1 98 0,D 1 98 0,1,0,0,116,179,181,182,187,66,3,71,2
+traces/random/rand_0296.mem,0,X extra_arg,X err3,1,0,0,35,123,125,-1,-1,-1,-1,-1,2
+traces/random/rand_0297.mem,0,D 3 7 -32768,D 3 7 -32768,1,0,0,17,94,96,97,101,80,3,84,2
+traces/random/rand_0297.mem,1,D 2 12 0,D 2 12 0,1,0,0,103,159,161,162,170,59,3,67,2
+traces/random/rand_0297.mem,2,D 1 1 0,D 1 1 0,1,0,0,161,219,221,222,227,61,3,66,2
+traces/random/rand_0298.mem,0,X out_of_range,X err6,1,0,0,17,78,80,-1,-1,-1,-1,-1,2
+traces/random/rand_0298.mem,1,D 3 42 -75,D 3 42 -75,1,0,0,90,159,161,162,166,72,3,76,2
+traces/random/rand_0298.mem,2,D 2 99 0,D 2 99 0,1,0,0,161,221,223,224,232,63,3,71,2
+traces/random/rand_0299.mem,0,D 3 255 1,D 3 255 1,1,0,0,12,86,88,89,93,77,3,81,2
+traces/perf/perf_calls_only.mem,0,D 2 7 0,D 2 7 0,1,0,0,4,59,61,62,70,58,3,66,2
+traces/perf/perf_calls_only.mem,1,D 3 52 -15868,D 3 52 -15868,1,0,0,61,133,135,136,140,75,3,79,2
+traces/perf/perf_calls_only.mem,2,D 3 12 0,D 3 12 0,1,0,0,135,208,210,211,215,76,3,80,2
+traces/perf/perf_calls_only.mem,3,D 2 42 0,D 2 42 0,1,0,0,210,270,272,273,281,63,3,71,2
+traces/perf/perf_calls_only.mem,4,D 3 1 0,D 3 1 0,1,0,0,272,344,346,347,351,75,3,79,2
+traces/perf/perf_calls_only.mem,5,D 1 3 0,D 1 3 0,1,0,0,346,408,410,411,416,65,3,70,2
+traces/perf/perf_calls_only.mem,6,D 3 2 -1,D 3 2 -1,1,0,0,410,477,479,480,484,70,3,74,2
+traces/perf/perf_calls_only.mem,7,D 1 0 0,D 1 0 0,1,0,0,479,541,543,544,549,65,3,70,2
+traces/perf/perf_calls_only.mem,8,D 3 99 0,D 3 99 0,1,0,0,543,616,618,619,623,76,3,80,2
+traces/perf/perf_calls_only.mem,9,D 1 255 0,D 1 255 0,1,0,0,618,682,684,685,690,67,3,72,2
+traces/perf/perf_calls_only.mem,10,D 1 128 0,D 1 128 0,1,0,0,684,748,750,751,756,67,3,72,2
+traces/perf/perf_calls_only.mem,11,D 1 128 0,D 1 128 0,1,0,0,750,814,816,817,822,67,3,72,2
+traces/perf/perf_calls_only.mem,12,D 3 2 -32768,D 3 2 -32768,1,0,0,816,893,895,896,900,80,3,84,2
+traces/perf/perf_calls_only.mem,13,D 2 128 0,D 2 128 0,1,0,0,895,952,954,955,963,60,3,68,2
+traces/perf/perf_calls_only.mem,14,D 1 2 0,D 1 2 0,1,0,0,954,1012,1014,1015,1020,61,3,66,2
+traces/perf/perf_calls_only.mem,15,D 1 254 0,D 1 254 0,1,0,0,1014,1078,1080,1081,1086,67,3,72,2
+traces/perf/perf_calls_only.mem,16,D 2 254 0,D 2 254 0,1,0,0,1080,1137,1139,1140,1148,60,3,68,2
+traces/perf/perf_calls_only.mem,17,D 3 254 0,D 3 254 0,1,0,0,1139,1213,1215,1216,1220,77,3,81,2
+traces/perf/perf_calls_only.mem,18,D 2 128 0,D 2 128 0,1,0,0,1215,1272,1274,1275,1283,60,3,68,2
+traces/perf/perf_calls_only.mem,19,D 3 99 100,D 3 99 100,1,0,0,1274,1349,1351,1352,1356,78,3,82,2
+traces/perf/perf_calls_only.mem,20,D 2 99 0,D 2 99 0,1,0,0,1351,1407,1409,1410,1418,59,3,67,2
+traces/perf/perf_calls_only.mem,21,D 2 1 0,D 2 1 0,1,0,0,1409,1468,1470,1471,1479,62,3,70,2
+traces/perf/perf_calls_only.mem,22,D 1 12 0,D 1 12 0,1,0,0,1470,1533,1535,1536,1541,66,3,71,2
+traces/perf/perf_calls_only.mem,23,D 3 254 50,D 3 254 50,1,0,0,1535,1604,1606,1607,1611,72,3,76,2
+traces/perf/perf_calls_only.mem,24,D 3 42 -26011,D 3 42 -26011,1,0,0,1606,1678,1680,1681,1685,75,3,79,2
+traces/perf/perf_calls_only.mem,25,D 3 255 1,D 3 255 1,1,0,0,1680,1748,1750,1751,1755,71,3,75,2
+traces/perf/perf_calls_only.mem,26,D 2 99 0,D 2 99 0,1,0,0,1750,1810,1812,1813,1821,63,3,71,2
+traces/perf/perf_calls_only.mem,27,D 1 214 0,D 1 214 0,1,0,0,1812,1876,1878,1879,1884,67,3,72,2
+traces/perf/perf_calls_only.mem,28,D 1 128 0,D 1 128 0,1,0,0,1878,1942,1944,1945,1950,67,3,72,2
+traces/perf/perf_calls_only.mem,29,D 1 255 0,D 1 255 0,1,0,0,1944,2008,2010,2011,2016,67,3,72,2
+traces/perf/perf_calls_only.mem,30,D 3 254 1,D 3 254 1,1,0,0,2010,2078,2080,2081,2085,71,3,75,2
+traces/perf/perf_calls_only.mem,31,D 1 7 0,D 1 7 0,1,0,0,2080,2138,2140,2141,2146,61,3,66,2
+traces/perf/perf_calls_only.mem,32,D 3 99 1,D 3 99 1,1,0,0,2140,2213,2215,2216,2220,76,3,80,2
+traces/perf/perf_calls_only.mem,33,D 1 255 0,D 1 255 0,1,0,0,2215,2275,2277,2278,2283,63,3,68,2
+traces/perf/perf_calls_only.mem,34,D 2 2 0,D 2 2 0,1,0,0,2277,2336,2338,2339,2347,62,3,70,2
+traces/perf/perf_calls_only.mem,35,D 2 42 0,D 2 42 0,1,0,0,2338,2398,2400,2401,2409,63,3,71,2
+traces/perf/perf_calls_only.mem,36,D 2 128 0,D 2 128 0,1,0,0,2400,2461,2463,2464,2472,64,3,72,2
+traces/perf/perf_calls_only.mem,37,D 3 3 100,D 3 3 100,1,0,0,2463,2537,2539,2540,2544,77,3,81,2
+traces/perf/perf_calls_only.mem,38,D 1 12 0,D 1 12 0,1,0,0,2539,2602,2604,2605,2610,66,3,71,2
+traces/perf/perf_calls_only.mem,39,D 3 99 32767,D 3 99 32767,1,0,0,2604,2675,2677,2678,2682,74,3,78,2
+traces/perf/perf_calls_only.mem,40,D 1 1 0,D 1 1 0,1,0,0,2677,2739,2741,2742,2747,65,3,70,2
+traces/perf/perf_calls_only.mem,41,D 3 0 1,D 3 0 1,1,0,0,2741,2813,2815,2816,2820,75,3,79,2
+traces/perf/perf_calls_only.mem,42,D 1 12 0,D 1 12 0,1,0,0,2815,2878,2880,2881,2886,66,3,71,2
+traces/perf/perf_calls_only.mem,43,D 2 99 0,D 2 99 0,1,0,0,2880,2940,2942,2943,2951,63,3,71,2
+traces/perf/perf_calls_only.mem,44,D 1 128 0,D 1 128 0,1,0,0,2942,3006,3008,3009,3014,67,3,72,2
+traces/perf/perf_calls_only.mem,45,D 1 254 0,D 1 254 0,1,0,0,3008,3072,3074,3075,3080,67,3,72,2
+traces/perf/perf_calls_only.mem,46,D 2 128 0,D 2 128 0,1,0,0,3074,3131,3133,3134,3142,60,3,68,2
+traces/perf/perf_calls_only.mem,47,D 3 255 1000,D 3 255 1000,1,0,0,3133,3210,3212,3213,3217,80,3,84,2
+traces/perf/perf_calls_only.mem,48,D 1 128 0,D 1 128 0,1,0,0,3212,3276,3278,3279,3284,67,3,72,2
+traces/perf/perf_calls_only.mem,49,D 3 48 100,D 3 48 100,1,0,0,3278,3353,3355,3356,3360,78,3,82,2
+traces/perf/perf_calls_only.mem,50,D 1 1 0,D 1 1 0,1,0,0,3355,3417,3419,3420,3425,65,3,70,2
+traces/perf/perf_calls_only.mem,51,D 3 42 -32768,D 3 42 -32768,1,0,0,3419,3497,3499,3500,3504,81,3,85,2
+traces/perf/perf_calls_only.mem,52,D 3 35 32767,D 3 35 32767,1,0,0,3499,3576,3578,3579,3583,80,3,84,2
+traces/perf/perf_calls_only.mem,53,D 2 2 0,D 2 2 0,1,0,0,3578,3633,3635,3636,3644,58,3,66,2
+traces/perf/perf_calls_only.mem,54,D 3 3 -32768,D 3 3 -32768,1,0,0,3635,3706,3708,3709,3713,74,3,78,2
+traces/perf/perf_calls_only.mem,55,D 3 7 -1,D 3 7 -1,1,0,0,3708,3775,3777,3778,3782,70,3,74,2
+traces/perf/perf_calls_only.mem,56,D 1 1 0,D 1 1 0,1,0,0,3777,3839,3841,3842,3847,65,3,70,2
+traces/perf/perf_calls_only.mem,57,D 1 255 0,D 1 255 0,1,0,0,3841,3905,3907,3908,3913,67,3,72,2
+traces/perf/perf_calls_only.mem,58,D 2 99 0,D 2 99 0,1,0,0,3907,3967,3969,3970,3978,63,3,71,2
+traces/perf/perf_calls_only.mem,59,D 2 255 0,D 2 255 0,1,0,0,3969,4030,4032,4033,4041,64,3,72,2
+traces/perf/perf_calls_only.mem,60,D 1 7 0,D 1 7 0,1,0,0,4032,4090,4092,4093,4098,61,3,66,2
+traces/perf/perf_calls_only.mem,61,D 1 128 0,D 1 128 0,1,0,0,4092,4152,4154,4155,4160,63,3,68,2
+traces/perf/perf_calls_only.mem,62,D 3 3 50,D 3 3 50,1,0,0,4154,4227,4229,4230,4234,76,3,80,2
+traces/perf/perf_calls_only.mem,63,D 1 254 0,D 1 254 0,1,0,0,4229,4293,4295,4296,4301,67,3,72,2
+traces/perf/perf_calls_only.mem,64,D 2 12 0,D 2 12 0,1,0,0,4295,4355,4357,4358,4366,63,3,71,2
+traces/perf/perf_calls_only.mem,65,D 3 255 100,D 3 255 100,1,0,0,4357,4427,4429,4430,4434,73,3,77,2
+traces/perf/perf_calls_only.mem,66,D 1 0 0,D 1 0 0,1,0,0,4429,4491,4493,4494,4499,65,3,70,2
+traces/perf/perf_calls_only.mem,67,D 2 3 0,D 2 3 0,1,0,0,4493,4552,4554,4555,4563,62,3,70,2
+traces/perf/perf_calls_only.mem,68,D 3 254 -75,D 3 254 -75,1,0,0,4554,4630,4632,4633,4637,79,3,83,2
+traces/perf/perf_calls_only.mem,69,D 2 0 0,D 2 0 0,1,0,0,4632,4691,4693,4694,4702,62,3,70,2
+traces/perf/perf_calls_only.mem,70,D 3 42 100,D 3 42 100,1,0,0,4693,4762,4764,4765,4769,72,3,76,2
+traces/perf/perf_calls_only.mem,71,D 3 0 -1,D 3 0 -1,1,0,0,4764,4837,4839,4840,4844,76,3,80,2
+traces/perf/perf_calls_only.mem,72,D 2 254 0,D 2 254 0,1,0,0,4839,4900,4902,4903,4911,64,3,72,2
+traces/perf/perf_calls_only.mem,73,D 2 128 0,D 2 128 0,1,0,0,4902,4959,4961,4962,4970,60,3,68,2
+traces/perf/perf_calls_only.mem,74,D 3 86 1,D 3 86 1,1,0,0,4961,5034,5036,5037,5041,76,3,80,2
+traces/perf/perf_calls_only.mem,75,D 1 0 0,D 1 0 0,1,0,0,5036,5098,5100,5101,5106,65,3,70,2
+traces/perf/perf_calls_only.mem,76,D 3 254 1,D 3 254 1,1,0,0,5100,5174,5176,5177,5181,77,3,81,2
+traces/perf/perf_calls_only.mem,77,D 3 3 -21765,D 3 3 -21765,1,0,0,5176,5253,5255,5256,5260,80,3,84,2
+traces/perf/perf_calls_only.mem,78,D 3 1 50,D 3 1 50,1,0,0,5255,5328,5330,5331,5335,76,3,80,2
+traces/perf/perf_calls_only.mem,79,D 2 12 0,D 2 12 0,1,0,0,5330,5390,5392,5393,5401,63,3,71,2
+traces/perf/perf_calls_only.mem,80,D 1 42 0,D 1 42 0,1,0,0,5392,5455,5457,5458,5463,66,3,71,2
+traces/perf/perf_calls_only.mem,81,D 3 0 -75,D 3 0 -75,1,0,0,5457,5531,5533,5534,5538,77,3,81,2
+traces/perf/perf_calls_only.mem,82,D 3 42 -32768,D 3 42 -32768,1,0,0,5533,5611,5613,5614,5618,81,3,85,2
+traces/perf/perf_calls_only.mem,83,D 2 2 0,D 2 2 0,1,0,0,5613,5672,5674,5675,5683,62,3,70,2
+traces/perf/perf_calls_only.mem,84,D 2 99 0,D 2 99 0,1,0,0,5674,5734,5736,5737,5745,63,3,71,2
+traces/perf/perf_calls_only.mem,85,D 3 1 1,D 3 1 1,1,0,0,5736,5808,5810,5811,5815,75,3,79,2
+traces/perf/perf_calls_only.mem,86,D 3 255 100,D 3 255 100,1,0,0,5810,5886,5888,5889,5893,79,3,83,2
+traces/perf/perf_calls_only.mem,87,D 1 128 0,D 1 128 0,1,0,0,5888,5952,5954,5955,5960,67,3,72,2
+traces/perf/perf_calls_only.mem,88,D 3 129 100,D 3 129 100,1,0,0,5954,6030,6032,6033,6037,79,3,83,2
+traces/perf/perf_calls_only.mem,89,D 1 99 0,D 1 99 0,1,0,0,6032,6095,6097,6098,6103,66,3,71,2
+traces/perf/perf_calls_only.mem,90,D 2 7 0,D 2 7 0,1,0,0,6097,6156,6158,6159,6167,62,3,70,2
+traces/perf/perf_calls_only.mem,91,D 2 1 0,D 2 1 0,1,0,0,6158,6217,6219,6220,6228,62,3,70,2
+traces/perf/perf_calls_only.mem,92,D 3 229 -1000,D 3 229 -1000,1,0,0,6219,6297,6299,6300,6304,81,3,85,2
+traces/perf/perf_calls_only.mem,93,D 1 128 0,D 1 128 0,1,0,0,6299,6363,6365,6366,6371,67,3,72,2
+traces/perf/perf_calls_only.mem,94,D 1 12 0,D 1 12 0,1,0,0,6365,6428,6430,6431,6436,66,3,71,2
+traces/perf/perf_calls_only.mem,95,D 1 42 0,D 1 42 0,1,0,0,6430,6493,6495,6496,6501,66,3,71,2
+traces/perf/perf_calls_only.mem,96,D 2 12 0,D 2 12 0,1,0,0,6495,6555,6557,6558,6566,63,3,71,2
+traces/perf/perf_calls_only.mem,97,D 3 255 0,D 3 255 0,1,0,0,6557,6625,6627,6628,6632,71,3,75,2
+traces/perf/perf_calls_only.mem,98,D 3 42 50,D 3 42 50,1,0,0,6627,6701,6703,6704,6708,77,3,81,2
+traces/perf/perf_calls_only.mem,99,D 3 2 -1000,D 3 2 -1000,1,0,0,6703,6779,6781,6782,6786,79,3,83,2
+traces/perf/perf_calls_only.mem,100,D 3 254 -1,D 3 254 -1,1,0,0,6781,6850,6852,6853,6857,72,3,76,2
+traces/perf/perf_calls_only.mem,101,D 3 3 -1,D 3 3 -1,1,0,0,6852,6925,6927,6928,6932,76,3,80,2
+traces/perf/perf_calls_only.mem,102,D 1 0 0,D 1 0 0,1,0,0,6927,6985,6987,6988,6993,61,3,66,2
+traces/perf/perf_calls_only.mem,103,D 1 179 0,D 1 179 0,1,0,0,6987,7051,7053,7054,7059,67,3,72,2
+traces/perf/perf_calls_only.mem,104,D 1 3 0,D 1 3 0,1,0,0,7053,7111,7113,7114,7119,61,3,66,2
+traces/perf/perf_calls_only.mem,105,D 3 183 1,D 3 183 1,1,0,0,7113,7187,7189,7190,7194,77,3,81,2
+traces/perf/perf_calls_only.mem,106,D 1 255 0,D 1 255 0,1,0,0,7189,7253,7255,7256,7261,67,3,72,2
+traces/perf/perf_calls_only.mem,107,D 3 255 -1000,D 3 255 -1000,1,0,0,7255,7333,7335,7336,7340,81,3,85,2
+traces/perf/perf_calls_only.mem,108,D 1 0 0,D 1 0 0,1,0,0,7335,7393,7395,7396,7401,61,3,66,2
+traces/perf/perf_calls_only.mem,109,D 1 0 0,D 1 0 0,1,0,0,7395,7453,7455,7456,7461,61,3,66,2
+traces/perf/perf_calls_only.mem,110,D 2 99 0,D 2 99 0,1,0,0,7455,7515,7517,7518,7526,63,3,71,2
+traces/perf/perf_calls_only.mem,111,D 1 7 0,D 1 7 0,1,0,0,7517,7579,7581,7582,7587,65,3,70,2
+traces/perf/perf_calls_only.mem,112,D 1 254 0,D 1 254 0,1,0,0,7581,7641,7643,7644,7649,63,3,68,2
+traces/perf/perf_calls_only.mem,113,D 2 110 0,D 2 110 0,1,0,0,7643,7704,7706,7707,7715,64,3,72,2
+traces/perf/perf_calls_only.mem,114,D 3 12 32767,D 3 12 32767,1,0,0,7706,7783,7785,7786,7790,80,3,84,2
+traces/perf/perf_calls_only.mem,115,D 3 0 1,D 3 0 1,1,0,0,7785,7857,7859,7860,7864,75,3,79,2
+traces/perf/perf_calls_only.mem,116,D 2 42 0,D 2 42 0,1,0,0,7859,7915,7917,7918,7926,59,3,67,2
+traces/perf/perf_calls_only.mem,117,D 1 1 0,D 1 1 0,1,0,0,7917,7979,7981,7982,7987,65,3,70,2
+traces/perf/perf_calls_only.mem,118,D 3 2 1000,D 3 2 1000,1,0,0,7981,8056,8058,8059,8063,78,3,82,2
+traces/perf/perf_calls_only.mem,119,D 1 7 0,D 1 7 0,1,0,0,8058,8116,8118,8119,8124,61,3,66,2
+traces/perf/perf_calls_only.mem,120,D 2 99 0,D 2 99 0,1,0,0,8118,8178,8180,8181,8189,63,3,71,2
+traces/perf/perf_calls_only.mem,121,D 3 0 -32768,D 3 0 -32768,1,0,0,8180,8257,8259,8260,8264,80,3,84,2
+traces/perf/perf_calls_only.mem,122,D 3 255 -32768,D 3 255 -32768,1,0,0,8259,8332,8334,8335,8339,76,3,80,2
+traces/perf/perf_calls_only.mem,123,D 1 128 0,D 1 128 0,1,0,0,8334,8394,8396,8397,8402,63,3,68,2
+traces/perf/perf_calls_only.mem,124,D 3 7 0,D 3 7 0,1,0,0,8396,8462,8464,8465,8469,69,3,73,2
+traces/perf/perf_calls_only.mem,125,D 2 109 0,D 2 109 0,1,0,0,8464,8525,8527,8528,8536,64,3,72,2
+traces/perf/perf_calls_only.mem,126,D 1 128 0,D 1 128 0,1,0,0,8527,8591,8593,8594,8599,67,3,72,2
+traces/perf/perf_calls_only.mem,127,D 3 1 1,D 3 1 1,1,0,0,8593,8665,8667,8668,8672,75,3,79,2
+traces/perf/perf_calls_only.mem,128,D 3 2 -1000,D 3 2 -1000,1,0,0,8667,8743,8745,8746,8750,79,3,83,2
+traces/perf/perf_calls_only.mem,129,D 3 1 100,D 3 1 100,1,0,0,8745,8813,8815,8816,8820,71,3,75,2
+traces/perf/perf_calls_only.mem,130,D 1 249 0,D 1 249 0,1,0,0,8815,8879,8881,8882,8887,67,3,72,2
+traces/perf/perf_calls_only.mem,131,D 3 99 -10193,D 3 99 -10193,1,0,0,8881,8959,8961,8962,8966,81,3,85,2
+traces/perf/perf_calls_only.mem,132,D 1 53 0,D 1 53 0,1,0,0,8961,9024,9026,9027,9032,66,3,71,2
+traces/perf/perf_calls_only.mem,133,D 1 151 0,D 1 151 0,1,0,0,9026,9090,9092,9093,9098,67,3,72,2
+traces/perf/perf_calls_only.mem,134,D 3 2 1,D 3 2 1,1,0,0,9092,9164,9166,9167,9171,75,3,79,2
+traces/perf/perf_calls_only.mem,135,D 3 99 1,D 3 99 1,1,0,0,9166,9239,9241,9242,9246,76,3,80,2
+traces/perf/perf_calls_only.mem,136,D 3 7 -1000,D 3 7 -1000,1,0,0,9241,9317,9319,9320,9324,79,3,83,2
+traces/perf/perf_calls_only.mem,137,D 2 255 0,D 2 255 0,1,0,0,9319,9380,9382,9383,9391,64,3,72,2
+traces/perf/perf_calls_only.mem,138,D 1 99 0,D 1 99 0,1,0,0,9382,9445,9447,9448,9453,66,3,71,2
+traces/perf/perf_calls_only.mem,139,D 1 43 0,D 1 43 0,1,0,0,9447,9510,9512,9513,9518,66,3,71,2
+traces/perf/perf_calls_only.mem,140,D 3 0 32767,D 3 0 32767,1,0,0,9512,9588,9590,9591,9595,79,3,83,2
+traces/perf/perf_calls_only.mem,141,D 3 99 1000,D 3 99 1000,1,0,0,9590,9666,9668,9669,9673,79,3,83,2
+traces/perf/perf_calls_only.mem,142,D 1 12 0,D 1 12 0,1,0,0,9668,9731,9733,9734,9739,66,3,71,2
+traces/perf/perf_calls_only.mem,143,D 2 255 0,D 2 255 0,1,0,0,9733,9794,9796,9797,9805,64,3,72,2
+traces/perf/perf_calls_only.mem,144,D 3 2 32767,D 3 2 32767,1,0,0,9796,9866,9868,9869,9873,73,3,77,2
+traces/perf/perf_calls_only.mem,145,D 2 99 0,D 2 99 0,1,0,0,9868,9928,9930,9931,9939,63,3,71,2
+traces/perf/perf_calls_only.mem,146,D 2 2 0,D 2 2 0,1,0,0,9930,9989,9991,9992,10000,62,3,70,2
+traces/perf/perf_calls_only.mem,147,D 3 0 0,D 3 0 0,1,0,0,9991,10063,10065,10066,10070,75,3,79,2
+traces/perf/perf_calls_only.mem,148,D 2 252 0,D 2 252 0,1,0,0,10065,10126,10128,10129,10137,64,3,72,2
+traces/perf/perf_calls_only.mem,149,D 2 7 0,D 2 7 0,1,0,0,10128,10187,10189,10190,10198,62,3,70,2
+traces/perf/perf_calls_only.mem,150,D 1 254 0,D 1 254 0,1,0,0,10189,10253,10255,10256,10261,67,3,72,2
+traces/perf/perf_calls_only.mem,151,D 1 7 0,D 1 7 0,1,0,0,10255,10317,10319,10320,10325,65,3,70,2
+traces/perf/perf_calls_only.mem,152,D 1 128 0,D 1 128 0,1,0,0,10319,10379,10381,10382,10387,63,3,68,2
+traces/perf/perf_calls_only.mem,153,D 3 232 32767,D 3 232 32767,1,0,0,10381,10459,10461,10462,10466,81,3,85,2
+traces/perf/perf_calls_only.mem,154,D 2 254 0,D 2 254 0,1,0,0,10461,10518,10520,10521,10529,60,3,68,2
+traces/perf/perf_calls_only.mem,155,D 1 168 0,D 1 168 0,1,0,0,10520,10580,10582,10583,10588,63,3,68,2
+traces/perf/perf_calls_only.mem,156,D 2 2 0,D 2 2 0,1,0,0,10582,10641,10643,10644,10652,62,3,70,2
+traces/perf/perf_calls_only.mem,157,D 1 21 0,D 1 21 0,1,0,0,10643,10702,10704,10705,10710,62,3,67,2
+traces/perf/perf_calls_only.mem,158,D 2 12 0,D 2 12 0,1,0,0,10704,10764,10766,10767,10775,63,3,71,2
+traces/perf/perf_calls_only.mem,159,D 3 99 -75,D 3 99 -75,1,0,0,10766,10841,10843,10844,10848,78,3,82,2
+traces/perf/perf_calls_only.mem,160,D 3 3 1,D 3 3 1,1,0,0,10843,10915,10917,10918,10922,75,3,79,2
+traces/perf/perf_calls_only.mem,161,D 1 2 0,D 1 2 0,1,0,0,10917,10979,10981,10982,10987,65,3,70,2
+traces/perf/perf_calls_only.mem,162,D 1 0 0,D 1 0 0,1,0,0,10981,11039,11041,11042,11047,61,3,66,2
+traces/perf/perf_calls_only.mem,163,D 3 254 -1000,D 3 254 -1000,1,0,0,11041,11113,11115,11116,11120,75,3,79,2
+traces/perf/perf_calls_only.mem,164,D 2 7 0,D 2 7 0,1,0,0,11115,11174,11176,11177,11185,62,3,70,2
+traces/perf/perf_calls_only.mem,165,D 2 1 0,D 2 1 0,1,0,0,11176,11235,11237,11238,11246,62,3,70,2
+traces/perf/perf_calls_only.mem,166,D 3 42 50,D 3 42 50,1,0,0,11237,11311,11313,11314,11318,77,3,81,2
+traces/perf/perf_calls_only.mem,167,D 3 3 100,D 3 3 100,1,0,0,11313,11387,11389,11390,11394,77,3,81,2
+traces/perf/perf_calls_only.mem,168,D 2 2 0,D 2 2 0,1,0,0,11389,11444,11446,11447,11455,58,3,66,2
+traces/perf/perf_calls_only.mem,169,D 1 53 0,D 1 53 0,1,0,0,11446,11505,11507,11508,11513,62,3,67,2
+traces/perf/perf_calls_only.mem,170,D 1 3 0,D 1 3 0,1,0,0,11507,11565,11567,11568,11573,61,3,66,2
+traces/perf/perf_calls_only.mem,171,D 1 12 0,D 1 12 0,1,0,0,11567,11630,11632,11633,11638,66,3,71,2
+traces/perf/perf_calls_only.mem,172,D 3 3 -32768,D 3 3 -32768,1,0,0,11632,11709,11711,11712,11716,80,3,84,2
+traces/perf/perf_calls_only.mem,173,D 2 12 0,D 2 12 0,1,0,0,11711,11771,11773,11774,11782,63,3,71,2
+traces/perf/perf_calls_only.mem,174,D 2 128 0,D 2 128 0,1,0,0,11773,11834,11836,11837,11845,64,3,72,2
+traces/perf/perf_calls_only.mem,175,D 1 0 0,D 1 0 0,1,0,0,11836,11898,11900,11901,11906,65,3,70,2
+traces/perf/perf_calls_only.mem,176,D 3 7 1,D 3 7 1,1,0,0,11900,11966,11968,11969,11973,69,3,73,2
+traces/perf/perf_calls_only.mem,177,D 3 254 1,D 3 254 1,1,0,0,11968,12042,12044,12045,12049,77,3,81,2
+traces/perf/perf_calls_only.mem,178,D 3 3 100,D 3 3 100,1,0,0,12044,12118,12120,12121,12125,77,3,81,2
+traces/perf/perf_calls_only.mem,179,D 2 255 0,D 2 255 0,1,0,0,12120,12181,12183,12184,12192,64,3,72,2
+traces/perf/perf_calls_only.mem,180,D 1 42 0,D 1 42 0,1,0,0,12183,12246,12248,12249,12254,66,3,71,2
+traces/perf/perf_calls_only.mem,181,D 2 99 0,D 2 99 0,1,0,0,12248,12308,12310,12311,12319,63,3,71,2
+traces/perf/perf_calls_only.mem,182,D 3 99 13338,D 3 99 13338,1,0,0,12310,12381,12383,12384,12388,74,3,78,2
+traces/perf/perf_calls_only.mem,183,D 2 99 0,D 2 99 0,1,0,0,12383,12443,12445,12446,12454,63,3,71,2
+traces/perf/perf_calls_only.mem,184,D 3 99 0,D 3 99 0,1,0,0,12445,12518,12520,12521,12525,76,3,80,2
+traces/perf/perf_calls_only.mem,185,D 3 255 -1000,D 3 255 -1000,1,0,0,12520,12598,12600,12601,12605,81,3,85,2
+traces/perf/perf_calls_only.mem,186,D 2 0 0,D 2 0 0,1,0,0,12600,12659,12661,12662,12670,62,3,70,2
+traces/perf/perf_calls_only.mem,187,D 3 0 5624,D 3 0 5624,1,0,0,12661,12730,12732,12733,12737,72,3,76,2
+traces/perf/perf_calls_only.mem,188,D 3 1 0,D 3 1 0,1,0,0,12732,12798,12800,12801,12805,69,3,73,2
+traces/perf/perf_calls_only.mem,189,D 1 100 0,D 1 100 0,1,0,0,12800,12864,12866,12867,12872,67,3,72,2
+traces/perf/perf_calls_only.mem,190,D 1 12 0,D 1 12 0,1,0,0,12866,12929,12931,12932,12937,66,3,71,2
+traces/perf/perf_calls_only.mem,191,D 3 131 -32768,D 3 131 -32768,1,0,0,12931,13010,13012,13013,13017,82,3,86,2
+traces/perf/perf_calls_only.mem,192,D 3 3 -32768,D 3 3 -32768,1,0,0,13012,13089,13091,13092,13096,80,3,84,2
+traces/perf/perf_calls_only.mem,193,D 2 0 0,D 2 0 0,1,0,0,13091,13150,13152,13153,13161,62,3,70,2
+traces/perf/perf_calls_only.mem,194,D 2 1 0,D 2 1 0,1,0,0,13152,13211,13213,13214,13222,62,3,70,2
+traces/perf/perf_calls_only.mem,195,D 2 0 0,D 2 0 0,1,0,0,13213,13272,13274,13275,13283,62,3,70,2
+traces/perf/perf_calls_only.mem,196,D 2 255 0,D 2 255 0,1,0,0,13274,13331,13333,13334,13342,60,3,68,2
+traces/perf/perf_calls_only.mem,197,D 2 3 0,D 2 3 0,1,0,0,13333,13388,13390,13391,13399,58,3,66,2
+traces/perf/perf_calls_only.mem,198,D 3 254 -75,D 3 254 -75,1,0,0,13390,13460,13462,13463,13467,73,3,77,2
+traces/perf/perf_calls_only.mem,199,D 1 254 0,D 1 254 0,1,0,0,13462,13526,13528,13529,13534,67,3,72,2
+traces/perf/perf_mixed.mem,0,D 3 0 32767,D 3 0 32767,1,0,0,37,107,109,110,114,73,3,77,2
+traces/perf/perf_mixed.mem,1,D 1 7 0,D 1 7 0,1,0,0,189,251,253,254,259,65,3,70,2
+traces/perf/perf_mixed.mem,2,D 2 3 0,D 2 3 0,1,0,0,354,409,411,412,420,58,3,66,2
+traces/perf/perf_mixed.mem,3,D 2 99 0,D 2 99 0,1,0,0,473,533,535,536,544,63,3,71,2
+traces/perf/perf_mixed.mem,4,D 1 0 0,D 1 0 0,1,0,0,561,623,625,626,631,65,3,70,2
+traces/perf/perf_mixed.mem,5,D 3 3 -1000,D 3 3 -1000,1,0,0,702,778,780,781,785,79,3,83,2
+traces/perf/perf_mixed.mem,6,D 2 0 0,D 2 0 0,1,0,0,801,860,862,863,871,62,3,70,2
+traces/perf/perf_mixed.mem,7,D 1 254 0,D 1 254 0,1,0,0,897,961,963,964,969,67,3,72,2
+traces/perf/perf_mixed.mem,8,D 2 1 0,D 2 1 0,1,0,0,1022,1077,1079,1080,1088,58,3,66,2
+traces/perf/perf_mixed.mem,9,D 3 2 32767,D 3 2 32767,1,0,0,1104,1180,1182,1183,1187,79,3,83,2
+traces/perf/perf_mixed.mem,10,D 1 255 0,D 1 255 0,1,0,0,1208,1272,1274,1275,1280,67,3,72,2
+traces/perf/perf_mixed.mem,11,D 1 7 0,D 1 7 0,1,0,0,1304,1366,1368,1369,1374,65,3,70,2
+traces/perf/perf_mixed.mem,12,D 3 0 19586,D 3 0 19586,1,0,0,1426,1502,1504,1505,1509,79,3,83,2
+traces/perf/perf_mixed.mem,13,D 3 99 1000,D 3 99 1000,1,0,0,1545,1621,1623,1624,1628,79,3,83,2
+traces/perf/perf_mixed.mem,14,D 2 42 0,D 2 42 0,1,0,0,1657,1717,1719,1720,1728,63,3,71,2
+traces/perf/perf_mixed.mem,15,D 2 99 0,D 2 99 0,1,0,0,1739,1799,1801,1802,1810,63,3,71,2
+traces/perf/perf_mixed.mem,16,D 2 128 0,D 2 128 0,1,0,0,1831,1892,1894,1895,1903,64,3,72,2
+traces/perf/perf_mixed.mem,17,D 2 128 0,D 2 128 0,1,0,0,1931,1988,1990,1991,1999,60,3,68,2
+traces/perf/perf_mixed.mem,18,D 2 2 0,D 2 2 0,1,0,0,2033,2088,2090,2091,2099,58,3,66,2
+traces/perf/perf_mixed.mem,19,D 3 42 -1000,D 3 42 -1000,1,0,0,2158,2235,2237,2238,2242,80,3,84,2
+traces/perf/perf_mixed.mem,20,D 2 3 0,D 2 3 0,1,0,0,2336,2391,2393,2394,2402,58,3,66,2
+traces/perf/perf_mixed.mem,21,D 1 99 0,D 1 99 0,1,0,0,2413,2476,2478,2479,2484,66,3,71,2
+traces/perf/perf_mixed.mem,22,D 1 254 0,D 1 254 0,1,0,0,2564,2628,2630,2631,2636,67,3,72,2
+traces/perf/perf_mixed.mem,23,D 2 42 0,D 2 42 0,1,0,0,2723,2783,2785,2786,2794,63,3,71,2
+traces/perf/perf_mixed.mem,24,D 3 255 50,D 3 255 50,1,0,0,2858,2933,2935,2936,2940,78,3,82,2
+traces/perf/perf_mixed.mem,25,D 3 1 -1,D 3 1 -1,1,0,0,2952,3019,3021,3022,3026,70,3,74,2
+traces/perf/perf_mixed.mem,26,D 1 128 0,D 1 128 0,1,0,0,3058,3118,3120,3121,3126,63,3,68,2
+traces/perf/perf_mixed.mem,27,D 1 128 0,D 1 128 0,1,0,0,3168,3232,3234,3235,3240,67,3,72,2
+traces/perf/perf_mixed.mem,28,D 3 94 -5108,D 3 94 -5108,1,0,0,3295,3366,3368,3369,3373,74,3,78,2
+traces/perf/perf_mixed.mem,29,D 2 234 0,D 2 234 0,1,0,0,3413,3474,3476,3477,3485,64,3,72,2
+traces/perf/perf_mixed.mem,30,D 3 254 100,D 3 254 100,1,0,0,3545,3621,3623,3624,3628,79,3,83,2
+traces/perf/perf_mixed.mem,31,D 3 12 1,D 3 12 1,1,0,0,3656,3729,3731,3732,3736,76,3,80,2
+traces/perf/perf_mixed.mem,32,D 3 99 -31679,D 3 99 -31679,1,0,0,3773,3851,3853,3854,3858,81,3,85,2
+traces/perf/perf_mixed.mem,33,D 3 2 7160,D 3 2 7160,1,0,0,3867,3942,3944,3945,3949,78,3,82,2
+traces/perf/perf_mixed.mem,34,D 2 0 0,D 2 0 0,1,0,0,4024,4083,4085,4086,4094,62,3,70,2
+traces/perf/perf_mixed.mem,35,D 3 12 1000,D 3 12 1000,1,0,0,4115,4191,4193,4194,4198,79,3,83,2
+traces/perf/perf_mixed.mem,36,D 1 254 0,D 1 254 0,1,0,0,4250,4314,4316,4317,4322,67,3,72,2
+traces/perf/perf_mixed.mem,37,D 2 12 0,D 2 12 0,1,0,0,4330,4390,4392,4393,4401,63,3,71,2
+traces/perf/perf_mixed.mem,38,D 2 177 0,D 2 177 0,1,0,0,4418,4475,4477,4478,4486,60,3,68,2
+traces/perf/perf_mixed.mem,39,D 1 3 0,D 1 3 0,1,0,0,4514,4576,4578,4579,4584,65,3,70,2
+traces/malformed_invalid_json.mem,0,X bad_json,X err3,1,30,0,5,69,71,-1,-1,-1,-1,-1,2
+traces/malformed_missing_close.mem,0,X aborted,X err2,1,30,0,4,69,71,-1,-1,-1,-1,-1,2
+traces/malformed_unknown_tool.mem,0,X unknown_tool,X err1,1,30,0,5,54,56,-1,-1,-1,-1,-1,2
+traces/motor_alt.mem,0,D 3 1 90,D 3 1 90,1,30,0,4,82,84,85,89,81,3,85,2
+traces/multiple_calls.mem,0,D 1 0 0,D 1 0 0,1,30,0,4,66,68,69,74,65,3,70,2
+traces/multiple_calls.mem,1,D 2 0 0,D 2 0 0,1,30,0,68,129,131,132,140,64,3,72,2
+traces/single_camera.mem,0,D 2 0 0,D 2 0 0,1,30,0,5,66,68,69,77,64,3,72,2
+traces/single_motor.mem,0,D 3 0 50,D 3 0 50,1,30,0,5,79,81,82,86,77,3,81,2
+traces/single_temperature.mem,0,D 1 0 0,D 1 0 0,1,30,0,4,66,68,69,74,65,3,70,2
+traces/synth_compact.mem,0,D 1 12 0,D 1 12 0,1,30,0,4,66,68,69,74,65,3,70,2
+traces/synth_compact.mem,1,D 3 4 -8,D 3 4 -8,1,30,0,68,136,138,139,143,71,3,75,2
+traces/synth_motor_negative.mem,0,D 3 2 -75,D 3 2 -75,1,30,0,5,84,86,87,91,82,3,86,2
+traces/synth_motor_reordered.mem,0,D 3 9 100,D 3 9 100,1,30,0,4,84,86,87,91,83,3,87,2
+traces/synth_think_abort.mem,0,X aborted,X err2,1,30,0,17,45,47,-1,-1,-1,-1,-1,2
+traces/synth_think_abort.mem,1,D 2 0 0,D 2 0 0,1,30,0,45,107,109,110,118,65,3,73,2
+traces/synth_think_abort.mem,2,X bad_json,X err1,1,30,0,110,173,175,-1,-1,-1,-1,-1,2
+traces/synth_think_abort.mem,3,D 2 0 0,D 2 0 0,1,30,0,177,241,243,244,252,67,3,75,2
+traces/temperature_alt.mem,0,D 1 3 0,D 1 3 0,1,30,0,4,67,69,70,75,66,3,71,2
+traces/random/rand_0000.mem,0,D 1 99 0,D 1 99 0,1,30,0,19,91,93,94,99,75,3,80,2
+traces/random/rand_0001.mem,0,X missing_arg,X err5,1,30,0,19,81,83,-1,-1,-1,-1,-1,2
+traces/random/rand_0001.mem,1,D 1 255 0,D 1 255 0,1,30,0,102,169,171,172,177,70,3,75,2
+traces/random/rand_0001.mem,2,X unknown_tool,X err4,1,30,0,171,239,241,-1,-1,-1,-1,-1,2
+traces/random/rand_0001.mem,3,D 1 99 0,D 1 99 0,1,30,0,242,306,308,309,314,67,3,72,2
+traces/random/rand_0002.mem,0,D 3 1 32767,D 3 1 32767,1,30,0,13,96,98,99,103,86,3,90,2
+traces/random/rand_0003.mem,0,X out_of_range,X err6,1,30,0,13,69,71,-1,-1,-1,-1,-1,2
+traces/random/rand_0003.mem,1,D 2 1 0,D 2 1 0,1,30,0,71,132,134,135,143,64,3,72,2
+traces/random/rand_0003.mem,2,D 3 12 0,D 3 12 0,1,30,0,138,213,215,216,220,78,3,82,2
+traces/random/rand_0003.mem,3,X aborted,X err2,1,30,0,216,291,293,-1,-1,-1,-1,-1,2
+traces/random/rand_0003.mem,4,D 3 42 -32768,D 3 42 -32768,1,30,0,291,368,370,371,375,80,3,84,2
+traces/random/rand_0004.mem,0,X out_of_range,X err6,1,30,0,14,97,99,-1,-1,-1,-1,-1,2
+traces/random/rand_0004.mem,1,X missing_arg,X err1,1,30,0,99,145,147,-1,-1,-1,-1,-1,2
+traces/random/rand_0005.mem,0,D 3 0 1,D 3 0 1,1,30,0,20,93,95,96,100,76,3,80,2
+traces/random/rand_0005.mem,1,D 1 1 0,D 1 1 0,1,30,0,95,154,156,157,162,62,3,67,2
+traces/random/rand_0006.mem,0,D 3 99 -1000,D 3 99 -1000,1,30,0,49,132,134,135,139,86,3,90,2
+traces/random/rand_0006.mem,1,D 2 7 0,D 2 7 0,1,30,0,143,200,202,203,211,60,3,68,2
+traces/random/rand_0007.mem,0,D 1 42 0,D 1 42 0,1,30,0,14,82,84,85,90,71,3,76,2
+traces/random/rand_0007.mem,1,D 2 128 0,D 2 128 0,1,30,0,84,149,151,152,160,68,3,76,2
+traces/random/rand_0007.mem,2,X out_of_range,X err6,1,30,0,151,216,218,-1,-1,-1,-1,-1,2
+traces/random/rand_0007.mem,3,X missing_arg,X err1,1,30,0,218,265,267,-1,-1,-1,-1,-1,2
+traces/random/rand_0008.mem,0,D 2 2 0,D 2 2 0,1,30,0,26,87,89,90,98,64,3,72,2
+traces/random/rand_0008.mem,1,D 3 254 -1,D 3 254 -1,1,30,0,89,159,161,162,166,73,3,77,2
+traces/random/rand_0008.mem,2,X aborted,X err2,1,30,0,161,243,245,-1,-1,-1,-1,-1,2
+traces/random/rand_0008.mem,3,D 3 99 -19081,D 3 99 -19081,1,30,0,243,328,330,331,335,88,3,92,2
+traces/random/rand_0009.mem,0,X bad_json,X err1,1,30,0,43,104,106,-1,-1,-1,-1,-1,2
+traces/random/rand_0009.mem,1,X not_integer,X err1,1,30,0,106,173,175,-1,-1,-1,-1,-1,2
+traces/random/rand_0009.mem,2,D 3 7 -32768,D 3 7 -32768,1,30,0,191,269,271,272,276,81,3,85,2
+traces/random/rand_0010.mem,0,D 3 12 1000,D 3 12 1000,1,30,0,52,125,127,128,132,76,3,80,2
+traces/random/rand_0010.mem,1,D 2 254 0,D 2 254 0,1,30,0,128,192,194,195,203,67,3,75,2
+traces/random/rand_0010.mem,2,D 3 254 -75,D 3 254 -75,1,30,0,194,281,283,284,288,90,3,94,2
+traces/random/rand_0010.mem,3,D 2 1 0,D 2 1 0,1,30,0,287,343,345,346,354,59,3,67,2
+traces/random/rand_0011.mem,0,D 2 0 0,D 2 0 0,1,30,0,21,82,84,85,93,64,3,72,2
+traces/random/rand_0012.mem,0,D 1 42 0,D 1 42 0,1,30,0,43,102,104,105,110,62,3,67,2
+traces/random/rand_0012.mem,1,X not_integer,X err1,1,30,0,119,177,179,-1,-1,-1,-1,-1,2
+traces/random/rand_0013.mem,0,X extra_arg,X err3,1,30,0,16,84,86,-1,-1,-1,-1,-1,2
+traces/random/rand_0013.mem,1,X extra_arg,X err1,1,30,0,86,154,156,-1,-1,-1,-1,-1,2
+traces/random/rand_0013.mem,2,D 2 128 0,D 2 128 0,1,30,0,158,223,225,226,234,68,3,76,2
+traces/random/rand_0014.mem,0,X extra_arg,X err3,1,30,0,16,96,98,-1,-1,-1,-1,-1,2
+traces/random/rand_0015.mem,0,D 1 3 0,D 1 3 0,1,30,0,15,80,82,83,88,68,3,73,2
+traces/random/rand_0016.mem,0,D 2 2 0,D 2 2 0,1,30,0,47,110,112,113,121,66,3,74,2
+traces/random/rand_0016.mem,1,D 1 2 0,D 1 2 0,1,30,0,113,171,173,174,179,61,3,66,2
+traces/random/rand_0016.mem,2,D 2 54 0,D 2 54 0,1,30,0,174,238,240,241,249,67,3,75,2
+traces/random/rand_0017.mem,0,X not_integer,X err1,1,30,0,47,128,130,-1,-1,-1,-1,-1,2
+traces/random/rand_0017.mem,1,D 1 42 0,D 1 42 0,1,30,0,130,195,197,198,203,68,3,73,2
+traces/random/rand_0018.mem,0,D 2 255 0,D 2 255 0,1,30,0,55,112,114,115,123,60,3,68,2
+traces/random/rand_0018.mem,1,D 1 254 0,D 1 254 0,1,30,0,114,180,182,183,188,69,3,74,2
+traces/random/rand_0019.mem,0,D 3 3 0,D 3 3 0,1,30,0,16,90,92,93,97,77,3,81,2
+traces/random/rand_0019.mem,1,X extra_arg,X err3,1,30,0,94,196,198,-1,-1,-1,-1,-1,2
+traces/random/rand_0019.mem,2,D 3 0 32767,D 3 0 32767,1,30,0,198,278,280,281,285,83,3,87,2
+traces/random/rand_0019.mem,3,D 2 152 0,D 2 152 0,1,30,0,280,341,343,344,352,64,3,72,2
+traces/random/rand_0020.mem,0,X aborted,X err2,1,30,0,16,79,81,-1,-1,-1,-1,-1,2
+traces/random/rand_0020.mem,1,D 1 7 0,D 1 7 0,1,30,0,79,150,152,153,158,74,3,79,2
+traces/random/rand_0020.mem,2,D 2 201 0,D 2 201 0,1,30,0,152,216,218,219,227,67,3,75,2
+traces/random/rand_0020.mem,3,X not_integer,X err1,1,30,0,232,304,306,-1,-1,-1,-1,-1,2
+traces/random/rand_0020.mem,4,X extra_arg,X err3,1,30,0,319,401,403,-1,-1,-1,-1,-1,2
+traces/random/rand_0021.mem,0,X missing_arg,X err5,1,30,0,22,82,84,-1,-1,-1,-1,-1,2
+traces/random/rand_0022.mem,0,D 1 7 0,D 1 7 0,1,30,0,42,105,107,108,113,66,3,71,2
+traces/random/rand_0022.mem,1,X bad_json,X err1,1,30,0,119,174,176,-1,-1,-1,-1,-1,2
+traces/random/rand_0023.mem,0,D 2 0 0,D 2 0 0,1,30,0,16,75,77,78,86,62,3,70,2
+traces/random/rand_0023.mem,1,X not_integer,X err1,1,30,0,79,137,139,-1,-1,-1,-1,-1,2
+traces/random/rand_0023.mem,2,D 3 0 -1000,D 3 0 -1000,1,30,0,140,222,224,225,229,85,3,89,2
+traces/random/rand_0023.mem,3,D 3 1 1000,D 3 1 1000,1,30,0,224,303,305,306,310,82,3,86,2
+traces/random/rand_0024.mem,0,D 3 99 100,D 3 99 100,1,30,0,23,102,104,105,109,82,3,86,2
+traces/random/rand_0024.mem,1,X unknown_tool,X err1,1,30,0,107,159,161,-1,-1,-1,-1,-1,2
+traces/random/rand_0024.mem,2,D 3 42 -12310,D 3 42 -12310,1,30,0,161,242,244,245,249,84,3,88,2
+traces/random/rand_0024.mem,3,D 3 12 1000,D 3 12 1000,1,30,0,261,340,342,343,347,82,3,86,2
+traces/random/rand_0025.mem,0,D 3 50 1,D 3 50 1,1,30,0,57,130,132,133,137,76,3,80,2
+traces/random/rand_0026.mem,0,X aborted,X err2,1,30,0,25,87,89,-1,-1,-1,-1,-1,2
+traces/random/rand_0026.mem,1,D 2 1 0,D 2 1 0,1,30,0,87,149,151,152,160,65,3,73,2
+traces/random/rand_0026.mem,2,D 2 2 0,D 2 2 0,1,30,0,152,213,215,216,224,64,3,72,2
+traces/random/rand_0026.mem,3,X not_integer,X err1,1,30,0,216,276,278,-1,-1,-1,-1,-1,2
+traces/random/rand_0027.mem,0,X aborted,X err2,1,30,0,18,96,98,-1,-1,-1,-1,-1,2
+traces/random/rand_0027.mem,1,D 1 3 0,D 1 3 0,1,30,0,96,161,163,164,169,68,3,73,2
+traces/random/rand_0027.mem,2,X bad_json,X err1,1,30,0,167,218,220,-1,-1,-1,-1,-1,2
+traces/random/rand_0027.mem,3,D 1 12 0,D 1 12 0,1,30,0,220,285,287,288,293,68,3,73,2
+traces/random/rand_0028.mem,0,D 1 42 0,D 1 42 0,1,30,0,17,84,86,87,92,70,3,75,2
+traces/random/rand_0028.mem,1,D 1 254 0,D 1 254 0,1,30,0,87,152,154,155,160,68,3,73,2
+traces/random/rand_0028.mem,2,D 2 12 0,D 2 12 0,1,30,0,155,215,217,218,226,63,3,71,2
+traces/random/rand_0029.mem,0,X extra_arg,X err1,1,30,0,40,110,112,-1,-1,-1,-1,-1,2
+traces/random/rand_0029.mem,1,D 2 12 0,D 2 12 0,1,30,0,115,181,183,184,192,69,3,77,2
+traces/random/rand_0029.mem,2,D 1 0 0,D 1 0 0,1,30,0,194,253,255,256,261,62,3,67,2
+traces/random/rand_0029.mem,3,X bad_json,X err1,1,30,0,268,327,329,-1,-1,-1,-1,-1,2
+traces/random/rand_0030.mem,0,X bad_json,X err3,1,30,0,38,95,97,-1,-1,-1,-1,-1,2
+traces/random/rand_0031.mem,0,D 2 42 0,D 2 42 0,1,30,0,17,78,80,81,89,64,3,72,2
+traces/random/rand_0031.mem,1,D 3 255 1000,D 3 255 1000,1,30,0,95,176,178,179,183,84,3,88,2
+traces/random/rand_0032.mem,0,D 2 12 0,D 2 12 0,1,30,0,35,97,99,100,108,65,3,73,2
+traces/random/rand_0032.mem,1,X not_integer,X err1,1,30,0,99,163,165,-1,-1,-1,-1,-1,2
+traces/random/rand_0033.mem,0,D 1 0 0,D 1 0 0,1,30,0,41,105,107,108,113,67,3,72,2
+traces/random/rand_0033.mem,1,X out_of_range,X err6,1,30,0,125,188,190,-1,-1,-1,-1,-1,2
+traces/random/rand_0034.mem,0,D 3 1 100,D 3 1 100,1,30,0,24,108,110,111,115,87,3,91,2
+traces/random/rand_0034.mem,1,D 3 7 1,D 3 7 1,1,30,0,130,209,211,212,216,82,3,86,2
+traces/random/rand_0034.mem,2,D 3 12 32767,D 3 12 32767,1,30,0,211,288,290,291,295,80,3,84,2
+traces/random/rand_0034.mem,3,D 1 128 0,D 1 128 0,1,30,0,291,353,355,356,361,65,3,70,2
+traces/random/rand_0035.mem,0,D 1 42 0,D 1 42 0,1,30,0,22,88,90,91,96,69,3,74,2
+traces/random/rand_0035.mem,1,D 3 0 6618,D 3 0 6618,1,30,0,109,184,186,187,191,78,3,82,2
+traces/random/rand_0035.mem,2,D 3 128 -1,D 3 128 -1,1,30,0,201,283,285,286,290,85,3,89,2
+traces/random/rand_0036.mem,0,X extra_arg,X err5,1,30,0,17,75,77,-1,-1,-1,-1,-1,2
+traces/random/rand_0036.mem,1,X bad_json,X err3,1,30,0,79,171,173,-1,-1,-1,-1,-1,2
+traces/random/rand_0036.mem,2,D 1 12 0,D 1 12 0,1,30,0,174,236,238,239,244,65,3,70,2
+traces/random/rand_0037.mem,0,X aborted,X err2,1,30,0,19,81,83,-1,-1,-1,-1,-1,2
+traces/random/rand_0037.mem,1,D 3 1 1000,D 3 1 1000,1,30,0,81,160,162,163,167,82,3,86,2
+traces/random/rand_0037.mem,2,X not_integer,X err1,1,30,0,162,238,240,-1,-1,-1,-1,-1,2
+traces/random/rand_0037.mem,3,X out_of_range,X err6,1,30,0,253,318,320,-1,-1,-1,-1,-1,2
+traces/random/rand_0037.mem,4,X aborted,X err2,1,30,0,331,395,397,-1,-1,-1,-1,-1,2
+traces/random/rand_0038.mem,0,D 2 0 0,D 2 0 0,1,30,0,14,73,75,76,84,62,3,70,2
+traces/random/rand_0039.mem,0,D 2 0 0,D 2 0 0,1,30,0,48,116,118,119,127,71,3,79,2
+traces/random/rand_0039.mem,1,X not_integer,X err1,1,30,0,129,195,197,-1,-1,-1,-1,-1,2
+traces/random/rand_0039.mem,2,D 3 128 -32768,D 3 128 -32768,1,30,0,197,284,286,287,291,90,3,94,2
+traces/random/rand_0039.mem,3,X bad_json,X err1,1,30,0,301,365,367,-1,-1,-1,-1,-1,2
+traces/random/rand_0040.mem,0,D 3 1 0,D 3 1 0,1,30,0,17,91,93,94,98,77,3,81,2
+traces/random/rand_0040.mem,1,D 3 12 -1000,D 3 12 -1000,1,30,0,93,176,178,179,183,86,3,90,2
+traces/random/rand_0040.mem,2,D 1 12 0,D 1 12 0,1,30,0,193,253,255,256,261,63,3,68,2
+traces/random/rand_0040.mem,3,D 2 128 0,D 2 128 0,1,30,0,256,321,323,324,332,68,3,76,2
+traces/random/rand_0041.mem,0,D 3 42 1,D 3 42 1,1,30,0,20,100,102,103,107,83,3,87,2
+traces/random/rand_0041.mem,1,D 2 99 0,D 2 99 0,1,30,0,114,170,172,173,181,59,3,67,2
+traces/random/rand_0041.mem,2,D 1 254 0,D 1 254 0,1,30,0,187,252,254,255,260,68,3,73,2
+traces/random/rand_0041.mem,3,X not_integer,X err1,1,30,0,262,327,329,-1,-1,-1,-1,-1,2
+traces/random/rand_0042.mem,0,D 2 3 0,D 2 3 0,1,30,0,16,80,82,83,91,67,3,75,2
+traces/random/rand_0042.mem,1,D 3 7 1000,D 3 7 1000,1,30,0,92,162,164,165,169,73,3,77,2
+traces/random/rand_0042.mem,2,X aborted,X err2,1,30,0,173,254,256,-1,-1,-1,-1,-1,2
+traces/random/rand_0042.mem,3,D 2 254 0,D 2 254 0,1,30,0,254,323,325,326,334,72,3,80,2
+traces/random/rand_0043.mem,0,D 1 7 0,D 1 7 0,1,30,0,13,71,73,74,79,61,3,66,2
+traces/random/rand_0043.mem,1,D 3 7 1000,D 3 7 1000,1,30,0,73,151,153,154,158,81,3,85,2
+traces/random/rand_0043.mem,2,X aborted,X err2,1,30,0,153,218,220,-1,-1,-1,-1,-1,2
+traces/random/rand_0044.mem,0,D 3 3 -1,D 3 3 -1,1,30,0,53,129,131,132,136,79,3,83,2
+traces/random/rand_0044.mem,1,X extra_arg,X err1,1,30,0,132,223,225,-1,-1,-1,-1,-1,2
+traces/random/rand_0044.mem,2,D 1 2 0,D 1 2 0,1,30,0,225,289,291,292,297,67,3,72,2
+traces/random/rand_0044.mem,3,X bad_json,X err3,1,30,0,304,391,393,-1,-1,-1,-1,-1,2
+traces/random/rand_0045.mem,0,D 2 1 0,D 2 1 0,1,30,0,17,82,84,85,93,68,3,76,2
+traces/random/rand_0046.mem,0,D 1 12 0,D 1 12 0,1,30,0,24,89,91,92,97,68,3,73,2
+traces/random/rand_0046.mem,1,X bad_json,X err1,1,30,0,106,171,173,-1,-1,-1,-1,-1,2
+traces/random/rand_0046.mem,2,D 3 12 1,D 3 12 1,1,30,0,187,265,267,268,272,81,3,85,2
+traces/random/rand_0046.mem,3,D 1 7 0,D 1 7 0,1,30,0,268,332,334,335,340,67,3,72,2
+traces/random/rand_0047.mem,0,X aborted,X err2,1,30,0,14,78,80,-1,-1,-1,-1,-1,2
+traces/random/rand_0047.mem,1,D 3 254 32767,D 3 254 32767,1,30,0,78,168,170,171,175,93,3,97,2
+traces/random/rand_0047.mem,2,X not_integer,X err1,1,30,0,180,244,246,-1,-1,-1,-1,-1,2
+traces/random/rand_0048.mem,0,X not_integer,X err1,1,30,0,15,77,79,-1,-1,-1,-1,-1,2
+traces/random/rand_0048.mem,1,D 3 128 -32768,D 3 128 -32768,1,30,0,79,166,168,169,173,90,3,94,2
+traces/random/rand_0048.mem,2,D 2 12 0,D 2 12 0,1,30,0,182,241,243,244,252,62,3,70,2
+traces/random/rand_0049.mem,0,D 2 128 0,D 2 128 0,1,30,0,26,84,86,87,95,61,3,69,2
+traces/random/rand_0049.mem,1,D 2 99 0,D 2 99 0,1,30,0,87,148,150,151,159,64,3,72,2
+traces/random/rand_0050.mem,0,X unknown_tool,X err1,1,30,0,41,118,120,-1,-1,-1,-1,-1,2
+traces/random/rand_0050.mem,1,D 3 128 32767,D 3 128 32767,1,30,0,133,215,217,218,222,85,3,89,2
+traces/random/rand_0050.mem,2,D 2 254 0,D 2 254 0,1,30,0,218,281,283,284,292,66,3,74,2
+traces/random/rand_0050.mem,3,D 1 0 0,D 1 0 0,1,30,0,286,345,347,348,353,62,3,67,2
+traces/random/rand_0051.mem,0,X aborted,X err2,1,30,0,17,79,81,-1,-1,-1,-1,-1,2
+traces/random/rand_0051.mem,1,D 2 225 0,D 2 225 0,1,30,0,79,143,145,146,154,67,3,75,2
+traces/random/rand_0052.mem,0,X out_of_range,X err6,1,30,0,52,116,118,-1,-1,-1,-1,-1,2
+traces/random/rand_0053.mem,0,X unknown_tool,X err4,1,30,0,14,92,94,-1,-1,-1,-1,-1,2
+traces/random/rand_0053.mem,1,X extra_arg,X err1,1,30,0,97,184,186,-1,-1,-1,-1,-1,2
+traces/random/rand_0054.mem,0,D 1 42 0,D 1 42 0,1,30,0,25,92,94,95,100,70,3,75,2
+traces/random/rand_0054.mem,1,D 2 255 0,D 2 255 0,1,30,0,111,179,181,182,190,71,3,79,2
+traces/random/rand_0055.mem,0,D 1 42 0,D 1 42 0,1,30,0,45,105,107,108,113,63,3,68,2
+traces/random/rand_0056.mem,0,D 3 42 -11941,D 3 42 -11941,1,30,0,12,95,97,98,102,86,3,90,2
+traces/random/rand_0056.mem,1,D 2 128 0,D 2 128 0,1,30,0,109,177,179,180,188,71,3,79,2
+traces/random/rand_0056.mem,2,X out_of_range,X err6,1,30,0,190,275,277,-1,-1,-1,-1,-1,2
+traces/random/rand_0056.mem,3,X not_integer,X err1,1,30,0,287,358,360,-1,-1,-1,-1,-1,2
+traces/random/rand_0057.mem,0,X aborted,X err2,1,30,0,52,117,119,-1,-1,-1,-1,-1,2
+traces/random/rand_0057.mem,1,D 2 85 0,D 2 85 0,1,30,0,117,181,183,184,192,67,3,75,2
+traces/random/rand_0057.mem,2,X extra_arg,X err5,1,30,0,198,260,262,-1,-1,-1,-1,-1,2
+traces/random/rand_0058.mem,0,D 2 7 0,D 2 7 0,1,30,0,19,83,85,86,94,67,3,75,2
+traces/random/rand_0058.mem,1,D 1 7 0,D 1 7 0,1,30,0,102,166,168,169,174,67,3,72,2
+traces/random/rand_0058.mem,2,X not_integer,X err1,1,30,0,180,243,245,-1,-1,-1,-1,-1,2
+traces/random/rand_0059.mem,0,D 3 0 1000,D 3 0 1000,1,30,0,20,102,104,105,109,85,3,89,2
+traces/random/rand_0060.mem,0,D 2 255 0,D 2 255 0,1,30,0,16,82,84,85,93,69,3,77,2
+traces/random/rand_0060.mem,1,D 2 12 0,D 2 12 0,1,30,0,100,165,167,168,176,68,3,76,2
+traces/random/rand_0060.mem,2,D 3 0 -32768,D 3 0 -32768,1,30,0,180,259,261,262,266,82,3,86,2
+traces/random/rand_0060.mem,3,D 3 0 -1,D 3 0 -1,1,30,0,262,330,332,333,337,71,3,75,2
+traces/random/rand_0061.mem,0,D 3 1 1000,D 3 1 1000,1,30,0,44,125,127,128,132,84,3,88,2
+traces/random/rand_0061.mem,1,X bad_json,X err1,1,30,0,128,189,191,-1,-1,-1,-1,-1,2
+traces/random/rand_0062.mem,0,D 1 255 0,D 1 255 0,1,30,0,15,80,82,83,88,68,3,73,2
+traces/random/rand_0062.mem,1,D 2 255 0,D 2 255 0,1,30,0,83,149,151,152,160,69,3,77,2
+traces/random/rand_0063.mem,0,D 2 42 0,D 2 42 0,1,30,0,41,98,100,101,109,60,3,68,2
+traces/random/rand_0063.mem,1,D 1 1 0,D 1 1 0,1,30,0,104,169,171,172,177,68,3,73,2
+traces/random/rand_0063.mem,2,X extra_arg,X err1,1,30,0,184,252,254,-1,-1,-1,-1,-1,2
+traces/random/rand_0063.mem,3,D 1 255 0,D 1 255 0,1,30,0,273,333,335,336,341,63,3,68,2
+traces/random/rand_0064.mem,0,X extra_arg,X err1,1,30,0,13,83,85,-1,-1,-1,-1,-1,2
+traces/random/rand_0065.mem,0,X unknown_tool,X err1,1,30,0,44,99,101,-1,-1,-1,-1,-1,2
+traces/random/rand_0065.mem,1,X extra_arg,X err5,1,30,0,102,159,161,-1,-1,-1,-1,-1,2
+traces/random/rand_0065.mem,2,X not_integer,X err1,1,30,0,162,220,222,-1,-1,-1,-1,-1,2
+traces/random/rand_0066.mem,0,D 3 1 100,D 3 1 100,1,30,0,14,90,92,93,97,79,3,83,2
+traces/random/rand_0067.mem,0,X not_integer,X err1,1,30,0,20,78,80,-1,-1,-1,-1,-1,2
+traces/random/rand_0068.mem,0,D 3 12 -75,D 3 12 -75,1,30,0,22,108,110,111,115,89,3,93,2
+traces/random/rand_0068.mem,1,D 2 254 0,D 2 254 0,1,30,0,118,177,179,180,188,62,3,70,2
+traces/random/rand_0068.mem,2,D 2 2 0,D 2 2 0,1,30,0,193,255,257,258,266,65,3,73,2
+traces/random/rand_0068.mem,3,D 1 1 0,D 1 1 0,1,30,0,257,321,323,324,329,67,3,72,2
+traces/random/rand_0069.mem,0,X not_integer,X err1,1,30,0,21,87,89,-1,-1,-1,-1,-1,2
+traces/random/rand_0069.mem,1,D 3 0 1000,D 3 0 1000,1,30,0,89,162,164,165,169,76,3,80,2
+traces/random/rand_0070.mem,0,D 1 254 0,D 1 254 0,1,30,0,18,86,88,89,94,71,3,76,2
+traces/random/rand_0070.mem,1,X extra_arg,X err3,1,30,0,88,164,166,-1,-1,-1,-1,-1,2
+traces/random/rand_0071.mem,0,D 2 2 0,D 2 2 0,1,30,0,41,104,106,107,115,66,3,74,2
+traces/random/rand_0072.mem,0,D 3 3 -75,D 3 3 -75,1,30,0,42,116,118,119,123,77,3,81,2
+traces/random/rand_0072.mem,1,D 3 3 -32768,D 3 3 -32768,1,30,0,133,218,220,221,225,88,3,92,2
+traces/random/rand_0073.mem,0,X bad_json,X err1,1,30,0,17,78,80,-1,-1,-1,-1,-1,2
+traces/random/rand_0073.mem,1,X extra_arg,X err5,1,30,0,83,147,149,-1,-1,-1,-1,-1,2
+traces/random/rand_0073.mem,2,X bad_json,X err3,1,30,0,150,233,235,-1,-1,-1,-1,-1,2
+traces/random/rand_0073.mem,3,X extra_arg,X err1,1,30,0,235,310,312,-1,-1,-1,-1,-1,2
+traces/random/rand_0074.mem,0,X unknown_tool,X err1,1,30,0,21,77,79,-1,-1,-1,-1,-1,2
+traces/random/rand_0074.mem,1,D 2 7 0,D 2 7 0,1,30,0,80,146,148,149,157,69,3,77,2
+traces/random/rand_0075.mem,0,D 3 2 1000,D 3 2 1000,1,30,0,33,112,114,115,119,82,3,86,2
+traces/random/rand_0075.mem,1,D 3 7 1000,D 3 7 1000,1,30,0,115,200,202,203,207,88,3,92,2
+traces/random/rand_0075.mem,2,D 1 3 0,D 1 3 0,1,30,0,204,267,269,270,275,66,3,71,2
+traces/random/rand_0076.mem,0,D 3 77 100,D 3 77 100,1,30,0,41,118,120,121,125,80,3,84,2
+traces/random/rand_0076.mem,1,D 3 0 1000,D 3 0 1000,1,30,0,143,217,219,220,224,77,3,81,2
+traces/random/rand_0076.mem,2,D 3 254 32767,D 3 254 32767,1,30,0,219,305,307,308,312,89,3,93,2
+traces/random/rand_0076.mem,3,D 3 1 -32768,D 3 1 -32768,1,30,0,307,387,389,390,394,83,3,87,2
+traces/random/rand_0077.mem,0,D 1 2 0,D 1 2 0,1,30,0,19,86,88,89,94,70,3,75,2
+traces/random/rand_0077.mem,1,D 1 42 0,D 1 42 0,1,30,0,98,165,167,168,173,70,3,75,2
+traces/random/rand_0078.mem,0,D 1 128 0,D 1 128 0,1,30,0,40,109,111,112,117,72,3,77,2
+traces/random/rand_0078.mem,1,X bad_json,X err3,1,30,0,127,228,230,-1,-1,-1,-1,-1,2
+traces/random/rand_0078.mem,2,D 2 42 0,D 2 42 0,1,30,0,230,294,296,297,305,67,3,75,2
+traces/random/rand_0079.mem,0,D 1 1 0,D 1 1 0,1,30,0,14,79,81,82,87,68,3,73,2
+traces/random/rand_0079.mem,1,D 2 3 0,D 2 3 0,1,30,0,95,160,162,163,171,68,3,76,2
+traces/random/rand_0080.mem,0,D 1 1 0,D 1 1 0,1,30,0,14,78,80,81,86,67,3,72,2
+traces/random/rand_0080.mem,1,D 3 7 32767,D 3 7 32767,1,30,0,98,183,185,186,190,88,3,92,2
+traces/random/rand_0080.mem,2,D 2 12 0,D 2 12 0,1,30,0,200,268,270,271,279,71,3,79,2
+traces/random/rand_0080.mem,3,X aborted,X err2,1,30,0,270,334,336,-1,-1,-1,-1,-1,2
+traces/random/rand_0081.mem,0,X aborted,X err2,1,30,0,25,105,107,-1,-1,-1,-1,-1,2
+traces/random/rand_0081.mem,1,D 2 42 0,D 2 42 0,1,30,0,105,169,171,172,180,67,3,75,2
+traces/random/rand_0081.mem,2,X extra_arg,X err5,1,30,0,182,240,242,-1,-1,-1,-1,-1,2
+traces/random/rand_0082.mem,0,D 1 254 0,D 1 254 0,1,30,0,48,116,118,119,124,71,3,76,2
+traces/random/rand_0082.mem,1,D 2 7 0,D 2 7 0,1,30,0,136,197,199,200,208,64,3,72,2
+traces/random/rand_0083.mem,0,D 1 99 0,D 1 99 0,1,30,0,35,101,103,104,109,69,3,74,2
+traces/random/rand_0083.mem,1,D 3 182 32767,D 3 182 32767,1,30,0,103,185,187,188,192,85,3,89,2
+traces/random/rand_0084.mem,0,D 2 7 0,D 2 7 0,1,30,0,24,80,82,83,91,59,3,67,2
+traces/random/rand_0085.mem,0,X bad_json,X err1,1,30,0,38,92,94,-1,-1,-1,-1,-1,2
+traces/random/rand_0085.mem,1,X bad_json,X err1,1,30,0,95,151,153,-1,-1,-1,-1,-1,2
+traces/random/rand_0085.mem,2,D 1 1 0,D 1 1 0,1,30,0,166,231,233,234,239,68,3,73,2
+traces/random/rand_0086.mem,0,X bad_json,X err1,1,30,0,12,95,97,-1,-1,-1,-1,-1,2
+traces/random/rand_0086.mem,1,D 1 2 0,D 1 2 0,1,30,0,110,173,175,176,181,66,3,71,2
+traces/random/rand_0086.mem,2,D 3 255 1,D 3 255 1,1,30,0,194,273,275,276,280,82,3,86,2
+traces/random/rand_0086.mem,3,D 3 3 -1000,D 3 3 -1000,1,30,0,275,345,347,348,352,73,3,77,2
+traces/random/rand_0087.mem,0,X extra_arg,X err5,1,30,0,22,86,88,-1,-1,-1,-1,-1,2
+traces/random/rand_0087.mem,1,X bad_json,X err1,1,30,0,88,151,153,-1,-1,-1,-1,-1,2
+traces/random/rand_0088.mem,0,D 2 7 0,D 2 7 0,1,30,0,17,72,74,75,83,58,3,66,2
+traces/random/rand_0088.mem,1,X missing_arg,X err1,1,30,0,78,128,130,-1,-1,-1,-1,-1,2
+traces/random/rand_0088.mem,2,X aborted,X err2,1,30,0,130,190,192,-1,-1,-1,-1,-1,2
+traces/random/rand_0088.mem,3,D 2 254 0,D 2 254 0,1,30,0,190,256,258,259,267,69,3,77,2
+traces/random/rand_0089.mem,0,X unknown_tool,X err1,1,30,0,44,100,102,-1,-1,-1,-1,-1,2
+traces/random/rand_0089.mem,1,D 1 0 0,D 1 0 0,1,30,0,102,168,170,171,176,69,3,74,2
+traces/random/rand_0090.mem,0,X bad_json,X err1,1,30,0,23,98,100,-1,-1,-1,-1,-1,2
+traces/random/rand_0090.mem,1,D 3 12 50,D 3 12 50,1,30,0,117,196,198,199,203,82,3,86,2
+traces/random/rand_0091.mem,0,D 1 99 0,D 1 99 0,1,30,0,21,81,83,84,89,63,3,68,2
+traces/random/rand_0091.mem,1,X bad_json,X err1,1,30,0,100,161,163,-1,-1,-1,-1,-1,2
+traces/random/rand_0091.mem,2,X aborted,X err2,1,30,0,164,229,231,-1,-1,-1,-1,-1,2
+traces/random/rand_0092.mem,0,D 2 2 0,D 2 2 0,1,30,0,15,75,77,78,86,63,3,71,2
+traces/random/rand_0093.mem,0,X extra_arg,X err1,1,30,0,13,81,83,-1,-1,-1,-1,-1,2
+traces/random/rand_0093.mem,1,D 3 255 100,D 3 255 100,1,30,0,93,175,177,178,182,85,3,89,2
+traces/random/rand_0093.mem,2,D 3 99 100,D 3 99 100,1,30,0,177,255,257,258,262,81,3,85,2
+traces/random/rand_0093.mem,3,D 3 2 1000,D 3 2 1000,1,30,0,259,339,341,342,346,83,3,87,2
+traces/random/rand_0094.mem,0,X extra_arg,X err5,1,30,0,21,80,82,-1,-1,-1,-1,-1,2
+traces/random/rand_0094.mem,1,X not_integer,X err1,1,30,0,91,150,152,-1,-1,-1,-1,-1,2
+traces/random/rand_0094.mem,2,D 2 27 0,D 2 27 0,1,30,0,154,222,224,225,233,71,3,79,2
+traces/random/rand_0094.mem,3,X extra_arg,X err3,1,30,0,224,293,295,-1,-1,-1,-1,-1,2
+traces/random/rand_0095.mem,0,D 2 254 0,D 2 254 0,1,30,0,24,89,91,92,100,68,3,76,2
+traces/random/rand_0095.mem,1,D 2 1 0,D 2 1 0,1,30,0,91,155,157,158,166,67,3,75,2
+traces/random/rand_0095.mem,2,X extra_arg,X err1,1,30,0,157,234,236,-1,-1,-1,-1,-1,2
+traces/random/rand_0096.mem,0,X bad_json,X err1,1,30,0,25,84,86,-1,-1,-1,-1,-1,2
+traces/random/rand_0096.mem,1,X extra_arg,X err1,1,30,0,101,170,172,-1,-1,-1,-1,-1,2
+traces/random/rand_0096.mem,2,X not_integer,X err1,1,30,0,173,255,257,-1,-1,-1,-1,-1,2
+traces/random/rand_0097.mem,0,D 2 12 0,D 2 12 0,1,30,0,39,102,104,105,113,66,3,74,2
+traces/random/rand_0097.mem,1,D 3 3 50,D 3 3 50,1,30,0,119,189,191,192,196,73,3,77,2
+traces/random/rand_0098.mem,0,X aborted,X err2,1,30,0,15,94,96,-1,-1,-1,-1,-1,2
+traces/random/rand_0098.mem,1,D 1 0 0,D 1 0 0,1,30,0,94,159,161,162,167,68,3,73,2
+traces/random/rand_0098.mem,2,D 1 12 0,D 1 12 0,1,30,0,170,233,235,236,241,66,3,71,2
+traces/random/rand_0098.mem,3,X not_integer,X err3,1,30,0,235,312,314,-1,-1,-1,-1,-1,2
+traces/random/rand_0099.mem,0,X aborted,X err2,1,30,0,16,96,98,-1,-1,-1,-1,-1,2
+traces/random/rand_0100.mem,0,D 1 254 0,D 1 254 0,1,30,0,26,92,94,95,100,69,3,74,2
+traces/random/rand_0101.mem,0,D 2 0 0,D 2 0 0,1,30,0,15,75,77,78,86,63,3,71,2
+traces/random/rand_0101.mem,1,D 1 2 0,D 1 2 0,1,30,0,78,142,144,145,150,67,3,72,2
+traces/random/rand_0101.mem,2,D 1 42 0,D 1 42 0,1,30,0,159,222,224,225,230,66,3,71,2
+traces/random/rand_0102.mem,0,X missing_arg,X err1,1,30,0,29,73,75,-1,-1,-1,-1,-1,2
+traces/random/rand_0102.mem,1,D 1 2 0,D 1 2 0,1,30,0,75,141,143,144,149,69,3,74,2
+traces/random/rand_0103.mem,0,X bad_json,X err3,1,30,0,22,104,106,-1,-1,-1,-1,-1,2
+traces/random/rand_0103.mem,1,D 2 3 0,D 2 3 0,1,30,0,124,186,188,189,197,65,3,73,2
+traces/random/rand_0103.mem,2,X missing_arg,X err1,1,30,0,190,233,235,-1,-1,-1,-1,-1,2
+traces/random/rand_0103.mem,3,D 3 12 50,D 3 12 50,1,30,0,237,316,318,319,323,82,3,86,2
+traces/random/rand_0104.mem,0,D 1 255 0,D 1 255 0,1,30,0,14,78,80,81,86,67,3,72,2
+traces/random/rand_0104.mem,1,D 2 2 0,D 2 2 0,1,30,0,92,155,157,158,166,66,3,74,2
+traces/random/rand_0105.mem,0,D 3 99 -1000,D 3 99 -1000,1,30,0,15,103,105,106,110,91,3,95,2
+traces/random/rand_0105.mem,1,D 1 12 0,D 1 12 0,1,30,0,105,169,171,172,177,67,3,72,2
+traces/random/rand_0105.mem,2,D 3 0 50,D 3 0 50,1,30,0,171,250,252,253,257,82,3,86,2
+traces/random/rand_0105.mem,3,X not_integer,X err1,1,30,0,263,324,326,-1,-1,-1,-1,-1,2
+traces/random/rand_0106.mem,0,D 2 128 0,D 2 128 0,1,30,0,22,87,89,90,98,68,3,76,2
+traces/random/rand_0106.mem,1,X extra_arg,X err1,1,30,0,89,160,162,-1,-1,-1,-1,-1,2
+traces/random/rand_0106.mem,2,X unknown_tool,X err1,1,30,0,163,234,236,-1,-1,-1,-1,-1,2
+traces/random/rand_0107.mem,0,D 2 128 0,D 2 128 0,1,30,0,29,89,91,92,100,63,3,71,2
+traces/random/rand_0108.mem,0,X extra_arg,X err5,1,30,0,20,89,91,-1,-1,-1,-1,-1,2
+traces/random/rand_0108.mem,1,X aborted,X err2,1,30,0,92,156,158,-1,-1,-1,-1,-1,2
+traces/random/rand_0109.mem,0,D 3 254 1,D 3 254 1,1,30,0,13,95,97,98,102,85,3,89,2
+traces/random/rand_0110.mem,0,D 1 3 0,D 1 3 0,1,30,0,38,101,103,104,109,66,3,71,2
+traces/random/rand_0111.mem,0,D 3 7 1,D 3 7 1,1,30,0,23,95,97,98,102,75,3,79,2
+traces/random/rand_0111.mem,1,D 2 99 0,D 2 99 0,1,30,0,98,161,163,164,172,66,3,74,2
+traces/random/rand_0111.mem,2,D 1 255 0,D 1 255 0,1,30,0,163,227,229,230,235,67,3,72,2
+traces/random/rand_0111.mem,3,X missing_arg,X err1,1,30,0,229,271,273,-1,-1,-1,-1,-1,2
+traces/random/rand_0112.mem,0,D 1 12 0,D 1 12 0,1,30,0,13,72,74,75,80,62,3,67,2
+traces/random/rand_0113.mem,0,X extra_arg,X err5,1,30,0,43,101,103,-1,-1,-1,-1,-1,2
+traces/random/rand_0114.mem,0,D 2 128 0,D 2 128 0,1,30,0,15,73,75,76,84,61,3,69,2
+traces/random/rand_0114.mem,1,D 2 3 0,D 2 3 0,1,30,0,97,159,161,162,170,65,3,73,2
+traces/random/rand_0114.mem,2,X extra_arg,X err5,1,30,0,169,232,234,-1,-1,-1,-1,-1,2
+traces/random/rand_0114.mem,3,D 3 2 -1,D 3 2 -1,1,30,0,234,314,316,317,321,83,3,87,2
+traces/random/rand_0115.mem,0,X aborted,X err2,1,30,0,44,105,107,-1,-1,-1,-1,-1,2
+traces/random/rand_0116.mem,0,D 3 12 -75,D 3 12 -75,1,30,0,16,95,97,98,102,82,3,86,2
+traces/random/rand_0116.mem,1,X missing_arg,X err5,1,30,0,99,161,163,-1,-1,-1,-1,-1,2
+traces/random/rand_0116.mem,2,D 3 42 1000,D 3 42 1000,1,30,0,164,249,251,252,256,88,3,92,2
+traces/random/rand_0117.mem,0,D 1 0 0,D 1 0 0,1,30,0,38,102,104,105,110,67,3,72,2
+traces/random/rand_0117.mem,1,X not_integer,X err1,1,30,0,115,171,173,-1,-1,-1,-1,-1,2
+traces/random/rand_0117.mem,2,D 3 7 32767,D 3 7 32767,1,30,0,183,270,272,273,277,90,3,94,2
+traces/random/rand_0118.mem,0,D 1 1 0,D 1 1 0,1,30,0,18,81,83,84,89,66,3,71,2
+traces/random/rand_0118.mem,1,X not_integer,X err1,1,30,0,95,168,170,-1,-1,-1,-1,-1,2
+traces/random/rand_0119.mem,0,X out_of_range,X err6,1,30,0,14,92,94,-1,-1,-1,-1,-1,2
+traces/random/rand_0119.mem,1,X not_integer,X err1,1,30,0,94,154,156,-1,-1,-1,-1,-1,2
+traces/random/rand_0119.mem,2,D 2 128 0,D 2 128 0,1,30,0,172,240,242,243,251,71,3,79,2
+traces/random/rand_0120.mem,0,D 1 0 0,D 1 0 0,1,30,0,17,79,81,82,87,65,3,70,2
+traces/random/rand_0120.mem,1,X extra_arg,X err1,1,30,0,82,156,158,-1,-1,-1,-1,-1,2
+traces/random/rand_0120.mem,2,D 1 255 0,D 1 255 0,1,30,0,170,234,236,237,242,67,3,72,2
+traces/random/rand_0121.mem,0,X not_integer,X err1,1,30,0,20,88,90,-1,-1,-1,-1,-1,2
+traces/random/rand_0122.mem,0,X out_of_range,X err6,1,30,0,23,95,97,-1,-1,-1,-1,-1,2
+traces/random/rand_0123.mem,0,X bad_json,X err1,1,30,0,43,110,112,-1,-1,-1,-1,-1,2
+traces/random/rand_0123.mem,1,D 1 12 0,D 1 12 0,1,30,0,113,176,178,179,184,66,3,71,2
+traces/random/rand_0123.mem,2,X bad_json,X err3,1,30,0,178,261,263,-1,-1,-1,-1,-1,2
+traces/random/rand_0123.mem,3,X unknown_tool,X err1,1,30,0,267,334,336,-1,-1,-1,-1,-1,2
+traces/random/rand_0124.mem,0,D 1 99 0,D 1 99 0,1,30,0,42,105,107,108,113,66,3,71,2
+traces/random/rand_0124.mem,1,X unknown_tool,X err1,1,30,0,107,156,158,-1,-1,-1,-1,-1,2
+traces/random/rand_0125.mem,0,D 3 255 -18639,D 3 255 -18639,1,30,0,19,103,105,106,110,87,3,91,2
+traces/random/rand_0125.mem,1,X extra_arg,X err5,1,30,0,121,184,186,-1,-1,-1,-1,-1,2
+traces/random/rand_0126.mem,0,D 3 1 1000,D 3 1 1000,1,30,0,12,91,93,94,98,82,3,86,2
+traces/random/rand_0127.mem,0,X extra_arg,X err1,1,30,0,26,98,100,-1,-1,-1,-1,-1,2
+traces/random/rand_0127.mem,1,X aborted,X err2,1,30,0,101,164,166,-1,-1,-1,-1,-1,2
+traces/random/rand_0127.mem,2,D 3 226 -1000,D 3 226 -1000,1,30,0,164,247,249,250,254,86,3,90,2
+traces/random/rand_0128.mem,0,D 3 3 1,D 3 3 1,1,30,0,37,114,116,117,121,80,3,84,2
+traces/random/rand_0129.mem,0,D 3 254 -21842,D 3 254 -21842,1,30,0,21,110,112,113,117,92,3,96,2
+traces/random/rand_0129.mem,1,D 3 254 0,D 3 254 0,1,30,0,123,201,203,204,208,81,3,85,2
+traces/random/rand_0129.mem,2,D 2 0 0,D 2 0 0,1,30,0,203,262,264,265,273,62,3,70,2
+traces/random/rand_0129.mem,3,D 1 42 0,D 1 42 0,1,30,0,283,352,354,355,360,72,3,77,2
+traces/random/rand_0130.mem,0,D 3 3 -32768,D 3 3 -32768,1,30,0,46,125,127,128,132,82,3,86,2
+traces/random/rand_0130.mem,1,D 2 254 0,D 2 254 0,1,30,0,136,193,195,196,204,60,3,68,2
+traces/random/rand_0131.mem,0,X not_integer,X err1,1,30,0,16,89,91,-1,-1,-1,-1,-1,2
+traces/random/rand_0131.mem,1,D 1 128 0,D 1 128 0,1,30,0,91,157,159,160,165,69,3,74,2
+traces/random/rand_0132.mem,0,D 3 2 -32768,D 3 2 -32768,1,30,0,42,122,124,125,129,83,3,87,2
+traces/random/rand_0133.mem,0,D 1 1 0,D 1 1 0,1,30,0,35,99,101,102,107,67,3,72,2
+traces/random/rand_0133.mem,1,X extra_arg,X err3,1,30,0,101,177,179,-1,-1,-1,-1,-1,2
+traces/random/rand_0133.mem,2,D 2 1 0,D 2 1 0,1,30,0,180,244,246,247,255,67,3,75,2
+traces/random/rand_0133.mem,3,X unknown_tool,X err1,1,30,0,255,307,309,-1,-1,-1,-1,-1,2
+traces/random/rand_0134.mem,0,X bad_json,X err3,1,30,0,14,68,70,-1,-1,-1,-1,-1,2
+traces/random/rand_0134.mem,1,X unknown_tool,X err1,1,30,0,70,123,125,-1,-1,-1,-1,-1,2
+traces/random/rand_0134.mem,2,D 3 99 100,D 3 99 100,1,30,0,125,199,201,202,206,77,3,81,2
+traces/random/rand_0134.mem,3,D 2 87 0,D 2 87 0,1,30,0,204,268,270,271,279,67,3,75,2
+traces/random/rand_0135.mem,0,X not_integer,X err1,1,30,0,20,84,86,-1,-1,-1,-1,-1,2
+traces/random/rand_0136.mem,0,X extra_arg,X err5,1,30,0,14,77,79,-1,-1,-1,-1,-1,2
+traces/random/rand_0136.mem,1,X not_integer,X err1,1,30,0,80,153,155,-1,-1,-1,-1,-1,2
+traces/random/rand_0136.mem,2,X not_integer,X err1,1,30,0,155,238,240,-1,-1,-1,-1,-1,2
+traces/random/rand_0137.mem,0,X unknown_tool,X err1,1,30,0,18,87,89,-1,-1,-1,-1,-1,2
+traces/random/rand_0138.mem,0,X unknown_tool,X err1,1,30,0,15,89,91,-1,-1,-1,-1,-1,2
+traces/random/rand_0138.mem,1,X bad_json,X err3,1,30,0,91,153,155,-1,-1,-1,-1,-1,2
+traces/random/rand_0138.mem,2,D 2 255 0,D 2 255 0,1,30,0,168,231,233,234,242,66,3,74,2
+traces/random/rand_0139.mem,0,D 2 2 0,D 2 2 0,1,30,0,18,78,80,81,89,63,3,71,2
+traces/random/rand_0139.mem,1,X bad_json,X err3,1,30,0,82,161,163,-1,-1,-1,-1,-1,2
+traces/random/rand_0139.mem,2,D 1 42 0,D 1 42 0,1,30,0,177,242,244,245,250,68,3,73,2
+traces/random/rand_0140.mem,0,X extra_arg,X err3,1,30,0,15,96,98,-1,-1,-1,-1,-1,2
+traces/random/rand_0141.mem,0,D 2 2 0,D 2 2 0,1,30,0,15,74,76,77,85,62,3,70,2
+traces/random/rand_0142.mem,0,D 2 128 0,D 2 128 0,1,30,0,44,103,105,106,114,62,3,70,2
+traces/random/rand_0142.mem,1,D 2 255 0,D 2 255 0,1,30,0,106,165,167,168,176,62,3,70,2
+traces/random/rand_0142.mem,2,X bad_json,X err1,1,30,0,182,248,250,-1,-1,-1,-1,-1,2
+traces/random/rand_0142.mem,3,X not_integer,X err1,1,30,0,250,309,311,-1,-1,-1,-1,-1,2
+traces/random/rand_0143.mem,0,X out_of_range,X err6,1,30,0,18,98,100,-1,-1,-1,-1,-1,2
+traces/random/rand_0143.mem,1,D 3 128 -32768,D 3 128 -32768,1,30,0,114,202,204,205,209,91,3,95,2
+traces/random/rand_0144.mem,0,X missing_arg,X err5,1,30,0,18,80,82,-1,-1,-1,-1,-1,2
+traces/random/rand_0144.mem,1,X unknown_tool,X err4,1,30,0,94,144,146,-1,-1,-1,-1,-1,2
+traces/random/rand_0144.mem,2,D 3 1 1,D 3 1 1,1,30,0,162,238,240,241,245,79,3,83,2
+traces/random/rand_0145.mem,0,D 2 254 0,D 2 254 0,1,30,0,41,100,102,103,111,62,3,70,2
+traces/random/rand_0145.mem,1,X extra_arg,X err5,1,30,0,113,175,177,-1,-1,-1,-1,-1,2
+traces/random/rand_0145.mem,2,D 3 3 0,D 3 3 0,1,30,0,189,265,267,268,272,79,3,83,2
+traces/random/rand_0146.mem,0,X unknown_tool,X err4,1,30,0,19,84,86,-1,-1,-1,-1,-1,2
+traces/random/rand_0146.mem,1,D 1 2 0,D 1 2 0,1,30,0,86,149,151,152,157,66,3,71,2
+traces/random/rand_0146.mem,2,D 2 254 0,D 2 254 0,1,30,0,169,238,240,241,249,72,3,80,2
+traces/random/rand_0147.mem,0,X extra_arg,X err5,1,30,0,23,84,86,-1,-1,-1,-1,-1,2
+traces/random/rand_0147.mem,1,D 3 128 -75,D 3 128 -75,1,30,0,86,165,167,168,172,82,3,86,2
+traces/random/rand_0147.mem,2,X out_of_range,X err6,1,30,0,168,231,233,-1,-1,-1,-1,-1,2
+traces/random/rand_0147.mem,3,D 3 99 -75,D 3 99 -75,1,30,0,245,321,323,324,328,79,3,83,2
+traces/random/rand_0148.mem,0,X extra_arg,X err5,1,30,0,37,102,104,-1,-1,-1,-1,-1,2
+traces/random/rand_0148.mem,1,D 2 254 0,D 2 254 0,1,30,0,104,171,173,174,182,70,3,78,2
+traces/random/rand_0148.mem,2,D 1 128 0,D 1 128 0,1,30,0,189,262,264,265,270,76,3,81,2
+traces/random/rand_0148.mem,3,X out_of_range,X err6,1,30,0,264,328,330,-1,-1,-1,-1,-1,2
+traces/random/rand_0149.mem,0,D 3 0 -1000,D 3 0 -1000,1,30,0,15,86,88,89,93,74,3,78,2
+traces/random/rand_0149.mem,1,D 2 42 0,D 2 42 0,1,30,0,89,147,149,150,158,61,3,69,2
+traces/random/rand_0149.mem,2,D 2 254 0,D 2 254 0,1,30,0,160,225,227,228,236,68,3,76,2
+traces/random/rand_0149.mem,3,D 2 255 0,D 2 255 0,1,30,0,227,291,293,294,302,67,3,75,2
+traces/random/rand_0150.mem,0,X unknown_tool,X err4,1,30,0,22,79,81,-1,-1,-1,-1,-1,2
+traces/random/rand_0150.mem,1,D 3 99 -75,D 3 99 -75,1,30,0,81,152,154,155,159,74,3,78,2
+traces/random/rand_0150.mem,2,D 3 2 -27244,D 3 2 -27244,1,30,0,154,236,238,239,243,85,3,89,2
+traces/random/rand_0150.mem,3,D 3 12 -75,D 3 12 -75,1,30,0,238,316,318,319,323,81,3,85,2
+traces/random/rand_0151.mem,0,D 3 254 0,D 3 254 0,1,30,0,54,123,125,126,130,72,3,76,2
+traces/random/rand_0152.mem,0,X not_integer,X err1,1,30,0,41,118,120,-1,-1,-1,-1,-1,2
+traces/random/rand_0152.mem,1,D 3 12 32767,D 3 12 32767,1,30,0,131,206,208,209,213,78,3,82,2
+traces/random/rand_0152.mem,2,D 1 2 0,D 1 2 0,1,30,0,217,282,284,285,290,68,3,73,2
+traces/random/rand_0152.mem,3,X aborted,X err2,1,30,0,297,362,364,-1,-1,-1,-1,-1,2
+traces/random/rand_0152.mem,4,D 2 0 0,D 2 0 0,1,30,0,362,419,421,422,430,60,3,68,2
+traces/random/rand_0153.mem,0,X unknown_tool,X err4,1,30,0,13,65,67,-1,-1,-1,-1,-1,2
+traces/random/rand_0153.mem,1,X bad_json,X err3,1,30,0,83,143,145,-1,-1,-1,-1,-1,2
+traces/random/rand_0153.mem,2,D 2 0 0,D 2 0 0,1,30,0,164,228,230,231,239,67,3,75,2
+traces/random/rand_0154.mem,0,X missing_arg,X err1,1,30,0,20,62,64,-1,-1,-1,-1,-1,2
+traces/random/rand_0154.mem,1,D 3 82 100,D 3 82 100,1,30,0,78,158,160,161,165,83,3,87,2
+traces/random/rand_0154.mem,2,D 2 1 0,D 2 1 0,1,30,0,169,224,226,227,235,58,3,66,2
+traces/random/rand_0154.mem,3,X extra_arg,X err5,1,30,0,226,292,294,-1,-1,-1,-1,-1,2
+traces/random/rand_0155.mem,0,X unknown_tool,X err1,1,30,0,25,89,91,-1,-1,-1,-1,-1,2
+traces/random/rand_0155.mem,1,X not_integer,X err1,1,30,0,109,174,176,-1,-1,-1,-1,-1,2
+traces/random/rand_0156.mem,0,D 1 3 0,D 1 3 0,1,30,0,44,104,106,107,112,63,3,68,2
+traces/random/rand_0156.mem,1,D 2 2 0,D 2 2 0,1,30,0,115,178,180,181,189,66,3,74,2
+traces/random/rand_0156.mem,2,D 1 255 0,D 1 255 0,1,30,0,182,252,254,255,260,73,3,78,2
+traces/random/rand_0156.mem,3,X aborted,X err2,1,30,0,255,329,331,-1,-1,-1,-1,-1,2
+traces/random/rand_0156.mem,4,D 2 12 0,D 2 12 0,1,30,0,329,393,395,396,404,67,3,75,2
+traces/random/rand_0157.mem,0,D 3 42 100,D 3 42 100,1,30,0,13,91,93,94,98,81,3,85,2
+traces/random/rand_0157.mem,1,D 3 0 100,D 3 0 100,1,30,0,93,178,180,181,185,88,3,92,2
+traces/random/rand_0158.mem,0,D 2 128 0,D 2 128 0,1,30,0,21,88,90,91,99,70,3,78,2
+traces/random/rand_0158.mem,1,D 3 7 -18900,D 3 7 -18900,1,30,0,102,186,188,189,193,87,3,91,2
+traces/random/rand_0158.mem,2,D 3 99 1000,D 3 99 1000,1,30,0,188,268,270,271,275,83,3,87,2
+traces/random/rand_0159.mem,0,D 2 255 0,D 2 255 0,1,30,0,15,80,82,83,91,68,3,76,2
+traces/random/rand_0159.mem,1,X unknown_tool,X err4,1,30,0,82,135,137,-1,-1,-1,-1,-1,2
+traces/random/rand_0159.mem,2,D 3 42 32767,D 3 42 32767,1,30,0,145,235,237,238,242,93,3,97,2
+traces/random/rand_0159.mem,3,D 1 99 0,D 1 99 0,1,30,0,246,308,310,311,316,65,3,70,2
+traces/random/rand_0160.mem,0,D 3 1 -1000,D 3 1 -1000,1,30,0,39,120,122,123,127,84,3,88,2
+traces/random/rand_0160.mem,1,X extra_arg,X err5,1,30,0,123,188,190,-1,-1,-1,-1,-1,2
+traces/random/rand_0160.mem,2,D 2 3 0,D 2 3 0,1,30,0,191,255,257,258,266,67,3,75,2
+traces/random/rand_0160.mem,3,X bad_json,X err3,1,30,0,257,349,351,-1,-1,-1,-1,-1,2
+traces/random/rand_0161.mem,0,D 3 22 100,D 3 22 100,1,30,0,22,93,95,96,100,74,3,78,2
+traces/random/rand_0161.mem,1,X unknown_tool,X err4,1,30,0,104,161,163,-1,-1,-1,-1,-1,2
+traces/random/rand_0161.mem,2,D 3 1 1000,D 3 1 1000,1,30,0,184,269,271,272,276,88,3,92,2
+traces/random/rand_0161.mem,3,D 3 12 0,D 3 12 0,1,30,0,271,346,348,349,353,78,3,82,2
+traces/random/rand_0162.mem,0,D 3 1 0,D 3 1 0,1,30,0,24,93,95,96,100,72,3,76,2
+traces/random/rand_0163.mem,0,X missing_arg,X err1,1,30,0,13,58,60,-1,-1,-1,-1,-1,2
+traces/random/rand_0163.mem,1,X extra_arg,X err5,1,30,0,73,140,142,-1,-1,-1,-1,-1,2
+traces/random/rand_0163.mem,2,D 1 2 0,D 1 2 0,1,30,0,142,209,211,212,217,70,3,75,2
+traces/random/rand_0164.mem,0,D 1 7 0,D 1 7 0,1,30,0,50,114,116,117,122,67,3,72,2
+traces/random/rand_0165.mem,0,X unknown_tool,X err4,1,30,0,38,91,93,-1,-1,-1,-1,-1,2
+traces/random/rand_0165.mem,1,D 2 2 0,D 2 2 0,1,30,0,94,149,151,152,160,58,3,66,2
+traces/random/rand_0165.mem,2,D 2 0 0,D 2 0 0,1,30,0,164,224,226,227,235,63,3,71,2
+traces/random/rand_0165.mem,3,D 3 2 -32768,D 3 2 -32768,1,30,0,227,312,314,315,319,88,3,92,2
+traces/random/rand_0166.mem,0,D 2 1 0,D 2 1 0,1,30,0,39,102,104,105,113,66,3,74,2
+traces/random/rand_0166.mem,1,X not_integer,X err1,1,30,0,104,170,172,-1,-1,-1,-1,-1,2
+traces/random/rand_0167.mem,0,D 3 254 -1000,D 3 254 -1000,1,30,0,18,102,104,105,109,87,3,91,2
+traces/random/rand_0167.mem,1,D 2 12 0,D 2 12 0,1,30,0,104,169,171,172,180,68,3,76,2
+traces/random/rand_0167.mem,2,X aborted,X err2,1,30,0,171,250,252,-1,-1,-1,-1,-1,2
+traces/random/rand_0167.mem,3,D 2 0 0,D 2 0 0,1,30,0,250,311,313,314,322,64,3,72,2
+traces/random/rand_0168.mem,0,D 3 0 -75,D 3 0 -75,1,30,0,41,118,120,121,125,80,3,84,2
+traces/random/rand_0169.mem,0,D 1 12 0,D 1 12 0,1,30,0,15,84,86,87,92,72,3,77,2
+traces/random/rand_0169.mem,1,D 3 2 1000,D 3 2 1000,1,30,0,86,166,168,169,173,83,3,87,2
+traces/random/rand_0169.mem,2,D 3 0 50,D 3 0 50,1,30,0,169,244,246,247,251,78,3,82,2
+traces/random/rand_0169.mem,3,X out_of_range,X err6,1,30,0,246,317,319,-1,-1,-1,-1,-1,2
+traces/random/rand_0170.mem,0,D 1 3 0,D 1 3 0,1,30,0,14,76,78,79,84,65,3,70,2
+traces/random/rand_0171.mem,0,X aborted,X err2,1,30,0,44,110,112,-1,-1,-1,-1,-1,2
+traces/random/rand_0171.mem,1,D 2 7 0,D 2 7 0,1,30,0,110,172,174,175,183,65,3,73,2
+traces/random/rand_0171.mem,2,X unknown_tool,X err4,1,30,0,175,232,234,-1,-1,-1,-1,-1,2
+traces/random/rand_0171.mem,3,D 3 42 50,D 3 42 50,1,30,0,234,309,311,312,316,78,3,82,2
+traces/random/rand_0172.mem,0,D 2 99 0,D 2 99 0,1,30,0,17,78,80,81,89,64,3,72,2
+traces/random/rand_0172.mem,1,X out_of_range,X err6,1,30,0,83,150,152,-1,-1,-1,-1,-1,2
+traces/random/rand_0172.mem,2,X aborted,X err2,1,30,0,152,220,222,-1,-1,-1,-1,-1,2
+traces/random/rand_0172.mem,3,D 1 42 0,D 1 42 0,1,30,0,220,281,283,284,289,64,3,69,2
+traces/random/rand_0173.mem,0,D 2 99 0,D 2 99 0,1,30,0,40,100,102,103,111,63,3,71,2
+traces/random/rand_0174.mem,0,D 3 42 1000,D 3 42 1000,1,30,0,20,106,108,109,113,89,3,93,2
+traces/random/rand_0175.mem,0,D 3 0 32767,D 3 0 32767,1,30,0,15,95,97,98,102,83,3,87,2
+traces/random/rand_0175.mem,1,D 2 2 0,D 2 2 0,1,30,0,98,164,166,167,175,69,3,77,2
+traces/random/rand_0176.mem,0,D 2 255 0,D 2 255 0,1,30,0,21,87,89,90,98,69,3,77,2
+traces/random/rand_0176.mem,1,D 3 7 -1000,D 3 7 -1000,1,30,0,92,166,168,169,173,77,3,81,2
+traces/random/rand_0176.mem,2,D 3 128 50,D 3 128 50,1,30,0,170,250,252,253,257,83,3,87,2
+traces/random/rand_0177.mem,0,X missing_arg,X err1,1,30,0,16,60,62,-1,-1,-1,-1,-1,2
+traces/random/rand_0178.mem,0,D 3 7 -75,D 3 7 -75,1,30,0,16,92,94,95,99,79,3,83,2
+traces/random/rand_0178.mem,1,D 3 128 -24749,D 3 128 -24749,1,30,0,94,179,181,182,186,88,3,92,2
+traces/random/rand_0179.mem,0,D 1 255 0,D 1 255 0,1,30,0,23,96,98,99,104,76,3,81,2
+traces/random/rand_0179.mem,1,X extra_arg,X err1,1,30,0,112,195,197,-1,-1,-1,-1,-1,2
+traces/random/rand_0179.mem,2,D 2 128 0,D 2 128 0,1,30,0,197,254,256,257,265,60,3,68,2
+traces/random/rand_0179.mem,3,D 1 42 0,D 1 42 0,1,30,0,256,319,321,322,327,66,3,71,2
+traces/random/rand_0180.mem,0,D 3 42 0,D 3 42 0,1,30,0,45,121,123,124,128,79,3,83,2
+traces/random/rand_0180.mem,1,D 1 42 0,D 1 42 0,1,30,0,127,193,195,196,201,69,3,74,2
+traces/random/rand_0180.mem,2,D 3 42 32767,D 3 42 32767,1,30,0,195,273,275,276,280,81,3,85,2
+traces/random/rand_0181.mem,0,X missing_arg,X err1,1,30,0,18,58,60,-1,-1,-1,-1,-1,2
+traces/random/rand_0182.mem,0,D 2 1 0,D 2 1 0,1,30,0,20,85,87,88,96,68,3,76,2
+traces/random/rand_0182.mem,1,D 3 2 100,D 3 2 100,1,30,0,99,179,181,182,186,83,3,87,2
+traces/random/rand_0183.mem,0,X out_of_range,X err6,1,30,0,23,84,86,-1,-1,-1,-1,-1,2
+traces/random/rand_0183.mem,1,D 1 7 0,D 1 7 0,1,30,0,87,153,155,156,161,69,3,74,2
+traces/random/rand_0183.mem,2,D 1 99 0,D 1 99 0,1,30,0,155,216,218,219,224,64,3,69,2
+traces/random/rand_0183.mem,3,X out_of_range,X err6,1,30,0,238,327,329,-1,-1,-1,-1,-1,2
+traces/random/rand_0184.mem,0,X extra_arg,X err3,1,30,0,40,123,125,-1,-1,-1,-1,-1,2
+traces/random/rand_0184.mem,1,D 3 12 -32768,D 3 12 -32768,1,30,0,142,222,224,225,229,83,3,87,2
+traces/random/rand_0185.mem,0,D 1 0 0,D 1 0 0,1,30,0,48,115,117,118,123,70,3,75,2
+traces/random/rand_0186.mem,0,D 3 42 100,D 3 42 100,1,30,0,21,100,102,103,107,82,3,86,2
+traces/random/rand_0186.mem,1,D 3 2 -32768,D 3 2 -32768,1,30,0,113,194,196,197,201,84,3,88,2
+traces/random/rand_0186.mem,2,D 2 12 0,D 2 12 0,1,30,0,197,259,261,262,270,65,3,73,2
+traces/random/rand_0187.mem,0,X extra_arg,X err3,1,30,0,18,100,102,-1,-1,-1,-1,-1,2
+traces/random/rand_0187.mem,1,D 1 7 0,D 1 7 0,1,30,0,115,175,177,178,183,63,3,68,2
+traces/random/rand_0188.mem,0,D 2 255 0,D 2 255 0,1,30,0,23,81,83,84,92,61,3,69,2
+traces/random/rand_0189.mem,0,D 1 254 0,D 1 254 0,1,30,0,15,83,85,86,91,71,3,76,2
+traces/random/rand_0189.mem,1,D 1 7 0,D 1 7 0,1,30,0,85,148,150,151,156,66,3,71,2
+traces/random/rand_0189.mem,2,D 3 7 -75,D 3 7 -75,1,30,0,151,219,221,222,226,71,3,75,2
+traces/random/rand_0189.mem,3,D 3 3 1000,D 3 3 1000,1,30,0,222,309,311,312,316,90,3,94,2
+traces/random/rand_0190.mem,0,D 3 99 -1,D 3 99 -1,1,30,0,15,87,89,90,94,75,3,79,2
+traces/random/rand_0191.mem,0,D 2 101 0,D 2 101 0,1,30,0,12,77,79,80,88,68,3,76,2
+traces/random/rand_0191.mem,1,D 2 34 0,D 2 34 0,1,30,0,88,149,151,152,160,64,3,72,2
+traces/random/rand_0192.mem,0,X aborted,X err2,1,30,0,15,93,95,-1,-1,-1,-1,-1,2
+traces/random/rand_0193.mem,0,D 2 0 0,D 2 0 0,1,30,0,17,73,75,76,84,59,3,67,2
+traces/random/rand_0193.mem,1,D 3 3 -75,D 3 3 -75,1,30,0,75,152,154,155,159,80,3,84,2
+traces/random/rand_0193.mem,2,D 3 254 -75,D 3 254 -75,1,30,0,155,242,244,245,249,90,3,94,2
+traces/random/rand_0193.mem,3,D 3 79 -1000,D 3 79 -1000,1,30,0,256,331,333,334,338,78,3,82,2
+traces/random/rand_0194.mem,0,D 1 3 0,D 1 3 0,1,30,0,13,75,77,78,83,65,3,70,2
+traces/random/rand_0195.mem,0,D 3 254 -75,D 3 254 -75,1,30,0,16,95,97,98,102,82,3,86,2
+traces/random/rand_0196.mem,0,X unknown_tool,X err1,1,30,0,21,71,73,-1,-1,-1,-1,-1,2
+traces/random/rand_0197.mem,0,X extra_arg,X err3,1,30,0,44,144,146,-1,-1,-1,-1,-1,2
+traces/random/rand_0197.mem,1,X missing_arg,X err1,1,30,0,146,188,190,-1,-1,-1,-1,-1,2
+traces/random/rand_0197.mem,2,X bad_json,X err3,1,30,0,206,266,268,-1,-1,-1,-1,-1,2
+traces/random/rand_0197.mem,3,D 2 99 0,D 2 99 0,1,30,0,268,331,333,334,342,66,3,74,2
+traces/random/rand_0198.mem,0,X missing_arg,X err1,1,30,0,16,59,61,-1,-1,-1,-1,-1,2
+traces/random/rand_0198.mem,1,D 3 7 100,D 3 7 100,1,30,0,66,150,152,153,157,87,3,91,2
+traces/random/rand_0198.mem,2,D 2 2 0,D 2 2 0,1,30,0,152,211,213,214,222,62,3,70,2
+traces/random/rand_0199.mem,0,X out_of_range,X err6,1,30,0,48,118,120,-1,-1,-1,-1,-1,2
+traces/random/rand_0199.mem,1,X extra_arg,X err5,1,30,0,132,201,203,-1,-1,-1,-1,-1,2
+traces/random/rand_0199.mem,2,D 2 2 0,D 2 2 0,1,30,0,204,261,263,264,272,60,3,68,2
+traces/random/rand_0199.mem,3,D 2 255 0,D 2 255 0,1,30,0,279,343,345,346,354,67,3,75,2
+traces/random/rand_0200.mem,0,D 2 2 0,D 2 2 0,1,30,0,18,74,76,77,85,59,3,67,2
+traces/random/rand_0200.mem,1,D 3 42 -32768,D 3 42 -32768,1,30,0,77,161,163,164,168,87,3,91,2
+traces/random/rand_0200.mem,2,X extra_arg,X err5,1,30,0,163,220,222,-1,-1,-1,-1,-1,2
+traces/random/rand_0200.mem,3,D 1 2 0,D 1 2 0,1,30,0,230,291,293,294,299,64,3,69,2
+traces/random/rand_0201.mem,0,X extra_arg,X err5,1,30,0,45,108,110,-1,-1,-1,-1,-1,2
+traces/random/rand_0202.mem,0,X out_of_range,X err6,1,30,0,15,79,81,-1,-1,-1,-1,-1,2
+traces/random/rand_0202.mem,1,D 2 128 0,D 2 128 0,1,30,0,103,171,173,174,182,71,3,79,2
+traces/random/rand_0202.mem,2,D 1 96 0,D 1 96 0,1,30,0,173,239,241,242,247,69,3,74,2
+traces/random/rand_0202.mem,3,D 2 0 0,D 2 0 0,1,30,0,242,302,304,305,313,63,3,71,2
+traces/random/rand_0203.mem,0,D 2 99 0,D 2 99 0,1,30,0,17,76,78,79,87,62,3,70,2
+traces/random/rand_0203.mem,1,D 1 0 0,D 1 0 0,1,30,0,81,140,142,143,148,62,3,67,2
+traces/random/rand_0204.mem,0,X unknown_tool,X err4,1,30,0,44,106,108,-1,-1,-1,-1,-1,2
+traces/random/rand_0205.mem,0,D 1 255 0,D 1 255 0,1,30,0,14,82,84,85,90,71,3,76,2
+traces/random/rand_0205.mem,1,X extra_arg,X err5,1,30,0,93,160,162,-1,-1,-1,-1,-1,2
+traces/random/rand_0205.mem,2,D 3 254 -75,D 3 254 -75,1,30,0,164,246,248,249,253,85,3,89,2
+traces/random/rand_0205.mem,3,X missing_arg,X err1,1,30,0,249,292,294,-1,-1,-1,-1,-1,2
+traces/random/rand_0206.mem,0,D 1 99 0,D 1 99 0,1,30,0,23,85,87,88,93,65,3,70,2
+traces/random/rand_0206.mem,1,X extra_arg,X err1,1,30,0,87,169,171,-1,-1,-1,-1,-1,2
+traces/random/rand_0207.mem,0,D 2 2 0,D 2 2 0,1,30,0,16,77,79,80,88,64,3,72,2
+traces/random/rand_0207.mem,1,D 1 255 0,D 1 255 0,1,30,0,81,148,150,151,156,70,3,75,2
+traces/random/rand_0207.mem,2,X not_integer,X err1,1,30,0,150,223,225,-1,-1,-1,-1,-1,2
+traces/random/rand_0207.mem,3,X extra_arg,X err1,1,30,0,225,294,296,-1,-1,-1,-1,-1,2
+traces/random/rand_0208.mem,0,D 1 0 0,D 1 0 0,1,30,0,40,100,102,103,108,63,3,68,2
+traces/random/rand_0209.mem,0,X missing_arg,X err5,1,30,0,12,73,75,-1,-1,-1,-1,-1,2
+traces/random/rand_0210.mem,0,D 3 254 32767,D 3 254 32767,1,30,0,20,103,105,106,110,86,3,90,2
+traces/random/rand_0210.mem,1,D 1 128 0,D 1 128 0,1,30,0,114,178,180,181,186,67,3,72,2
+traces/random/rand_0211.mem,0,X missing_arg,X err1,1,30,0,23,69,71,-1,-1,-1,-1,-1,2
+traces/random/rand_0212.mem,0,X missing_arg,X err1,1,30,0,17,63,65,-1,-1,-1,-1,-1,2
+traces/random/rand_0212.mem,1,D 2 62 0,D 2 62 0,1,30,0,65,130,132,133,141,68,3,76,2
+traces/random/rand_0213.mem,0,X extra_arg,X err1,1,30,0,17,93,95,-1,-1,-1,-1,-1,2
+traces/random/rand_0213.mem,1,D 2 3 0,D 2 3 0,1,30,0,96,158,160,161,169,65,3,73,2
+traces/random/rand_0213.mem,2,X extra_arg,X err5,1,30,0,182,239,241,-1,-1,-1,-1,-1,2
+traces/random/rand_0213.mem,3,D 3 99 -1,D 3 99 -1,1,30,0,243,324,326,327,331,84,3,88,2
+traces/random/rand_0214.mem,0,D 2 2 0,D 2 2 0,1,30,0,19,79,81,82,90,63,3,71,2
+traces/random/rand_0214.mem,1,D 1 255 0,D 1 255 0,1,30,0,95,158,160,161,166,66,3,71,2
+traces/random/rand_0215.mem,0,X extra_arg,X err1,1,30,0,20,95,97,-1,-1,-1,-1,-1,2
+traces/random/rand_0215.mem,1,X not_integer,X err1,1,30,0,97,174,176,-1,-1,-1,-1,-1,2
+traces/random/rand_0216.mem,0,D 3 99 50,D 3 99 50,1,30,0,40,111,113,114,118,74,3,78,2
+traces/random/rand_0217.mem,0,D 2 2 0,D 2 2 0,1,30,0,22,88,90,91,99,69,3,77,2
+traces/random/rand_0217.mem,1,X aborted,X err2,1,30,0,107,194,196,-1,-1,-1,-1,-1,2
+traces/random/rand_0217.mem,2,D 3 3 -1000,D 3 3 -1000,1,30,0,194,282,284,285,289,91,3,95,2
+traces/random/rand_0218.mem,0,D 3 7 0,D 3 7 0,1,30,0,15,82,84,85,89,70,3,74,2
+traces/random/rand_0218.mem,1,D 2 0 0,D 2 0 0,1,30,0,86,147,149,150,158,64,3,72,2
+traces/random/rand_0219.mem,0,D 3 3 100,D 3 3 100,1,30,0,18,96,98,99,103,81,3,85,2
+traces/random/rand_0219.mem,1,D 2 99 0,D 2 99 0,1,30,0,119,182,184,185,193,66,3,74,2
+traces/random/rand_0219.mem,2,D 1 1 0,D 1 1 0,1,30,0,184,249,251,252,257,68,3,73,2
+traces/random/rand_0219.mem,3,X out_of_range,X err6,1,30,0,251,315,317,-1,-1,-1,-1,-1,2
+traces/random/rand_0220.mem,0,D 3 3 -1,D 3 3 -1,1,30,0,21,93,95,96,100,75,3,79,2
+traces/random/rand_0221.mem,0,D 3 42 1,D 3 42 1,1,30,0,36,116,118,119,123,83,3,87,2
+traces/random/rand_0221.mem,1,X unknown_tool,X err1,1,30,0,118,170,172,-1,-1,-1,-1,-1,2
+traces/random/rand_0221.mem,2,D 3 255 -75,D 3 255 -75,1,30,0,173,252,254,255,259,82,3,86,2
+traces/random/rand_0222.mem,0,D 3 2 -1000,D 3 2 -1000,1,30,0,21,109,111,112,116,91,3,95,2
+traces/random/rand_0223.mem,0,D 2 12 0,D 2 12 0,1,30,0,39,101,103,104,112,65,3,73,2
+traces/random/rand_0223.mem,1,X missing_arg,X err1,1,30,0,103,146,148,-1,-1,-1,-1,-1,2
+traces/random/rand_0223.mem,2,X unknown_tool,X err1,1,30,0,163,217,219,-1,-1,-1,-1,-1,2
+traces/random/rand_0224.mem,0,D 2 128 0,D 2 128 0,1,30,0,14,71,73,74,82,60,3,68,2
+traces/random/rand_0224.mem,1,D 1 195 0,D 1 195 0,1,30,0,75,143,145,146,151,71,3,76,2
+traces/random/rand_0224.mem,2,D 2 58 0,D 2 58 0,1,30,0,159,221,223,224,232,65,3,73,2
+traces/random/rand_0224.mem,3,X extra_arg,X err5,1,30,0,223,280,282,-1,-1,-1,-1,-1,2
+traces/random/rand_0225.mem,0,D 2 3 0,D 2 3 0,1,30,0,23,83,85,86,94,63,3,71,2
+traces/random/rand_0225.mem,1,D 1 254 0,D 1 254 0,1,30,0,85,151,153,154,159,69,3,74,2
+traces/random/rand_0225.mem,2,D 2 128 0,D 2 128 0,1,30,0,165,229,231,232,240,67,3,75,2
+traces/random/rand_0226.mem,0,D 2 1 0,D 2 1 0,1,30,0,25,88,90,91,99,66,3,74,2
+traces/random/rand_0226.mem,1,D 2 1 0,D 2 1 0,1,30,0,90,154,156,157,165,67,3,75,2
+traces/random/rand_0226.mem,2,X missing_arg,X err1,1,30,0,156,201,203,-1,-1,-1,-1,-1,2
+traces/random/rand_0226.mem,3,X out_of_range,X err6,1,30,0,216,278,280,-1,-1,-1,-1,-1,2
+traces/random/rand_0227.mem,0,D 1 12 0,D 1 12 0,1,30,0,14,79,81,82,87,68,3,73,2
+traces/random/rand_0227.mem,1,X extra_arg,X err3,1,30,0,83,161,163,-1,-1,-1,-1,-1,2
+traces/random/rand_0228.mem,0,D 1 128 0,D 1 128 0,1,30,0,19,86,88,89,94,70,3,75,2
+traces/random/rand_0228.mem,1,X missing_arg,X err5,1,30,0,98,160,162,-1,-1,-1,-1,-1,2
+traces/random/rand_0228.mem,2,D 2 114 0,D 2 114 0,1,30,0,162,226,228,229,237,67,3,75,2
+traces/random/rand_0228.mem,3,X bad_json,X err1,1,30,0,249,328,330,-1,-1,-1,-1,-1,2
+traces/random/rand_0229.mem,0,D 1 99 0,D 1 99 0,1,30,0,47,114,116,117,122,70,3,75,2
+traces/random/rand_0229.mem,1,X extra_arg,X err5,1,30,0,119,183,185,-1,-1,-1,-1,-1,2
+traces/random/rand_0229.mem,2,X not_integer,X err1,1,30,0,200,278,280,-1,-1,-1,-1,-1,2
+traces/random/rand_0229.mem,3,D 1 255 0,D 1 255 0,1,30,0,280,344,346,347,352,67,3,72,2
+traces/random/rand_0230.mem,0,D 2 42 0,D 2 42 0,1,30,0,18,74,76,77,85,59,3,67,2
+traces/random/rand_0230.mem,1,D 3 7 -32768,D 3 7 -32768,1,30,0,94,177,179,180,184,86,3,90,2
+traces/random/rand_0230.mem,2,D 1 128 0,D 1 128 0,1,30,0,193,258,260,261,266,68,3,73,2
+traces/random/rand_0230.mem,3,X out_of_range,X err6,1,30,0,260,330,332,-1,-1,-1,-1,-1,2
+traces/random/rand_0231.mem,0,X bad_json,X err1,1,30,0,31,87,89,-1,-1,-1,-1,-1,2
+traces/random/rand_0231.mem,1,X bad_json,X err1,1,30,0,105,164,166,-1,-1,-1,-1,-1,2
+traces/random/rand_0231.mem,2,D 3 42 1,D 3 42 1,1,30,0,177,257,259,260,264,83,3,87,2
+traces/random/rand_0231.mem,3,D 3 128 32767,D 3 128 32767,1,30,0,259,342,344,345,349,86,3,90,2
+traces/random/rand_0232.mem,0,X missing_arg,X err1,1,30,0,18,58,60,-1,-1,-1,-1,-1,2
+traces/random/rand_0232.mem,1,D 1 12 0,D 1 12 0,1,30,0,72,135,137,138,143,66,3,71,2
+traces/random/rand_0232.mem,2,X missing_arg,X err5,1,30,0,138,206,208,-1,-1,-1,-1,-1,2
+traces/random/rand_0233.mem,0,X not_integer,X err1,1,30,0,39,95,97,-1,-1,-1,-1,-1,2
+traces/random/rand_0233.mem,1,D 2 99 0,D 2 99 0,1,30,0,97,161,163,164,172,67,3,75,2
+traces/random/rand_0234.mem,0,X bad_json,X err3,1,30,0,48,117,119,-1,-1,-1,-1,-1,2
+traces/random/rand_0234.mem,1,D 3 12 1000,D 3 12 1000,1,30,0,129,208,210,211,215,82,3,86,2
+traces/random/rand_0235.mem,0,X missing_arg,X err1,1,30,0,42,90,92,-1,-1,-1,-1,-1,2
+traces/random/rand_0235.mem,1,D 1 42 0,D 1 42 0,1,30,0,92,158,160,161,166,69,3,74,2
+traces/random/rand_0236.mem,0,D 3 42 32767,D 3 42 32767,1,30,0,16,99,101,102,106,86,3,90,2
+traces/random/rand_0236.mem,1,X missing_arg,X err5,1,30,0,102,161,163,-1,-1,-1,-1,-1,2
+traces/random/rand_0236.mem,2,D 1 12 0,D 1 12 0,1,30,0,163,227,229,230,235,67,3,72,2
+traces/random/rand_0236.mem,3,D 1 3 0,D 1 3 0,1,30,0,231,294,296,297,302,66,3,71,2
+traces/random/rand_0237.mem,0,X missing_arg,X err5,1,30,0,15,73,75,-1,-1,-1,-1,-1,2
+traces/random/rand_0237.mem,1,D 3 3 -1,D 3 3 -1,1,30,0,86,155,157,158,162,72,3,76,2
+traces/random/rand_0237.mem,2,D 1 12 0,D 1 12 0,1,30,0,157,219,221,222,227,65,3,70,2
+traces/random/rand_0237.mem,3,X unknown_tool,X err1,1,30,0,234,295,297,-1,-1,-1,-1,-1,2
+traces/random/rand_0238.mem,0,D 2 42 0,D 2 42 0,1,30,0,20,80,82,83,91,63,3,71,2
+traces/random/rand_0239.mem,0,X not_integer,X err1,1,30,0,16,79,81,-1,-1,-1,-1,-1,2
+traces/random/rand_0239.mem,1,X extra_arg,X err5,1,30,0,82,148,150,-1,-1,-1,-1,-1,2
+traces/random/rand_0239.mem,2,D 3 128 32767,D 3 128 32767,1,30,0,165,251,253,254,258,89,3,93,2
+traces/random/rand_0239.mem,3,D 1 7 0,D 1 7 0,1,30,0,253,317,319,320,325,67,3,72,2
+traces/random/rand_0240.mem,0,D 1 128 0,D 1 128 0,1,30,0,40,107,109,110,115,70,3,75,2
+traces/random/rand_0240.mem,1,D 2 128 0,D 2 128 0,1,30,0,111,176,178,179,187,68,3,76,2
+traces/random/rand_0240.mem,2,D 2 0 0,D 2 0 0,1,30,0,188,250,252,253,261,65,3,73,2
+traces/random/rand_0241.mem,0,D 1 99 0,D 1 99 0,1,30,0,18,87,89,90,95,72,3,77,2
+traces/random/rand_0241.mem,1,X not_integer,X err1,1,30,0,99,160,162,-1,-1,-1,-1,-1,2
+traces/random/rand_0241.mem,2,D 3 0 -1000,D 3 0 -1000,1,30,0,177,262,264,265,269,88,3,92,2
+traces/random/rand_0242.mem,0,D 1 12 0,D 1 12 0,1,30,0,34,104,106,107,112,73,3,78,2
+traces/random/rand_0242.mem,1,X out_of_range,X err6,1,30,0,118,187,189,-1,-1,-1,-1,-1,2
+traces/random/rand_0242.mem,2,X aborted,X err2,1,30,0,190,265,267,-1,-1,-1,-1,-1,2
+traces/random/rand_0242.mem,3,D 1 2 0,D 1 2 0,1,30,0,265,331,333,334,339,69,3,74,2
+traces/random/rand_0242.mem,4,D 1 42 0,D 1 42 0,1,30,0,340,401,403,404,409,64,3,69,2
+traces/random/rand_0243.mem,0,D 3 2 100,D 3 2 100,1,30,0,18,88,90,91,95,73,3,77,2
+traces/random/rand_0243.mem,1,D 1 3 0,D 1 3 0,1,30,0,92,156,158,159,164,67,3,72,2
+traces/random/rand_0243.mem,2,X out_of_range,X err6,1,30,0,159,223,225,-1,-1,-1,-1,-1,2
+traces/random/rand_0244.mem,0,D 2 2 0,D 2 2 0,1,30,0,17,73,75,76,84,59,3,67,2
+traces/random/rand_0244.mem,1,D 3 99 -32768,D 3 99 -32768,1,30,0,95,179,181,182,186,87,3,91,2
+traces/random/rand_0244.mem,2,X aborted,X err2,1,30,0,200,260,262,-1,-1,-1,-1,-1,2
+traces/random/rand_0245.mem,0,X not_integer,X err1,1,30,0,22,91,93,-1,-1,-1,-1,-1,2
+traces/random/rand_0246.mem,0,X out_of_range,X err6,1,30,0,53,117,119,-1,-1,-1,-1,-1,2
+traces/random/rand_0246.mem,1,D 3 129 1,D 3 129 1,1,30,0,120,193,195,196,200,76,3,80,2
+traces/random/rand_0246.mem,2,D 2 99 0,D 2 99 0,1,30,0,195,259,261,262,270,67,3,75,2
+traces/random/rand_0247.mem,0,D 3 7 32767,D 3 7 32767,1,30,0,16,97,99,100,104,84,3,88,2
+traces/random/rand_0247.mem,1,X aborted,X err2,1,30,0,106,163,165,-1,-1,-1,-1,-1,2
+traces/random/rand_0248.mem,0,D 1 42 0,D 1 42 0,1,30,0,17,76,78,79,84,62,3,67,2
+traces/random/rand_0248.mem,1,D 1 42 0,D 1 42 0,1,30,0,79,142,144,145,150,66,3,71,2
+traces/random/rand_0249.mem,0,X unknown_tool,X err4,1,30,0,14,84,86,-1,-1,-1,-1,-1,2
+traces/random/rand_0249.mem,1,D 2 0 0,D 2 0 0,1,30,0,86,146,148,149,157,63,3,71,2
+traces/random/rand_0250.mem,0,D 1 254 0,D 1 254 0,1,30,0,18,85,87,88,93,70,3,75,2
+traces/random/rand_0250.mem,1,D 2 2 0,D 2 2 0,1,30,0,88,153,155,156,164,68,3,76,2
+traces/random/rand_0250.mem,2,D 2 12 0,D 2 12 0,1,30,0,158,222,224,225,233,67,3,75,2
+traces/random/rand_0251.mem,0,D 1 7 0,D 1 7 0,1,30,0,46,108,110,111,116,65,3,70,2
+traces/random/rand_0252.mem,0,D 2 42 0,D 2 42 0,1,30,0,12,77,79,80,88,68,3,76,2
+traces/random/rand_0252.mem,1,X extra_arg,X err1,1,30,0,93,175,177,-1,-1,-1,-1,-1,2
+traces/random/rand_0253.mem,0,D 3 128 -1000,D 3 128 -1000,1,30,0,39,126,128,129,133,90,3,94,2
+traces/random/rand_0253.mem,1,D 2 0 0,D 2 0 0,1,30,0,151,212,214,215,223,64,3,72,2
+traces/random/rand_0253.mem,2,X unknown_tool,X err1,1,30,0,235,290,292,-1,-1,-1,-1,-1,2
+traces/random/rand_0253.mem,3,D 2 12 0,D 2 12 0,1,30,0,309,371,373,374,382,65,3,73,2
+traces/random/rand_0254.mem,0,D 3 2 1,D 3 2 1,1,30,0,25,108,110,111,115,86,3,90,2
+traces/random/rand_0255.mem,0,D 3 12 -1,D 3 12 -1,1,30,0,20,88,90,91,95,71,3,75,2
+traces/random/rand_0255.mem,1,X aborted,X err2,1,30,0,106,188,190,-1,-1,-1,-1,-1,2
+traces/random/rand_0255.mem,2,D 3 99 -32768,D 3 99 -32768,1,30,0,188,276,278,279,283,91,3,95,2
+traces/random/rand_0255.mem,3,D 2 2 0,D 2 2 0,1,30,0,295,354,356,357,365,62,3,70,2
+traces/random/rand_0256.mem,0,D 2 12 0,D 2 12 0,1,30,0,38,103,105,106,114,68,3,76,2
+traces/random/rand_0256.mem,1,X extra_arg,X err5,1,30,0,107,168,170,-1,-1,-1,-1,-1,2
+traces/random/rand_0257.mem,0,X extra_arg,X err3,1,30,0,27,108,110,-1,-1,-1,-1,-1,2
+traces/random/rand_0257.mem,1,D 3 0 -1,D 3 0 -1,1,30,0,110,182,184,185,189,75,3,79,2
+traces/random/rand_0257.mem,2,D 3 1 1000,D 3 1 1000,1,30,0,184,264,266,267,271,83,3,87,2
+traces/random/rand_0258.mem,0,D 3 3 1,D 3 3 1,1,30,0,14,87,89,90,94,76,3,80,2
+traces/random/rand_0258.mem,1,D 2 1 0,D 2 1 0,1,30,0,112,176,178,179,187,67,3,75,2
+traces/random/rand_0258.mem,2,D 2 42 0,D 2 42 0,1,30,0,181,245,247,248,256,67,3,75,2
+traces/random/rand_0259.mem,0,D 2 0 0,D 2 0 0,1,30,0,18,75,77,78,86,60,3,68,2
+traces/random/rand_0259.mem,1,X extra_arg,X err3,1,30,0,80,155,157,-1,-1,-1,-1,-1,2
+traces/random/rand_0260.mem,0,D 2 169 0,D 2 169 0,1,30,0,22,94,96,97,105,75,3,83,2
+traces/random/rand_0260.mem,1,D 3 128 -32768,D 3 128 -32768,1,30,0,107,182,184,185,189,78,3,82,2
+traces/random/rand_0261.mem,0,D 3 128 -32768,D 3 128 -32768,1,30,0,21,106,108,109,113,88,3,92,2
+traces/random/rand_0261.mem,1,D 1 7 0,D 1 7 0,1,30,0,108,173,175,176,181,68,3,73,2
+traces/random/rand_0262.mem,0,D 2 128 0,D 2 128 0,1,30,0,15,76,78,79,87,64,3,72,2
+traces/random/rand_0262.mem,1,X missing_arg,X err5,1,30,0,90,155,157,-1,-1,-1,-1,-1,2
+traces/random/rand_0262.mem,2,D 2 99 0,D 2 99 0,1,30,0,176,236,238,239,247,63,3,71,2
+traces/random/rand_0262.mem,3,D 2 7 0,D 2 7 0,1,30,0,238,298,300,301,309,63,3,71,2
+traces/random/rand_0263.mem,0,X not_integer,X err1,1,30,0,16,77,79,-1,-1,-1,-1,-1,2
+traces/random/rand_0263.mem,1,X extra_arg,X err3,1,30,0,83,172,174,-1,-1,-1,-1,-1,2
+traces/random/rand_0264.mem,0,X aborted,X err2,1,30,0,25,93,95,-1,-1,-1,-1,-1,2
+traces/random/rand_0265.mem,0,D 2 7 0,D 2 7 0,1,30,0,18,83,85,86,94,68,3,76,2
+traces/random/rand_0265.mem,1,D 3 7 -1000,D 3 7 -1000,1,30,0,105,186,188,189,193,84,3,88,2
+traces/random/rand_0265.mem,2,X aborted,X err2,1,30,0,188,243,245,-1,-1,-1,-1,-1,2
+traces/random/rand_0265.mem,3,D 2 7 0,D 2 7 0,1,30,0,243,301,303,304,312,61,3,69,2
+traces/random/rand_0265.mem,4,D 1 2 0,D 1 2 0,1,30,0,313,373,375,376,381,63,3,68,2
+traces/random/rand_0266.mem,0,D 2 0 0,D 2 0 0,1,30,0,18,80,82,83,91,65,3,73,2
+traces/random/rand_0266.mem,1,D 3 128 1000,D 3 128 1000,1,30,0,82,168,170,171,175,89,3,93,2
+traces/random/rand_0266.mem,2,X aborted,X err2,1,30,0,171,260,262,-1,-1,-1,-1,-1,2
+traces/random/rand_0267.mem,0,X bad_json,X err1,1,30,0,18,72,74,-1,-1,-1,-1,-1,2
+traces/random/rand_0268.mem,0,D 2 36 0,D 2 36 0,1,30,0,16,73,75,76,84,60,3,68,2
+traces/random/rand_0268.mem,1,D 1 0 0,D 1 0 0,1,30,0,86,153,155,156,161,70,3,75,2
+traces/random/rand_0268.mem,2,D 3 42 -1000,D 3 42 -1000,1,30,0,164,246,248,249,253,85,3,89,2
+traces/random/rand_0269.mem,0,D 2 12 0,D 2 12 0,1,30,0,29,91,93,94,102,65,3,73,2
+traces/random/rand_0269.mem,1,D 1 3 0,D 1 3 0,1,30,0,93,152,154,155,160,62,3,67,2
+traces/random/rand_0269.mem,2,D 2 124 0,D 2 124 0,1,30,0,155,217,219,220,228,65,3,73,2
+traces/random/rand_0270.mem,0,X out_of_range,X err6,1,30,0,45,111,113,-1,-1,-1,-1,-1,2
+traces/random/rand_0270.mem,1,X extra_arg,X err3,1,30,0,113,191,193,-1,-1,-1,-1,-1,2
+traces/random/rand_0270.mem,2,X out_of_range,X err6,1,30,0,203,265,267,-1,-1,-1,-1,-1,2
+traces/random/rand_0271.mem,0,D 1 7 0,D 1 7 0,1,30,0,17,76,78,79,84,62,3,67,2
+traces/random/rand_0271.mem,1,D 1 0 0,D 1 0 0,1,30,0,78,144,146,147,152,69,3,74,2
+traces/random/rand_0271.mem,2,D 3 7 100,D 3 7 100,1,30,0,165,245,247,248,252,83,3,87,2
+traces/random/rand_0271.mem,3,X aborted,X err2,1,30,0,250,329,331,-1,-1,-1,-1,-1,2
+traces/random/rand_0272.mem,0,D 1 3 0,D 1 3 0,1,30,0,14,75,77,78,83,64,3,69,2
+traces/random/rand_0273.mem,0,X bad_json,X err1,1,30,0,24,93,95,-1,-1,-1,-1,-1,2
+traces/random/rand_0274.mem,0,X not_integer,X err1,1,30,0,42,120,122,-1,-1,-1,-1,-1,2
+traces/random/rand_0274.mem,1,D 2 91 0,D 2 91 0,1,30,0,136,201,203,204,212,68,3,76,2
+traces/random/rand_0275.mem,0,D 2 0 0,D 2 0 0,1,30,0,14,74,76,77,85,63,3,71,2
+traces/random/rand_0275.mem,1,X unknown_tool,X err1,1,30,0,94,153,155,-1,-1,-1,-1,-1,2
+traces/random/rand_0276.mem,0,D 1 0 0,D 1 0 0,1,30,0,25,84,86,87,92,62,3,67,2
+traces/random/rand_0276.mem,1,D 3 99 -1000,D 3 99 -1000,1,30,0,86,167,169,170,174,84,3,88,2
+traces/random/rand_0276.mem,2,D 2 3 0,D 2 3 0,1,30,0,170,230,232,233,241,63,3,71,2
+traces/random/rand_0277.mem,0,D 2 42 0,D 2 42 0,1,30,0,23,85,87,88,96,65,3,73,2
+traces/random/rand_0277.mem,1,D 3 255 1,D 3 255 1,1,30,0,103,182,184,185,189,82,3,86,2
+traces/random/rand_0278.mem,0,D 1 254 0,D 1 254 0,1,30,0,24,85,87,88,93,64,3,69,2
+traces/random/rand_0278.mem,1,X unknown_tool,X err1,1,30,0,99,153,155,-1,-1,-1,-1,-1,2
+traces/random/rand_0279.mem,0,X not_integer,X err1,1,30,0,19,90,92,-1,-1,-1,-1,-1,2
+traces/random/rand_0279.mem,1,D 1 12 0,D 1 12 0,1,30,0,100,162,164,165,170,65,3,70,2
+traces/random/rand_0279.mem,2,X bad_json,X err1,1,30,0,179,235,237,-1,-1,-1,-1,-1,2
+traces/random/rand_0279.mem,3,X bad_json,X err3,1,30,0,255,319,321,-1,-1,-1,-1,-1,2
+traces/random/rand_0280.mem,0,X aborted,X err2,1,30,0,12,77,79,-1,-1,-1,-1,-1,2
+traces/random/rand_0281.mem,0,D 1 42 0,D 1 42 0,1,30,0,39,104,106,107,112,68,3,73,2
+traces/random/rand_0281.mem,1,D 2 7 0,D 2 7 0,1,30,0,107,163,165,166,174,59,3,67,2
+traces/random/rand_0281.mem,2,D 2 42 0,D 2 42 0,1,30,0,165,227,229,230,238,65,3,73,2
+traces/random/rand_0282.mem,0,D 2 150 0,D 2 150 0,1,30,0,19,78,80,81,89,62,3,70,2
+traces/random/rand_0282.mem,1,X aborted,X err2,1,30,0,97,160,162,-1,-1,-1,-1,-1,2
+traces/random/rand_0282.mem,2,D 3 2 100,D 3 2 100,1,30,0,160,235,237,238,242,78,3,82,2
+traces/random/rand_0282.mem,3,D 3 254 0,D 3 254 0,1,30,0,237,308,310,311,315,74,3,78,2
+traces/random/rand_0283.mem,0,X out_of_range,X err6,1,30,0,40,112,114,-1,-1,-1,-1,-1,2
+traces/random/rand_0284.mem,0,X missing_arg,X err1,1,30,0,14,59,61,-1,-1,-1,-1,-1,2
+traces/random/rand_0284.mem,1,D 2 99 0,D 2 99 0,1,30,0,80,146,148,149,157,69,3,77,2
+traces/random/rand_0284.mem,2,D 2 255 0,D 2 255 0,1,30,0,149,213,215,216,224,67,3,75,2
+traces/random/rand_0285.mem,0,D 2 2 0,D 2 2 0,1,30,0,14,75,77,78,86,64,3,72,2
+traces/random/rand_0285.mem,1,X missing_arg,X err1,1,30,0,95,136,138,-1,-1,-1,-1,-1,2
+traces/random/rand_0285.mem,2,D 1 115 0,D 1 115 0,1,30,0,149,212,214,215,220,66,3,71,2
+traces/random/rand_0285.mem,3,D 3 12 -32768,D 3 12 -32768,1,30,0,222,311,313,314,318,92,3,96,2
+traces/random/rand_0286.mem,0,X bad_json,X err1,1,30,0,21,81,83,-1,-1,-1,-1,-1,2
+traces/random/rand_0286.mem,1,X out_of_range,X err6,1,30,0,83,164,166,-1,-1,-1,-1,-1,2
+traces/random/rand_0286.mem,2,D 3 128 27798,D 3 128 27798,1,30,0,176,260,262,263,267,87,3,91,2
+traces/random/rand_0286.mem,3,D 1 128 0,D 1 128 0,1,30,0,275,345,347,348,353,73,3,78,2
+traces/random/rand_0287.mem,0,D 2 0 0,D 2 0 0,1,30,0,21,85,87,88,96,67,3,75,2
+traces/random/rand_0288.mem,0,D 1 128 0,D 1 128 0,1,30,0,19,82,84,85,90,66,3,71,2
+traces/random/rand_0288.mem,1,D 3 42 32767,D 3 42 32767,1,30,0,85,168,170,171,175,86,3,90,2
+traces/random/rand_0288.mem,2,X bad_json,X err3,1,30,0,170,258,260,-1,-1,-1,-1,-1,2
+traces/random/rand_0288.mem,3,X missing_arg,X err1,1,30,0,260,304,306,-1,-1,-1,-1,-1,2
+traces/random/rand_0289.mem,0,X extra_arg,X err3,1,30,0,43,122,124,-1,-1,-1,-1,-1,2
+traces/random/rand_0290.mem,0,X missing_arg,X err1,1,30,0,14,61,63,-1,-1,-1,-1,-1,2
+traces/random/rand_0290.mem,1,X not_integer,X err1,1,30,0,65,127,129,-1,-1,-1,-1,-1,2
+traces/random/rand_0291.mem,0,X missing_arg,X err5,1,30,0,14,70,72,-1,-1,-1,-1,-1,2
+traces/random/rand_0292.mem,0,D 2 255 0,D 2 255 0,1,30,0,15,80,82,83,91,68,3,76,2
+traces/random/rand_0292.mem,1,X not_integer,X err1,1,30,0,82,154,156,-1,-1,-1,-1,-1,2
+traces/random/rand_0293.mem,0,D 3 12 50,D 3 12 50,1,30,0,41,110,112,113,117,72,3,76,2
+traces/random/rand_0294.mem,0,D 3 99 50,D 3 99 50,1,30,0,47,125,127,128,132,81,3,85,2
+traces/random/rand_0294.mem,1,X unknown_tool,X err1,1,30,0,136,189,191,-1,-1,-1,-1,-1,2
+traces/random/rand_0294.mem,2,D 3 7 100,D 3 7 100,1,30,0,208,288,290,291,295,83,3,87,2
+traces/random/rand_0294.mem,3,X missing_arg,X err1,1,30,0,291,337,339,-1,-1,-1,-1,-1,2
+traces/random/rand_0295.mem,0,D 3 254 0,D 3 254 0,1,30,0,40,115,117,118,122,78,3,82,2
+traces/random/rand_0295.mem,1,D 1 98 0,D 1 98 0,1,30,0,136,202,204,205,210,69,3,74,2
+traces/random/rand_0296.mem,0,X extra_arg,X err3,1,30,0,47,140,142,-1,-1,-1,-1,-1,2
+traces/random/rand_0297.mem,0,D 3 7 -32768,D 3 7 -32768,1,30,0,27,116,118,119,123,92,3,96,2
+traces/random/rand_0297.mem,1,D 2 12 0,D 2 12 0,1,30,0,129,189,191,192,200,63,3,71,2
+traces/random/rand_0297.mem,2,D 1 1 0,D 1 1 0,1,30,0,191,250,252,253,258,62,3,67,2
+traces/random/rand_0298.mem,0,X out_of_range,X err6,1,30,0,23,91,93,-1,-1,-1,-1,-1,2
+traces/random/rand_0298.mem,1,D 3 42 -75,D 3 42 -75,1,30,0,105,178,180,181,185,76,3,80,2
+traces/random/rand_0298.mem,2,D 2 99 0,D 2 99 0,1,30,0,181,243,245,246,254,65,3,73,2
+traces/random/rand_0299.mem,0,D 3 255 1,D 3 255 1,1,30,0,13,90,92,93,97,80,3,84,2

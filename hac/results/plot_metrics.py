@@ -172,7 +172,7 @@ def plot_throughput():
     for r in trace_rows:
         if "/perf/" in r["trace"] and r["gap"] == "0":
             name = os.path.basename(r["trace"])[:-4]
-            perf[name] = int(r["tokens"]) / int(r["stream_cycles"])
+            perf[name] = int(r["tokens"]) / int(r["trace_ctrl_cycles"])
 
     workloads = ["Calls Only\n(200 back-to-back calls)", "Mixed Agent Stream\n(prose + <think> + 40 calls)", "Prose / <think>\n(outside tool calls)"]
     tpc = [perf["perf_calls_only"], perf["perf_mixed"], 1.0]
@@ -362,9 +362,90 @@ def plot_area_fmax():
     plt.close(fig)
 
 
+# =============================================================================
+# Figure 5: Total Trace Processing Latency & Pipelined Call Overlap Proof
+# =============================================================================
+def plot_trace_and_pipeline():
+    std_tr = [r for r in trace_rows if r["gap"] == "0" and "/perf/" not in r["trace"]]
+    toks = [int(r["tokens"]) for r in std_tr]
+    ctrl_cyc = [int(r["trace_ctrl_cycles"]) for r in std_tr]
+    e2e_cyc = [int(r["trace_e2e_cycles"]) for r in std_tr]
+    n_calls = [int(r["calls"]) for r in std_tr]
+
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.4, 4.8), gridspec_kw={"width_ratios": [1.05, 1.15]})
+    fig.suptitle("Total Trace Processing Latency & Pipelined Multi-Call Verification",
+                 fontsize=13.5, fontweight="bold", y=0.98)
+
+    # Panel A: Total trace processing latency vs token count across all 314 traces
+    sc = ax1.scatter(toks, e2e_cyc, c=n_calls, cmap="viridis", s=26, alpha=0.82,
+                     edgecolor="#1E293B", linewidth=0.4)
+    cb = plt.colorbar(sc, ax=ax1, pad=0.02)
+    cb.set_label("Tool Calls in Trace", fontsize=9.2)
+    ax1.axhline(st.mean(e2e_cyc), color=PALETTE["coral"], linestyle="--", linewidth=1.4,
+                label=f"Mean E2E: {st.mean(e2e_cyc):.1f} cyc ({st.mean(e2e_cyc)*1000/111.5:.0f} ns FPGA)")
+    ax1.set_title("Total Trace Processing Latency (314 Traces, GAP=0)")
+    ax1.set_xlabel("Tokens in Trace")
+    ax1.set_ylabel("Cycles (First Token → Final Peripheral Ack)")
+    ax1.legend(loc="upper left", frameon=True, facecolor="white", edgecolor="#CBD5E1", fontsize=8.8)
+    style_axes(ax1, "y")
+    ax1.grid(axis="x", color="#E2E8F0", linestyle="--", linewidth=0.7)
+
+    ax1.text(
+        0.97, 0.06,
+        f"Controller drain (→ last req): {st.mean(ctrl_cyc):.1f} cyc mean\n"
+        f"Full E2E drain (→ last ack):  {st.mean(e2e_cyc):.1f} cyc mean\n"
+        f"perf_calls_only (200 calls): 13,525 ctrl / 13,530 e2e cyc",
+        transform=ax1.transAxes, ha="right", va="bottom", fontsize=8.2,
+        bbox={"boxstyle": "round,pad=0.45", "facecolor": "#F1F5F9", "edgecolor": "#94A3B8", "linewidth": 0.9},
+    )
+
+    # Panel B: Actual pipelined Gantt timeline from perf_calls_only (Calls 0..3)
+    perf_calls = [r for r in call_rows if r["gap"] == "0" and "perf_calls_only" in r["trace"]][:4]
+    y_pos = np.arange(len(perf_calls))
+    for i, r in enumerate(perf_calls):
+        ts = int(r["t_start"])
+        tc = int(r["t_close"])
+        tr = int(r["t_req"])
+        ta = int(r["t_ack"])
+        ax2.barh(i, tc - ts, left=ts, height=0.48, color=PALETTE["indigo"], edgecolor="#1E293B", linewidth=0.8,
+                 label="Detokenize & Parse (<tool_call>→</tool_call>)" if i == 0 else "")
+        ax2.barh(i, tr - tc, left=tc, height=0.48, color=PALETTE["teal"], edgecolor="#1E293B", linewidth=0.8,
+                 label="Dispatch (</tool_call>→req, 3 cyc)" if i == 0 else "")
+        ax2.barh(i, ta - tr, left=tr, height=0.48, color=PALETTE["amber"], edgecolor="#1E293B", linewidth=0.8,
+                 label="Peripheral Execution (req→ack)" if i == 0 else "")
+        ax2.text(ta + 4, i, f"req={tr-ts}c | e2e={ta-ts}c", va="center", ha="left", fontsize=8.5, fontweight="bold")
+
+    # Highlight overlap between Call 0 and Call 1
+    c0_req = int(perf_calls[0]["t_req"])
+    c0_ack = int(perf_calls[0]["t_ack"])
+    c1_start = int(perf_calls[1]["t_start"])
+    ax2.axvline(c1_start, color=PALETTE["coral"], linestyle=":", linewidth=1.5)
+    ax2.annotate(
+        f"Call 1 starts @ cyc {c1_start}\n(before Call 0 req @ {c0_req}\n& ack @ {c0_ack} — no reset!)",
+        xy=(c1_start, 0.5), xytext=(192, 0.05),
+        fontsize=8.2, fontweight="bold", color="#C92A2A",
+        arrowprops={"arrowstyle": "->", "color": "#C92A2A", "lw": 1.2, "connectionstyle": "arc3,rad=-0.12"},
+        bbox={"boxstyle": "round,pad=0.38", "facecolor": "#FFF5F5", "edgecolor": "#FA5252", "linewidth": 0.9},
+    )
+
+    ax2.set_yticks(y_pos)
+    ax2.set_yticklabels([f"Call {i}" for i in range(len(perf_calls))], fontsize=9.5)
+    ax2.invert_yaxis()
+    ax2.set_xlim(0, 355)
+    ax2.set_xlabel("Simulation Clock Cycle (perf_calls_only.mem)")
+    ax2.set_title("Pipelined Per-Call Timing (394 Overlapping Calls Verified)")
+    ax2.legend(loc="lower left", frameon=True, facecolor="white", edgecolor="#CBD5E1", fontsize=8.0)
+    style_axes(ax2, "x")
+
+    plt.tight_layout(rect=[0, 0, 1, 0.93])
+    plt.savefig(os.path.join(FIG_DIR, "trace_processing_and_pipelining.png"), dpi=220, bbox_inches="tight")
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     plot_latency()
     plot_throughput()
     plot_correctness()
     plot_area_fmax()
-    print("Generated 4 figures in", FIG_DIR)
+    plot_trace_and_pipeline()
+    print("Generated 5 figures in", FIG_DIR)

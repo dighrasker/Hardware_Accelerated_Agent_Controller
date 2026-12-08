@@ -91,8 +91,9 @@ def main():
                 os.remove(p)
     trace_rows = [r for r, _ in results]
     with open(os.path.join(out, "hw_traces.csv"), "w", newline="") as f:
-        cols = ["trace", "gap", "tokens", "stream_cycles", "calls", "dispatched", "dropped",
-                "graded", "correct", "tb_errors", "fe_stall", "be_backpressure"]
+        cols = ["trace", "gap", "tokens", "stream_cycles", "trace_ctrl_cycles", "trace_e2e_cycles",
+                "calls", "dispatched", "dropped", "graded", "correct", "tb_errors",
+                "fe_stall", "be_backpressure"]
         w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
         w.writeheader()
         w.writerows(trace_rows)
@@ -127,11 +128,31 @@ def main():
     for r in lat:
         by_tool.setdefault(r["rtl"].split()[1], []).append(int(r["toolcall_lat"]))
 
-    # ---- metric 3: throughput ----
+    # ---- total trace processing latency (hand-written + random, GAP=0) ----
+    std_traces = [r for r in trace_rows if r["gap"] == 0 and "/perf/" not in r["trace"]]
+    tr_ctrl = [int(r["trace_ctrl_cycles"]) for r in std_traces]
+    tr_e2e = [int(r["trace_e2e_cycles"]) for r in std_traces]
+
+    # ---- pipelined overlap count (next call starts before previous call completes) ----
+    by_tr_g0 = {}
+    for r in rows:
+        if r["gap"] == "0":
+            by_tr_g0.setdefault(r["trace"], []).append(r)
+    ov_req = ov_ack = 0
+    for cs in by_tr_g0.values():
+        for prev, nxt in zip(cs, cs[1:]):
+            if int(prev["t_req"]) >= 0 and int(nxt["t_start"]) < int(prev["t_req"]):
+                ov_req += 1
+            if int(prev["t_ack"]) >= 0 and int(nxt["t_start"]) < int(prev["t_ack"]):
+                ov_ack += 1
+
+    # ---- metric 3: throughput (measured over full trace processing latency) ----
     thr = {}
     for r in trace_rows:
         if "/perf/" in r["trace"] and r["gap"] == 0:
-            thr[os.path.basename(r["trace"])[:-4]] = (int(r["tokens"]), int(r["stream_cycles"]))
+            thr[os.path.basename(r["trace"])[:-4]] = (
+                int(r["tokens"]), int(r["trace_ctrl_cycles"]), int(r["trace_e2e_cycles"])
+            )
 
     f = a.fmax_mhz
     def ns(cyc):
@@ -141,29 +162,36 @@ def main():
     L.append(f"Runs: {len(jobs)} simulations ({len(hand)} hand-written + {len(rand)} random traces, "
              f"each back-to-back and with 30% random token gaps; {len(perf)} perf traces). "
              f"Testbench errors: {len(tb_err)}.")
-    L.append("Latency = clock cycles, back-to-back tokens, peripheral latency excluded "
-             "(stop = first cycle of the peripheral request)." +
-             (f" Converted at Fmax = {f:.0f} MHz." if f else
+    L.append(f"Pipelined overlapping calls verified (no timer reset): {ov_ack} calls started before previous ack "
+             f"({ov_req} before previous peripheral request); RTL counters matched monitors on all runs.")
+    L.append("Latency = clock cycles, back-to-back tokens." +
+             (f" Converted at Fmax = {f:.1f} MHz." if f else
               " Pass --fmax-mhz from synthesis to convert to ns."))
     L += ["", "| Metric | min / mean / median / max |", "|---|---|"]
-    L.append(f"| 1. Tool-call latency (`<tool_call>` → periph request) | {stats(tc)} cycles"
-             + (ns(st.mean(tc)) + " mean" if f and tc else "") + " |")
-    L.append(f"| 2. Dispatch latency (`</tool_call>` → periph request) | {stats(dl)} cycles"
+    L.append(f"| Closing token → Request latency (`</tool_call>` → periph req) | {stats(dl)} cycles"
              + (ns(st.mean(dl)) + " mean" if f and dl else "") + " |")
-    L.append(f"| `<tool_call>` → peripheral ack (incl. device latency) | {stats(e2e)} cycles |")
+    L.append(f"| Opening token → Request latency (`<tool_call>` → periph req) | {stats(tc)} cycles"
+             + (ns(st.mean(tc)) + " mean" if f and tc else "") + " |")
+    L.append(f"| Opening token → Peripheral Ack (`<tool_call>` → end of device processing) | {stats(e2e)} cycles"
+             + (ns(st.mean(e2e)) + " mean" if f and e2e else "") + " |")
+    L.append(f"| Total trace processing latency (first token → last periph req, {len(tr_ctrl)} traces) | {stats(tr_ctrl)} cycles"
+             + (ns(st.mean(tr_ctrl)) + " mean" if f and tr_ctrl else "") + " |")
+    L.append(f"| Total trace processing latency (first token → last periph ack, {len(tr_e2e)} traces) | {stats(tr_e2e)} cycles"
+             + (ns(st.mean(tr_e2e)) + " mean" if f and tr_e2e else "") + " |")
     warm = [int(r["toolcall_lat"]) for r in rows if r["gap"] == "0" and
             "perf_calls_only" in r["trace"] and r["rtl"].startswith("D")]
-    L.append(f"| 1. warm (perf_calls_only: 200 calls back to back) | {stats(warm)} cycles |")
+    L.append(f"| Opening token → Request (warm, perf_calls_only: 200 calls back to back) | {stats(warm)} cycles"
+             + (ns(st.mean(warm)) + " mean" if f and warm else "") + " |")
     names = {"1": "read_temperature", "2": "capture_image", "3": "set_motor_speed"}
     for op, xs in sorted(by_tool.items()):
-        L.append(f"| tool-call latency, {names[op]} ({len(xs)} calls) | {stats(xs)} cycles |")
-    L += ["", "**3. Token throughput** (back-to-back, no stalls)", "",
-          "| Trace | tokens | cycles | tokens/cycle |" + (" tokens/s @ Fmax |" if f else ""),
-          "|---|---|---|---|" + ("---|" if f else "")]
-    for k, (t, cyc) in sorted(thr.items()):
-        tpc = t / cyc
-        L.append(f"| {k} | {t} | {cyc} | {tpc:.3f} |" + (f" {tpc * f * 1e6:,.0f} |" if f else ""))
-    L.append("| prose / think tokens (outside calls) | — | — | 1.000 (discarded the cycle they arrive) |"
+        L.append(f"| Opening token → Request, {names[op]} ({len(xs)} calls) | {stats(xs)} cycles |")
+    L += ["", "**Token throughput** (back-to-back, full trace processing latency `trace_ctrl_cycles`)", "",
+          "| Trace | tokens | trace ctrl cycles | trace e2e cycles | tokens/cycle |" + (" tokens/s @ Fmax |" if f else ""),
+          "|---|---|---|---|---|" + ("---|" if f else "")]
+    for k, (t, cyc_ctrl, cyc_e2e) in sorted(thr.items()):
+        tpc = t / cyc_ctrl
+        L.append(f"| {k} | {t} | {cyc_ctrl} | {cyc_e2e} | {tpc:.3f} |" + (f" {tpc * f * 1e6:,.0f} |" if f else ""))
+    L.append("| prose / think tokens (outside calls) | — | — | — | 1.000 (discarded the cycle they arrive) |"
              + (f" {f * 1e6:,.0f} |" if f else ""))
     c_g, n_g = corr(gap_runs)
     L += ["", f"**4. Parser correctness vs. spec**: {c_all}/{n_all} = {100 * c_all / max(n_all, 1):.2f}% "

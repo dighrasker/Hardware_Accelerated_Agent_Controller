@@ -14,7 +14,7 @@ module hac_core_wrap (
              .motor_req, .motor_ack, .motor_id, .motor_speed,
              .in_tool_call(), .in_think(), .cnt_tokens(), .cnt_call_tokens(), .cnt_unknown(),
              .cnt_aborts(), .cnt_fe_stall(), .last_ctrl_latency(), .total_ctrl_latency(),
-             .last_dispatch_latency(), .total_dispatch_latency(), .last_e2e_latency(),
+             .last_dispatch_latency(), .total_dispatch_latency(), .last_e2e_latency(), .total_e2e_latency(),
              .cnt_dispatched(), .cnt_completed(), .cnt_dropped(), .cnt_be_backpressure(),
              .ts_overflow(), .call_start(), .call_close());
 endmodule

@@ -186,7 +186,7 @@ def main():
              if r["gap"] == "0" and r["rtl"].startswith("D") and "/perf/" not in r["trace"]]
     h_tc = [int(r["toolcall_lat"]) for r in hrows]
     h_dl = [int(r["dispatch_lat"]) for r in hrows]
-    h_thr = {os.path.basename(r["trace"])[:-4]: int(r["tokens"]) / int(r["stream_cycles"])
+    h_thr = {os.path.basename(r["trace"])[:-4]: int(r["tokens"]) / int(r.get("trace_ctrl_cycles") or r["stream_cycles"])
              for r in csv.DictReader(open(hw_tr)) if "/perf/" in r["trace"] and r["gap"] == "0"}
     f = a.hw_fmax_mhz
     C = [f"# HAC vs. software baseline ({a.mode})", "",

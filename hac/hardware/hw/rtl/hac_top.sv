@@ -51,6 +51,7 @@ module hac_top
   output logic [31:0]                last_dispatch_latency,  // </tool_call> -> periph_req
   output logic [31:0]                total_dispatch_latency, // sum over dispatched calls
   output logic [31:0]                last_e2e_latency,   // <tool_call> -> periph_ack
+  output logic [31:0]                total_e2e_latency,  // sum of e2e latencies over completed calls
   output logic [31:0]                cnt_dispatched,     // valid commands issued
   output logic [31:0]                cnt_completed,      // peripheral acks received
   output logic [31:0]                cnt_dropped,        // commands dropped due to err
@@ -145,6 +146,7 @@ module hac_top
     .last_dispatch_latency  (last_dispatch_latency),
     .total_dispatch_latency (total_dispatch_latency),
     .last_e2e_latency   (last_e2e_latency),
+    .total_e2e_latency  (total_e2e_latency),
     .cnt_dispatched     (cnt_dispatched),
     .cnt_completed      (cnt_completed),
     .cnt_dropped        (cnt_dropped),

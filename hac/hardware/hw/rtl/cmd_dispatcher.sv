@@ -22,7 +22,7 @@
 module cmd_dispatcher
   import hac_pkg::*;
 #(
-  parameter int TS_DEPTH = 4   // max calls in flight between <tool_call> and cmd
+  parameter int TS_DEPTH = 8   // max calls in flight between <tool_call> and cmd
 )(
   input  logic                       clk,
   input  logic                       rst_n,
@@ -58,6 +58,7 @@ module cmd_dispatcher
   output logic [31:0]                last_dispatch_latency,  // </tool_call> -> periph req
   output logic [31:0]                total_dispatch_latency, // sum over dispatched calls
   output logic [31:0]                last_e2e_latency,       // <tool_call>  -> periph ack
+  output logic [31:0]                total_e2e_latency,      // sum of e2e latencies over completed calls
   output logic [31:0]                cnt_dispatched,         // valid commands issued
   output logic [31:0]                cnt_completed,          // peripheral acks received
   output logic [31:0]                cnt_dropped,            // commands dropped due to err
@@ -150,6 +151,7 @@ module cmd_dispatcher
       last_dispatch_latency  <= '0;
       total_dispatch_latency <= '0;
       last_e2e_latency       <= '0;
+      total_e2e_latency      <= '0;
       cnt_dispatched         <= '0;
       cnt_completed          <= '0;
       cnt_dropped            <= '0;
@@ -205,7 +207,8 @@ module cmd_dispatcher
           if (active_ack) begin
             state            <= S_IDLE;
             cnt_completed    <= cnt_completed + 32'd1;
-            last_e2e_latency <= cycle - act_start;
+            last_e2e_latency  <= cycle - act_start;
+            total_e2e_latency <= total_e2e_latency + (cycle - act_start);
           end
         end
 

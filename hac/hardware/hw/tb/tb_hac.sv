@@ -48,7 +48,7 @@ module tb_hac;
   logic                      in_tool_call, in_think, ts_overflow, call_start, call_close;
   logic [31:0] cnt_tokens, cnt_call_tokens, cnt_unknown, cnt_aborts, cnt_fe_stall;
   logic [31:0] last_ctrl_latency, total_ctrl_latency, last_dispatch_latency, total_dispatch_latency;
-  logic [31:0] last_e2e_latency, cnt_dispatched, cnt_completed, cnt_dropped, cnt_be_backpressure;
+  logic [31:0] last_e2e_latency, total_e2e_latency, cnt_dispatched, cnt_completed, cnt_dropped, cnt_be_backpressure;
 
   hac_top #(.IGNORE_IN_THINK(1'b1)) u_dut (.*);
 
@@ -70,6 +70,7 @@ module tb_hac;
   int          errors = 0;
   longint      cycle = 0;
   longint      t_first_offer = -1, t_last_accept = -1;
+  longint      t_last_ctrl = -1, t_last_e2e = -1;
   bit          driver_done = 1'b0;
 
   always @(posedge clk) cycle <= cycle + 1;
@@ -190,6 +191,14 @@ module tb_hac;
       calls[disp_idx[n_ack]].t_ack = cycle;
       n_ack++;
     end
+    // Track full trace completion cycles (controller drained & peripheral drained)
+    if ((tok_valid && tok_ready) || u_dut.beat_valid || (u_dut.cmd_valid && u_dut.cmd_ready) ||
+        (any_req && !any_req_d)) begin
+      t_last_ctrl = cycle;
+    end
+    if ((tok_valid && tok_ready) || u_dut.beat_valid || u_dut.cmd_valid || any_req || any_ack) begin
+      t_last_e2e = cycle;
+    end
     any_req_d <= any_req && !any_ack;   // a new req can only start after ack
   end
 
@@ -206,7 +215,7 @@ module tb_hac;
 
   initial begin
     int idle, fd, n_correct, n_graded, n_disp;
-    longint stream_cycles, sum_tc, sum_dl;
+    longint stream_cycles, trace_ctrl_cycles, trace_e2e_cycles, sum_tc, sum_dl, sum_e2e;
     string got, exp, ename;
     bit ok;
     wait (driver_done);
@@ -217,7 +226,7 @@ module tb_hac;
     end
 
     if (csv_f != "") fd = $fopen(csv_f, "a");
-    n_correct = 0; n_graded = 0; n_disp = 0; sum_tc = 0; sum_dl = 0;
+    n_correct = 0; n_graded = 0; n_disp = 0; sum_tc = 0; sum_dl = 0; sum_e2e = 0;
     ename = trace_f;
     foreach (calls[i]) begin
       got = outcome_str(calls[i]);
@@ -234,6 +243,7 @@ module tb_hac;
         n_disp++;
         sum_tc += calls[i].t_req - calls[i].t_start;
         sum_dl += calls[i].t_req - calls[i].t_close;
+        if (calls[i].t_ack >= 0) sum_e2e += calls[i].t_ack - calls[i].t_start;
       end
       if (csv_f != "")
         $fdisplay(fd, "%s,%0d,%s,%s,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d,%0d",
@@ -256,9 +266,9 @@ module tb_hac;
     if (cnt_dispatched != n_disp) begin
       $error("cnt_dispatched=%0d but monitors saw %0d", cnt_dispatched, n_disp); errors++;
     end
-    if (total_ctrl_latency != sum_tc || total_dispatch_latency != sum_dl) begin
-      $error("RTL latency counters (ctrl %0d, dispatch %0d) != monitors (%0d, %0d)",
-             total_ctrl_latency, total_dispatch_latency, sum_tc, sum_dl);
+    if (total_ctrl_latency != sum_tc || total_dispatch_latency != sum_dl || total_e2e_latency != sum_e2e) begin
+      $error("RTL latency counters (ctrl %0d, dispatch %0d, e2e %0d) != monitors (%0d, %0d, %0d)",
+             total_ctrl_latency, total_dispatch_latency, total_e2e_latency, sum_tc, sum_dl, sum_e2e);
       errors++;
     end
     if (ts_overflow) begin $error("timing FIFO overflow"); errors++; end
@@ -266,9 +276,11 @@ module tb_hac;
       $error("accepted %0d of %0d tokens", cnt_tokens, toks.size()); errors++;
     end
 
-    stream_cycles = t_last_accept - t_first_offer + 1;
-    $display("[TB] RESULT trace=%s tokens=%0d stream_cycles=%0d calls=%0d dispatched=%0d dropped=%0d graded=%0d correct=%0d tb_errors=%0d fe_stall=%0d be_backpressure=%0d",
-             trace_f, toks.size(), stream_cycles, calls.size(), n_disp, cnt_dropped,
+    stream_cycles     = t_last_accept - t_first_offer + 1;
+    trace_ctrl_cycles = ((t_last_ctrl > t_last_accept) ? t_last_ctrl : t_last_accept) - t_first_offer + 1;
+    trace_e2e_cycles  = ((t_last_e2e  > t_last_ctrl)   ? t_last_e2e  : t_last_ctrl)   - t_first_offer + 1;
+    $display("[TB] RESULT trace=%s tokens=%0d stream_cycles=%0d trace_ctrl_cycles=%0d trace_e2e_cycles=%0d calls=%0d dispatched=%0d dropped=%0d graded=%0d correct=%0d tb_errors=%0d fe_stall=%0d be_backpressure=%0d",
+             trace_f, toks.size(), stream_cycles, trace_ctrl_cycles, trace_e2e_cycles, calls.size(), n_disp, cnt_dropped,
              n_graded, n_correct, errors, cnt_fe_stall, cnt_be_backpressure);
     $finish;
   end

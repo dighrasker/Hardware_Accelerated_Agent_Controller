@@ -22,14 +22,15 @@ The **Hardware Agent Controller (HAC)** is a lightweight, synthesizable SystemVe
 
 Evaluated across **630 RTL simulations** (14 hand-written traces + 300 randomly generated Qwen3 traces under both back-to-back and staggered token arrival + 2 sustained throughput traces), **post-place-and-route FPGA STA** (Lattice ECP5-85F), and **45nm ASIC standard-cell synthesis** (Nangate 45nm Open Cell Library):
 
-| # | Metric | Priority | Measured Result |
-|---:|---|---|---|
-| **1** | **Tool-call latency** (`<tool_call>` → peripheral req) | Primary | **68.3 cycles** mean (58–83 cyc)<br>**612.8 ns** @ 111.5 MHz FPGA · **97.6 ns** @ 700 MHz ASIC |
-| **2** | **Dispatch latency** (`</tool_call>` → peripheral req) | Primary | **3.0 cycles** deterministic (min = median = max = 3)<br>**26.9 ns** @ 111.5 MHz FPGA · **4.3 ns** @ 700 MHz ASIC |
-| **3** | **Token throughput** (max sustainable) | Primary | **0.357 tok/cyc** calls-only (**39.8M** FPGA / **249.7M** ASIC tok/s)<br>**0.624 tok/cyc** mixed stream (**69.5M** FPGA / **436.6M** ASIC tok/s)<br>**1.000 tok/cyc** prose / `<think>` (**111.5M** FPGA / **700.0M** ASIC tok/s) |
-| **4** | **Parser correctness** (vs. formal Python spec) | Primary | **790 / 790 (100.00%)** back-to-back & **790 / 790 (100.00%)** staggered<br>501/501 valid dispatches · 289/289 malformed calls safely dropped |
-| **5** | **Hardware area** (`hac_core_wrap`) | Secondary | **1,287 LUT4s (1.54%)**, **313 FFs (0.37%)**, 0 BRAM, 0 DSP (ECP5-85F)<br>**915 LUTs**, **314 FFs**, 27 CARRY4 (Xilinx 7-series)<br>**4,151.7 µm²** (2,779 cells, 312 FFs, Nangate 45nm ASIC) |
-| **6** | **Maximum clock frequency (Fmax)** | Secondary | **111.50 MHz** post-P&R STA (Lattice ECP5-85F, PASS @ 110 MHz)<br>**~910 MHz** pre-route STA / **~700 MHz** conservative post-route (Nangate 45nm) |
+| Metric | Priority | Measured Result |
+|---|---|---|
+| **Closing token → Request latency** (`</tool_call>` → peripheral req) | Primary | **3.0 cycles** deterministic (min = median = max = 3)<br>**26.9 ns** @ 111.5 MHz FPGA · **4.3 ns** @ 700 MHz ASIC |
+| **Opening token → Request latency** (`<tool_call>` → peripheral req) | Primary | **68.3 cycles** mean (58–83 cyc; **74.0 cyc** incl. peripheral `ack`)<br>**612.8 ns** @ 111.5 MHz FPGA · **97.6 ns** @ 700 MHz ASIC |
+| **Total trace processing latency** (first token → full trace drain) | Primary | **189.5 cycles** mean ctrl drain / **191.8 cycles** mean E2E (`ack`) across 314 traces<br>**1,699.5 ns** / **1,719.8 ns** @ FPGA · **270.7 ns** / **273.9 ns** @ ASIC |
+| **Token throughput** (full `trace_ctrl_cycles`) | Primary | **0.357 tok/cyc** calls-only (**39.8M** FPGA / **249.7M** ASIC tok/s)<br>**0.624 tok/cyc** mixed stream (**69.5M** FPGA / **436.5M** ASIC tok/s)<br>**1.000 tok/cyc** prose / `<think>` (**111.5M** FPGA / **700.0M** ASIC tok/s) |
+| **Parser correctness** (vs. formal Python spec) | Primary | **790 / 790 (100.00%)** back-to-back & **790 / 790 (100.00%)** staggered<br>501/501 valid dispatches · 289/289 malformed calls safely dropped |
+| **Hardware area** (`hac_core_wrap`) | Secondary | **1,287 LUT4s (1.54%)**, **313 FFs (0.37%)**, 0 BRAM, 0 DSP (ECP5-85F)<br>**915 LUTs**, **314 FFs**, 27 CARRY4 (Xilinx 7-series)<br>**4,151.7 µm²** (2,779 cells, 312 FFs, Nangate 45nm ASIC) |
+| **Maximum clock frequency (Fmax)** | Secondary | **111.50 MHz** post-P&R STA (Lattice ECP5-85F, PASS @ 110 MHz)<br>**~910 MHz** pre-route STA / **~700 MHz** conservative post-route (Nangate 45nm) |
 
 ---
 
@@ -53,19 +54,30 @@ flowchart LR
 - **Compact Keyword-Subset Token ROM:** Instead of storing all 151,936 Qwen3 vocabulary entries, `token_rom.sv` synthesizes a pure combinational decoder covering only JSON punctuation, digits, and BPE substrings of valid tool/argument keywords—requiring **0 BRAMs** and **0 extra lookup cycles**.
 - **In-Band Framing (`hac_beat_t`):** Carrying `START`/`END`/`ABORT` markers in-band with ASCII bytes eliminates race conditions between closing tags and multi-byte token serialization.
 - **Strict Hardware Schema Validation:** `json_tool_parser.sv` validates tool names, exact argument sets (rejecting missing or wrong-tool keys), integer syntax, and numeric bounds (`ID ∈ [0, 255]`, `speed ∈ [-32768, 32767]`), silently dropping malformed or aborted calls without corrupting subsequent traffic.
-- **Deterministic 3-Cycle Dispatch:** Once `</tool_call>` arrives, `cmd_dispatcher.sv` validates and raises the target peripheral's request line in exactly **3 clock cycles**, while maintaining per-call timestamp FIFOs for hardware telemetry.
+- **Deterministic 3-Cycle Dispatch & Pipelined Per-Call Timers:** Once `</tool_call>` arrives, `cmd_dispatcher.sv` validates and raises the target peripheral's request line in exactly **3 clock cycles**. Rather than a single timer that would reset when consecutive calls overlap, `cmd_dispatcher` uses **per-call timestamp FIFOs (`start_ts`, `close_ts`, `TS_DEPTH=8`)** so overlapping pipelined calls are timed independently all the way through peripheral `ack`.
 
 ---
 
 ## Evaluation & Graphs
 
-### Metrics 1 & 2 — Tool-Call & Dispatch Latency
+### Closing Token → Request & Opening Token → Request Latency
 
 ![HAC Tool-Call and Dispatch Latency](hac/results/figures/latency_breakdown.png)
 
-- **Tool-call latency** averages **68.3 cycles** across 501 valid tool calls (`capture_image`: 62.1 cyc, `read_temperature`: 64.6 cyc, `set_motor_speed`: 77.2 cyc), dominated by streaming JSON character serialization (~1 cycle/byte).
-- **Dispatch latency** (`</tool_call>` → peripheral request) is a **deterministic 3.0 cycles** across every single call—**26.9 ns** on the 111.5 MHz ECP5 FPGA and **4.3 ns** at 700 MHz in 45nm ASIC.
-- Under real edge LLM decode pacing (~20–50 tokens/s), the detokenization overlaps completely with token generation, leaving only the **3-cycle dispatch latency** on the critical path after the final token arrives.
+- **Opening token → Request latency** (`<tool_call>` → peripheral request) averages **68.3 cycles** across 501 valid tool calls (`capture_image`: 62.1 cyc, `read_temperature`: 64.6 cyc, `set_motor_speed`: 77.2 cyc), dominated by streaming JSON character serialization (~1 cycle/byte). All the way to peripheral `ack` averages **74.0 cycles** (**663.7 ns** FPGA / **105.7 ns** ASIC).
+- **Closing token → Request latency** (`</tool_call>` → peripheral request) is a **deterministic 3.0 cycles** across every single call—**26.9 ns** on the 111.5 MHz ECP5 FPGA and **4.3 ns** at 700 MHz in 45nm ASIC.
+- Under real edge LLM decode pacing (~20–50 tokens/s), detokenization overlaps completely with token generation, leaving only the **3-cycle dispatch latency** on the critical path after the final token arrives.
+
+---
+
+### Total Trace Processing Latency & Pipelined Multi-Call Execution
+
+![Total Trace Processing Latency and Pipelined Multi-Call Verification](hac/results/figures/trace_processing_and_pipelining.png)
+
+- **Total trace processing latency** is measured from the first token offered all the way until the final call in the trace finishes processing (never cut off at last-token accept):
+  - **Controller drain (first token → last peripheral request):** **189.5 cycles** mean (28–382 cyc) across all 314 standard traces (**1,699.5 ns** FPGA / **270.7 ns** ASIC); `perf_calls_only` (200 calls) = **13,525 cycles**; `perf_mixed` = **4,575 cycles**.
+  - **Full end-to-end drain (first token → last peripheral ack):** **191.8 cycles** mean (28–390 cyc) (**1,719.8 ns** FPGA / **273.9 ns** ASIC); `perf_calls_only` = **13,530 cycles**; `perf_mixed` = **4,580 cycles**.
+- **Pipelined timing proof (zero timer resets):** Across our suite, **394 tool calls** started before the previous call's peripheral `ack` (**375 before the previous call's peripheral `req`**). As shown on the right, Call 1 enters the frontend at cycle 61 while Call 0 is still awaiting peripheral request (cycle 62) and ack (cycle 70)—yet both calls retain exact independent latencies (`req=58c / e2e=66c` and `req=75c / e2e=79c`) with **0 mismatches** between RTL hardware counters (`total_ctrl_latency`, `total_dispatch_latency`, `total_e2e_latency`) and testbench monitors.
 
 ---
 

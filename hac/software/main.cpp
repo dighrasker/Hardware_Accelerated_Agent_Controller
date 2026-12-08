@@ -1,3 +1,7 @@
+#ifdef GEM5_BENCHMARK
+#include <gem5/m5ops.h>
+#endif
+
 #include "trace_loader.h"
 #include "token_decoder.h"
 #include "tool_call_detector.h"
@@ -85,10 +89,10 @@ int main(int argc, char* argv[]) {
         bool open = false;               // a call is being captured
 
         // ===== BEGIN CONTROLLER REGION =====
-        const uint64_t t_first = hac_now_ns();
-
-        for (uint64_t ti = 0; ti < token_ids.size(); ++ti) {
-            const uint32_t token_id = token_ids[ti];
+        #ifdef GEM5_BENCHMARK
+            m5_reset_stats(0, 0);
+        #endif
+        for (uint32_t token_id : token_ids) {
             ++results.tokens;
 
             if (token_id == TOK_TOOL_START) {
@@ -140,7 +144,11 @@ int main(int argc, char* argv[]) {
         }
 
         detector.finish();
-        const uint64_t t_last = hac_now_ns();
+
+        #ifdef GEM5_BENCHMARK
+            m5_dump_stats(0, 0);
+        #endif
+
         // ===== END CONTROLLER REGION =====
 
         if (!csv_path.empty()) {

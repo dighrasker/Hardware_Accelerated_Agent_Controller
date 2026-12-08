@@ -1,0 +1,5 @@
+hac/hardware/hw/build/gold/
+hac/hardware/hw/build/obj/
+hac/hardware/hw/build/simv*
+hac/hardware/hw/*.vcd
+hac/hardware/hw/*.fst

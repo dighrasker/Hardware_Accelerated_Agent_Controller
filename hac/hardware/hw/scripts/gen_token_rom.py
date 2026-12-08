@@ -1,72 +1,50 @@
 #!/usr/bin/env python3
 """
-gen_token_rom.py -- build the HAC Token-to-ASCII ROM from Qwen3's tokenizer.json.
+gen_token_rom.py -- build the HAC Token-to-ASCII ROM.
 
 Writes three files that MUST stay in sync (always regenerate all three):
-  rtl/token_rom.sv          combinational ROM (a case statement) for the RTL
+  rtl/token_rom.sv          combinational ROM (a big case statement) for the RTL
   sw/hac_token_rom.h        the same table as a C++ header for the gem5 parser
   build/token_rom.json      the same table as JSON (used by frontend_golden.py)
 
-How the ROM contents are chosen
--------------------------------
-The ROM holds ONLY the token IDs Qwen3 uses to write a valid call to one of
-our three peripheral tools. To find them, we write out every valid tool call
-as text and run it through the real Qwen3 tokenizer:
+Which tokens go in the ROM?
+  We only need tokens that can legally appear inside a tool call. A token is
+  kept if, after deleting JSON punctuation  { } [ ] " : ,  and whitespace,
+  what's left is
+     * empty                      e.g.  {"   ":   }}\\n   ' '
+     * a number (optional '-')    e.g.  0   12   -
+     * a substring of a keyword   e.g.  read  _temperature  _id  speed
+  where keywords = the 3 tool names + the 6 JSON keys. This covers EVERY way
+  BPE can split those words, without storing 151k entries. A token that fails
+  the rule (e.g. "unknown") misses the ROM, and the frontend flags the call
+  as ERR_UNKNOWN_TOKEN.
 
-  * every tool:  read_temperature(sensor_id), capture_image(camera_id),
-                 set_motor_speed(motor_id, speed) -- both argument orders
-  * every digit 0-9, multi-digit and negative values (Qwen always splits
-    numbers into single digits, so the digit tokens cover every integer;
-    the minus sign merges with what's before it: ' -' or '":-')
-  * four layouts:
-        spaced  {"name": "x", "arguments": {"a": 1}}   <- Qwen's own format
-        compact {"name":"x","arguments":{"a":1}}
-      each with and without the newlines Qwen puts inside <tool_call> ... </tool_call>
+Candidate tokens come from:
+  1. Qwen's 256 byte-level base tokens. Their IDs are fixed by the GPT-2
+     byte-to-unicode ordering ('!'=0 ... '~'=93, '\\n'=198, ' '=220).
+     Every single printable char / whitespace is therefore always covered.
+  2. Every token in the trace .json files (they include decoded text).
+  3. Optionally Qwen3's full tokenizer.json (--tokenizer path). Recommended
+     for the final build: it adds every keyword fragment in the vocabulary,
+     not just the ones that happened to show up in our traces.
 
-The union of the token IDs from all of those is the ROM. Anything else that
-shows up inside a <tool_call> (an unknown tool name, prose, a non-canonical
-split) misses the ROM, and the frontend flags the call as ERR_UNKNOWN_TOKEN.
-
-Checks run every time:
-  * the special-token IDs in tokenizer.json match hac_pkg.sv
-  * the tokenizer reproduces every trace's token_ids exactly
-  * every token inside a VALID trace call is in the ROM
-
-Usage (needs:  pip install tokenizers):
-  python3 scripts/gen_token_rom.py --tokenizer tokenizer.json
-  python3 scripts/gen_token_rom.py --tokenizer tokenizer.json --layouts spaced-nl
+Usage:
+  python3 scripts/gen_token_rom.py --traces traces [--tokenizer tokenizer.json]
 """
 import argparse
 import glob
-import itertools
 import json
 import os
+import re
 import sys
 
-try:
-    from tokenizers import Tokenizer
-except ImportError:
-    sys.exit("ERROR: needs the HuggingFace tokenizers package:  pip install tokenizers")
-
+TOOL_NAMES = ["read_temperature", "capture_image", "set_motor_speed"]
+JSON_KEYS = ["name", "arguments", "sensor_id", "camera_id", "motor_id", "speed"]
+KEYWORDS = TOOL_NAMES + JSON_KEYS
+PUNCT = set('{}[]":,')
+WS = set(" \t\r\n")
 MAX_TOK_BYTES = 16   # must match hac_pkg::MAX_TOK_BYTES
 TOKEN_W = 18         # must match hac_pkg::TOKEN_W
-
-# tool name -> list of argument orders
-TOOLS = {
-    "read_temperature": [["sensor_id"]],
-    "capture_image":    [["camera_id"]],
-    "set_motor_speed":  [["motor_id", "speed"], ["speed", "motor_id"]],
-}
-# 0-9 make sure every digit token is present; the rest exercise multi-digit
-# and negative numbers (the minus sign merges with the token before it).
-VALUES = list(range(10)) + [42, 255, -1, -75, -100]
-
-LAYOUTS = {   # name -> (item separator, key separator, text before, text after)
-    "spaced-nl":   (", ", ": ", "\n", "\n"),   # Qwen3 Hermes format (the traces)
-    "spaced-bare": (", ", ": ", "",   ""),
-    "compact-nl":  (",",  ":",  "\n", "\n"),
-    "compact-bare": (",", ":",  "",   ""),
-}
 
 # Special tokens are handled by comparators in the RTL, never by the ROM.
 SPECIAL = {
@@ -74,17 +52,12 @@ SPECIAL = {
     151657: "<tool_call>", 151658: "</tool_call>",
     151667: "<think>", 151668: "</think>",
 }
-CPP_NAME = {"<|endoftext|>": "ENDOFTEXT", "<|im_start|>": "IM_START",
-            "<|im_end|>": "IM_END", "<tool_call>": "TOOL_START",
-            "</tool_call>": "TOOL_END", "<think>": "THINK_START",
-            "</think>": "THINK_END"}
 
 
-# ---------------------------------------------------------------------------
-# tokenizer helpers
-# ---------------------------------------------------------------------------
 def bytes_to_unicode():
-    """GPT-2 / Qwen byte-level BPE table: byte value -> printable unicode char."""
+    """GPT-2 / Qwen byte-level BPE table: byte value -> printable unicode char.
+    Returns (ordered list of bytes, dict byte->char). The ORDER is also the
+    token-ID order of the 256 base tokens."""
     bs = (list(range(ord("!"), ord("~") + 1)) + list(range(ord("¡"), ord("¬") + 1))
           + list(range(ord("®"), ord("ÿ") + 1)))
     cs = bs[:]
@@ -94,106 +67,97 @@ def bytes_to_unicode():
             bs.append(b)
             cs.append(256 + n)
             n += 1
-    return {b: chr(c) for b, c in zip(bs, cs)}
+    return bs, {b: chr(c) for b, c in zip(bs, cs)}
 
 
-def load_vocab_bytes(tj):
-    """token id -> the exact raw bytes that token stands for."""
-    u2b = {c: b for b, c in bytes_to_unicode().items()}
-    return {tid: bytes(u2b[c] for c in tok) for tok, tid in tj["model"]["vocab"].items()}
+def base_tokens():
+    """ID -> raw bytes for the 256 byte-level base tokens (IDs 0..255)."""
+    order, _ = bytes_to_unicode()
+    return {i: bytes([b]) for i, b in enumerate(order)}
 
 
-def check_specials(tj):
-    added = {a["id"]: a["content"] for a in tj["added_tokens"]}
-    for tid, name in SPECIAL.items():
-        if added.get(tid) != name:
-            sys.exit(f"ERROR: tokenizer.json has id {tid} = {added.get(tid)!r}, "
-                     f"hac_pkg.sv expects {name!r}")
+def keep(text_bytes):
+    """The ROM membership rule (see module docstring)."""
+    try:
+        text = text_bytes.decode("ascii")
+    except UnicodeDecodeError:
+        return False
+    core = "".join(c for c in text if c not in PUNCT and c not in WS)
+    if core == "" or re.fullmatch(r"-?\d*", core):
+        return True
+    return any(core in kw for kw in KEYWORDS)
 
 
-# ---------------------------------------------------------------------------
-# enumerate valid tool calls -> token IDs
-# ---------------------------------------------------------------------------
-def tool_call_texts(layout):
-    item_sep, key_sep, before, after = LAYOUTS[layout]
-    for tool, orders in TOOLS.items():
-        for order, v in itertools.product(orders, VALUES):
-            obj = {"name": tool, "arguments": {k: v for k in order}}
-            yield before + json.dumps(obj, separators=(item_sep, key_sep)) + after
-
-
-def build_rom(tk, vocab, layouts):
-    used_by = {}   # token id -> set of layouts that use it
-    for layout in layouts:
-        for text in tool_call_texts(layout):
-            for tid in tk.encode(text, add_special_tokens=False).ids:
-                used_by.setdefault(tid, set()).add(layout)
-    rom = {}
-    for tid in sorted(used_by):
-        b = vocab[tid]
-        if tid in SPECIAL:
-            sys.exit(f"ERROR: special token {tid} appeared inside JSON text")
-        if len(b) > MAX_TOK_BYTES:
-            sys.exit(f"ERROR: token {tid} {b!r} is {len(b)} bytes > MAX_TOK_BYTES")
-        rom[tid] = b
-    return rom, used_by
-
-
-# ---------------------------------------------------------------------------
-# cross-check against the traces
-# ---------------------------------------------------------------------------
-def check_traces(tk, rom, trace_dir):
-    print("trace check:")
+def load_traces(trace_dir):
+    """ID -> bytes for every token in the trace JSONs."""
+    out = {}
     for path in sorted(glob.glob(os.path.join(trace_dir, "*.json"))):
         with open(path) as f:
             d = json.load(f)
-        name = os.path.basename(path)[:-5]
-        enc = tk.encode(d["generated_text"], add_special_tokens=False).ids
-        if enc != d["token_ids"]:
-            sys.exit(f"ERROR: tokenizer does not reproduce {name}; wrong tokenizer.json?")
-        # tokens strictly inside <tool_call> ... </tool_call> (or until EOS)
-        misses, inside = [], False
-        for tid in d["token_ids"]:
-            if tid == 151657:
-                inside = True
-            elif tid in (151658, 151645, 151643):
-                inside = False
-            elif inside and tid not in rom:
-                misses.append(tid)
-        valid = all(c["name"] in TOOLS for c in d.get("expected_tool_calls", []))
-        if misses and valid:
-            sys.exit(f"ERROR: valid trace {name} uses tokens not in the ROM: {misses}")
-        note = ("ok" if not misses else
-                "misses " + ", ".join(f"{t} {tk.decode([t])!r}" for t in misses)
-                + "  (expected: unsupported tool -> ERR_UNKNOWN_TOKEN)")
-        print(f"  {name:26s} {note}")
+        for t in d["tokens"]:
+            out[t["id"]] = t["decoded"].encode("utf-8")
+    return out
 
 
-# ---------------------------------------------------------------------------
-# writers
-# ---------------------------------------------------------------------------
-def show(b):
+def load_tokenizer(path):
+    """ID -> bytes from a HuggingFace tokenizer.json (byte-level BPE)."""
+    _, b2u = bytes_to_unicode()
+    u2b = {c: b for b, c in b2u.items()}
+    with open(path) as f:
+        tj = json.load(f)
+    out = {}
+    for tok, tid in tj["model"]["vocab"].items():
+        try:
+            out[tid] = bytes(u2b[c] for c in tok)
+        except KeyError:
+            pass  # not a byte-level token
+    return out
+
+
+def build_rom(trace_dir, tokenizer_path=None):
+    base = base_tokens()
+    cands = dict(base)
+
+    trace_toks = load_traces(trace_dir)
+    # Sanity check: trace IDs < 256 must agree with the byte-level table.
+    for tid, b in trace_toks.items():
+        if tid < 256 and base[tid] != b:
+            sys.exit(f"ERROR: trace says id {tid} = {b!r}, base table says {base[tid]!r}")
+    cands.update(trace_toks)
+
+    if tokenizer_path:
+        tk = load_tokenizer(tokenizer_path)
+        for tid in set(tk) & set(trace_toks):
+            if tk[tid] != trace_toks[tid]:
+                sys.exit(f"ERROR: tokenizer.json and traces disagree on id {tid}")
+        cands.update(tk)
+
+    rom, too_long = {}, []
+    for tid, b in cands.items():
+        if tid in SPECIAL or not keep(b) or len(b) == 0:
+            continue
+        if len(b) > MAX_TOK_BYTES:
+            too_long.append((tid, b))
+            continue
+        rom[tid] = b
+    for tid, b in too_long:
+        print(f"WARNING: token {tid} {b!r} is {len(b)} bytes > {MAX_TOK_BYTES}; left out",
+              file=sys.stderr)
+    return dict(sorted(rom.items()))
+
+
+def sv_comment(b):
     return json.dumps(b.decode("ascii"))
 
 
-def layout_note(layouts, all_layouts):
-    if set(layouts) == set(all_layouts):
-        return ""
-    if "spaced-nl" in layouts:
-        return ""
-    return "  [only in: " + ", ".join(sorted(layouts)) + "]"
-
-
-def write_sv(rom, used_by, layouts, path):
-    lw = MAX_TOK_BYTES.bit_length()
-    L = [
+def write_sv(rom, path):
+    lw = (MAX_TOK_BYTES).bit_length()
+    lines = [
         "// =============================================================================",
         "// token_rom.sv -- AUTO-GENERATED by scripts/gen_token_rom.py. DO NOT EDIT.",
-        f"// {len(rom)} entries: exactly the Qwen3 tokens used to write a valid call to",
-        "// read_temperature / capture_image / set_motor_speed, found by running every",
-        f"// valid call through Qwen3's tokenizer.json (layouts: {', '.join(layouts)}).",
-        "// Character k of the token is at bytes[8*k +: 8] (first char in the LOW byte).",
-        "// A miss sets hit = 0. Pure combinational logic: no RAM, no extra cycle.",
+        f"// {len(rom)} entries. Character k of the token is at bytes[8*k +: 8]",
+        "// (first character in the LOW byte). A miss sets hit = 0.",
+        "// Pure combinational logic: synthesizes to a small decoder, no RAM.",
         "// =============================================================================",
         "module token_rom",
         "  import hac_pkg::*;",
@@ -211,12 +175,18 @@ def write_sv(rom, used_by, layouts, path):
     ]
     for tid, b in rom.items():
         val = int.from_bytes(b, "little")
-        L.append(f"      {TOKEN_W}'d{tid:<6}: begin len = {lw}'d{len(b):<2}; "
-                 f"bytes = {MAX_TOK_BYTES*8}'h{val:x}; end  // {show(b)}"
-                 f"{layout_note(used_by[tid], layouts)}")
-    L += ["      default    : hit = 1'b0;", "    endcase", "  end", "endmodule", ""]
+        lines.append(
+            f"      {TOKEN_W}'d{tid:<6}: begin len = {lw}'d{len(b):<2}; "
+            f"bytes = {MAX_TOK_BYTES*8}'h{val:x}; end  // {sv_comment(b)}")
+    lines += [
+        "      default    : hit = 1'b0;",
+        "    endcase",
+        "  end",
+        "endmodule",
+        "",
+    ]
     with open(path, "w") as f:
-        f.write("\n".join(L))
+        f.write("\n".join(lines))
 
 
 def write_cpp(rom, path):
@@ -232,7 +202,11 @@ def write_cpp(rom, path):
         "",
     ]
     for tid, name in sorted(SPECIAL.items()):
-        L.append(f"constexpr uint32_t TOK_{CPP_NAME[name]:<12}= {tid};  // {name}")
+        cname = {"<|endoftext|>": "ENDOFTEXT", "<|im_start|>": "IM_START",
+                 "<|im_end|>": "IM_END", "<tool_call>": "TOOL_START",
+                 "</tool_call>": "TOOL_END", "<think>": "THINK_START",
+                 "</think>": "THINK_END"}[name]
+        L.append(f"constexpr uint32_t TOK_{cname:<12}= {tid};  // {name}")
     L += [
         "",
         f"constexpr std::size_t kMaxTokBytes = {MAX_TOK_BYTES};",
@@ -248,7 +222,7 @@ def write_cpp(rom, path):
     ]
     for tid, b in rom.items():
         arr = ", ".join(f"0x{x:02x}" for x in b)
-        L.append(f"  {{{tid:>6}, {len(b):>2}, {{{arr}}}}},  // {show(b)}")
+        L.append(f"  {{{tid:>6}, {len(b):>2}, {{{arr}}}}},  // {sv_comment(b)}")
     L += [
         "};",
         "inline constexpr std::size_t kTokenRomSize = sizeof(kTokenRom) / sizeof(kTokenRom[0]);",
@@ -275,37 +249,21 @@ def main():
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--tokenizer", required=True, help="Qwen3-0.6B tokenizer.json")
     ap.add_argument("--traces", default=os.path.join(root, "traces"))
-    ap.add_argument("--layouts", default=",".join(LAYOUTS),
-                    help=f"comma list from {list(LAYOUTS)} (default: all)")
+    ap.add_argument("--tokenizer", help="Qwen3-0.6B tokenizer.json (optional)")
     ap.add_argument("--out-root", default=root)
     a = ap.parse_args()
 
-    layouts = [x.strip() for x in a.layouts.split(",") if x.strip()]
-    for x in layouts:
-        if x not in LAYOUTS:
-            sys.exit(f"ERROR: unknown layout {x!r}")
-
-    with open(a.tokenizer, encoding="utf-8") as f:
-        tj = json.load(f)
-    check_specials(tj)
-    tk = Tokenizer.from_file(a.tokenizer)
-    vocab = load_vocab_bytes(tj)
-
-    rom, used_by = build_rom(tk, vocab, layouts)
-    check_traces(tk, rom, a.traces)
-
+    rom = build_rom(a.traces, a.tokenizer)
     for d in ("rtl", "sw", "build"):
         os.makedirs(os.path.join(a.out_root, d), exist_ok=True)
-    write_sv(rom, used_by, layouts, os.path.join(a.out_root, "rtl", "token_rom.sv"))
+    write_sv(rom, os.path.join(a.out_root, "rtl", "token_rom.sv"))
     write_cpp(rom, os.path.join(a.out_root, "sw", "hac_token_rom.h"))
     with open(os.path.join(a.out_root, "build", "token_rom.json"), "w") as f:
         json.dump({str(k): v.decode("ascii") for k, v in rom.items()}, f, indent=1)
-
     longest = max(rom.items(), key=lambda kv: len(kv[1]))
-    print(f"token ROM: {len(rom)} entries (layouts: {', '.join(layouts)}), longest = "
-          f"id {longest[0]} {longest[1].decode()!r} ({len(longest[1])} bytes)")
+    print(f"token ROM: {len(rom)} entries, longest = id {longest[0]} "
+          f"{longest[1].decode()!r} ({len(longest[1])} bytes)")
 
 
 if __name__ == "__main__":

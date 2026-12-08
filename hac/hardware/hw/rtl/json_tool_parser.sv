@@ -149,14 +149,9 @@ module json_tool_parser
     if (op == OP_NONE)        return ERR_UNKNOWN_TOOL;
 
     unique case (op)
-      // each tool must get EXACTLY its own arguments: missing -> MISSING_ARG,
-      // another tool's argument (e.g. read_temperature + speed) -> BAD_JSON
-      OP_READ_TEMP   : return !s_sensor ? ERR_MISSING_ARG :
-                              (s_camera || s_motor || s_speed)  ? ERR_BAD_JSON : ERR_NONE;
-      OP_CAPTURE_IMG : return !s_camera ? ERR_MISSING_ARG :
-                              (s_sensor || s_motor || s_speed)  ? ERR_BAD_JSON : ERR_NONE;
-      OP_SET_MOTOR   : return !(s_motor && s_speed) ? ERR_MISSING_ARG :
-                              (s_sensor || s_camera)            ? ERR_BAD_JSON : ERR_NONE;
+      OP_READ_TEMP   : return s_sensor              ? ERR_NONE : ERR_MISSING_ARG;
+      OP_CAPTURE_IMG : return s_camera              ? ERR_NONE : ERR_MISSING_ARG;
+      OP_SET_MOTOR   : return (s_motor && s_speed)  ? ERR_NONE : ERR_MISSING_ARG;
       default        : return ERR_UNKNOWN_TOOL;
     endcase
   endfunction

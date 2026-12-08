@@ -14,10 +14,10 @@ SOURCES  := main.cpp trace_loader.cpp token_decoder.cpp tool_call_detector.cpp \
             tool_validator.cpp peripheral_dispatcher.cpp
 HEADERS  := $(wildcard *.h)
 
-GEM5     ?= $(HOME)/gem5
-ARM_CXX  ?= aarch64-linux-gnu-g++
+GEM5 ?= $(HOME)/eecs573/gem5
+ARM_CXX ?= g++
 CPU_GHZ  ?= 2
-CPU_TYPE ?= ArmO3CPU
+CPU_TYPE ?= TimingSimpleCPU
 JOBS     ?= 2
 
 TARGET      := controller_test
@@ -33,7 +33,9 @@ $(TARGET): $(SOURCES) $(HEADERS)
 gem5: $(TARGET_GEM5)
 
 $(TARGET_GEM5): $(SOURCES) $(HEADERS)
-	$(ARM_CXX) -std=c++17 -O2 -static -DHAC_GEM5 -Iinclude -I$(GEM5)/include \
+	$(ARM_CXX) -std=c++17 -O2 -static \
+	  -DHAC_GEM5 -DGEM5_BENCHMARK \
+	  -Iinclude -I$(GEM5)/include \
 	  $(SOURCES) $(GEM5)/util/m5/build/arm64/out/libm5.a -o $@
 
 metrics: $(TARGET)
